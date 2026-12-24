@@ -1,0 +1,5226 @@
+[
+    {
+        "type": "text",
+        "text": "选频的目的。在输出端得到的只是频率为 $f _ { 0 }$ 的正弦信号。当改变LC 电路的参数L或C时，输出信号的振荡频率也就改变。",
+        "bbox": [
+            50,
+            103,
+            836,
+            143
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "其次讨论振荡的建立和稳定问题。第一，要有正反馈，这可用电路中各点交流电位的瞬时极性来判别。在图9.1.3(a)中，设某瞬时基极电位为正，则",
+        "bbox": [
+            50,
+            146,
+            838,
+            187
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0230fcd4bd16dc586e5093a2242d60a1249d9ccf16d482d45c3e47531e15de7f.jpg",
+        "text": "$$\n\\begin{array} { c } { { \\mathrm { B } ( \\circledast )  \\mathrm { C } ( \\circledcirc )  L _ { \\mathrm { f } } \\mathrm { ~ F } \\frac { \\mu \\mu } { \\sqrt { 1 0 } } ( \\circleddash ) } } \\\\ { { \\uparrow } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            289,
+            195,
+            598,
+            235
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "提示：",
+        "bbox": [
+            838,
+            243,
+            895,
+            258
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "反馈提高了基极电位，使 $U _ { \\mathrm { b e } }$ 增大，故为正反馈①。第二，在 $ { \\left| A _ { z } F \\right| } > 1$ 的情况下产生自激振荡，输出电压 $\\boldsymbol { u } _ { \\circ }$ 的幅值将不断增大，当增大到一定程度时，晶体管就进入非线性区工作，它的电流放大系数 $\\beta$ 将逐渐减小，电压放大倍数 $\\vert A _ { z }$ 也随着降低，最后达到 $\\left| A _ { \\ * } F \\right| = 1$ 时，振荡电路便稳定在某一振荡幅度下工作，即使由于任何原因(如温度或电源电压的变化)使振荡幅度变化时，也能自动稳幅。从 $\\vert A _ { * } F \\vert > 1$ 到 $A _ { * } F \\left| = 1 \\right.$ ，这是自激振荡的建立过程。",
+        "bbox": [
+            48,
+            244,
+            836,
+            350
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "RC振荡电路都工作在运算放大器的线性区;而LC振荡器一般工作在晶体管的非线性区，虽然集电极电流 $i _ { \\mathrm { c } }$ 的波形可能失真严重，但由于LC并联谐振电路具有良好的选频特性，因此输出电压 $\\boldsymbol { u } _ { \\flat }$ 的波形一般失真不大，基本上还是正弦波。",
+        "bbox": [
+            48,
+            353,
+            835,
+            413
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "最后要指出，在放大电路中由于内部晶体管的极间电容和其他寄生参数的影响，也会产生自激振荡。这并非好事，它将使放大电路不能正常工作。为此，通常利用外接RC消振电路或消振电容来破坏产生自激振荡的条件。",
+        "bbox": [
+            48,
+            416,
+            835,
+            478
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3. 应用举例——高频振荡型接近开关",
+        "text_level": 2,
+        "bbox": [
+            87,
+            481,
+            428,
+            499
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "在上册10.4节中曾提到在行程控制中也常用接近开关。接近开关是一种当移动金属体(例如机床挡块)接近到一定距离时，不需要接触，就能发出动作信号的电器。它具有反应快、定位准和寿命长等优点，被广泛应用于行程控制、定位控制、自动计数以及安全保护控制等方面。接近开关有多种类型，其中以高频振荡型最为常用。",
+        "bbox": [
+            47,
+            501,
+            835,
+            576
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "图9.1.4所示是一种高频振荡型接近开关的电路，它可分为下面三个部分。",
+        "bbox": [
+            80,
+            579,
+            630,
+            594
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "①实际上，通常不知道线圈的同极性端，无从确定正反馈的连接。这时可以试连。如果不产生振荡(连成负反馈)，只需将 $L _ { T }$ 或L的两个接头对调一下即可。",
+        "bbox": [
+            836,
+            259,
+            922,
+            531
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/01e995117bb8cf25fe3433e6b5ad25e13ebc432cc9c3153375d9a230e9071a71.jpg",
+        "image_caption": [
+            "图 9.1.4 高频振荡型接近开关"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            196,
+            607,
+            684,
+            834
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(1) LC 振荡电路",
+        "text_level": 2,
+        "bbox": [
+            80,
+            872,
+            215,
+            888
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "此即为图9.1.3的变压器反馈式LC振荡电路。振荡回路线圈 $L _ { 2 } ( 6 0 - 1 0 0$ 匝）、输出线圈 $L _ { 3 }$ (约20匝)和反馈线圈 $L _ { 1 } ( 1 - 3$ 匝)绕在同一铁心上，构成感应头(图9.1.5)，它固定在某物体上。当无金属体接近时，维持",
+        "bbox": [
+            45,
+            891,
+            833,
+            929
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "9.1 正弦波信号发生电路",
+        "bbox": [
+            519,
+            61,
+            742,
+            78
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            759,
+            27,
+            836,
+            85
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "315",
+        "bbox": [
+            845,
+            61,
+            882,
+            78
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "振荡；当有金属体接近时，金属体内感应产生涡流，涡流的去磁作用减弱线圈间的磁耦合，L上反馈电压显著降低，因而振荡停止。 $\\scriptstyle , L _ { 1 }$",
+        "bbox": [
+            114,
+            101,
+            606,
+            137
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(2) 开关电路",
+        "text_level": 2,
+        "bbox": [
+            151,
+            141,
+            262,
+            156
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "振荡时，振荡电路的输出电压经整流 $( \\mathbb { D } _ { 1 } )$ 和滤波 $( C _ { 3 } )$ 后加到晶体管 $\\mathrm { T } _ { 2 }$ 的基极，使之饱和导通；停振时 $\\mathrm { T } _ { 2 }$ 截止。 $R _ { 4 }$ 是反馈电阻。当停振时，通过它把 $\\mathrm { T } _ { 2 }$ 的集电极电压反馈一部分到 $\\mathrm { T } _ { 1 }$ 的发射极电阻 $R _ { 3 }$ 上,使 $\\mathrm { T } _ { i }$ 的发射极电位升高，以保证振荡电路迅速而可靠地停振；而在起振时， $U _ { \\mathrm { C E } } { \\approx } 0 , R _ { 3 }$ 上无反馈电压，使电路迅速恢复振荡。",
+        "bbox": [
+            114,
+            159,
+            610,
+            273
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/ede7379a89d067106e339465d2bf6014d7309a1a83ccc56232003387a57d3167.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            630,
+            115,
+            887,
+            285
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(3) 输出电路",
+        "text_level": 2,
+        "bbox": [
+            152,
+            275,
+            263,
+            291
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "振荡时 $\\mathrm { T } _ { 2 }$ 导通， $\\mathrm { T } _ { 3 }$ 截止，直流继电器KA的线圈不通电。停振时，T2截止，T3导通，KA通电，以控制其他电路的通断。 ${ \\boldsymbol { \\cdot } } { \\boldsymbol { \\mathrm { T } } } _ { 2 }$ $\\mathcal { T } _ { 3 }$",
+        "bbox": [
+            115,
+            293,
+            610,
+            331
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "图 9.1.5感应头",
+        "bbox": [
+            690,
+            293,
+            823,
+            309
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "text_level": 2,
+        "bbox": [
+            117,
+            354,
+            248,
+            370
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "9.1.1 试说明振荡条件、振荡建立和振荡稳定三个问题。",
+        "bbox": [
+            115,
+            373,
+            544,
+            388
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "9.1.2 从 $ { \\vert A _ { z } F \\vert } > 1$ 到 $ { | \\begin{array} { l l } { A _ { \\upsilon } F  { | = 1 } } \\end{array}  }$ 是自激振荡的建立过程，在此过程中哪个量减小了？",
+        "bbox": [
+            115,
+            392,
+            742,
+            409
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "9.1.3 正弦波振荡电路中为什么要有选频电路？没有它是否也能产生振荡？这时输出的是不是正弦信号？",
+        "bbox": [
+            115,
+            410,
+            912,
+            448
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "9.2 非正弦波信号发生电路",
+        "text_level": 2,
+        "bbox": [
+            342,
+            470,
+            689,
+            493
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "9.2.1方波发生器",
+        "text_level": 2,
+        "bbox": [
+            159,
+            525,
+            356,
+            545
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "方波电压常用于数字电路中作为信号源。图9.2.1(a)所示是一种方波发生器的电路。图中：运算放大器作滞回比较器用： $\\mathrm { D } _ { 2 }$ 是双向稳压二极管，使输出电压的幅值被限制为 $+ U _ { z }$ 或 $- U _ { z } ; R _ { z }$ 上的电压 $U _ { \\Re }$ 是输出电压幅值的一部分，即",
+        "bbox": [
+            117,
+            556,
+            915,
+            619
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/ce8175490a20a6e85b38741e7d5e2c70997c6b5bc49fee7dde0c7a141f5ad55c.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            211,
+            627,
+            462,
+            789
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/731692e6c6f8890903b996b108ebcaa29e097d2c44b652e8d8429f3941f61356.jpg",
+        "image_caption": [
+            "(b)",
+            "图 9.2.1 方波发生器",
+            "(a) 电路；（b)波形"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            507,
+            633,
+            825,
+            804
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d28691f207363ec30bd895597595aa35f508c6548c8a53766c1bcdbc2e30c5e4.jpg",
+        "text": "$$\nU _ { \\mathrm { R } } = \\pm \\frac { R _ { 2 } } { R _ { 1 } + R _ { 2 } } \\cdot U _ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            442,
+            882,
+            600,
+            922
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "316",
+        "bbox": [
+            70,
+            64,
+            107,
+            78
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            115,
+            27,
+            193,
+            85
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "第9章 信号发生电路",
+        "bbox": [
+            211,
+            60,
+            408,
+            77
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "加在同相输入端，作为参考电压； $u _ { c }$ 加在反相输入端， $u _ { c }$ 和 $U _ { \\Re }$ 相比较从而决定 $\\scriptstyle { u _ { 0 } }$ 的极性； $R _ { 3 }$   \n是限流电阻。",
+        "bbox": [
+            55,
+            107,
+            840,
+            146
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "电路的工作已稳定后，当 $u _ { 0 }$ 为 $+ U _ { z }$ 时， $U _ { \\mathtt { R } }$ 也为正值;这时 $u _ { c } < U _ { \\mathrm { R } } , u _ { 0 }$ 通过 $R _ { \\mathtt { F } }$ 对电容C充电， ${ \\boldsymbol { u } } _ { c }$ 按指数规律增长。当 $u _ { c }$ 增长到等于 $U _ { \\mathrm { R } }$ 时， $u _ { 0 }$ 即由 $+ U _ { z }$ 变为 $- U _ { z } , U _ { \\mathrm { { R } } }$ 也变为负值。电容C开始通过 $R _ { \\mathtt { F } }$ 放电，而后反向充电。当充电到 $u _ { c }$ 等于 $- U _ { \\mathrm { { R } } }$ 时， $u _ { 0 }$ 即由 $- U _ { z }$ 又变为 $+ U _ { z }$ 如此周期性地变化，在输出端得到的是方波电压，在电容器两端产生的是三角波电压，如图9.2.1(b)所示。",
+        "bbox": [
+            53,
+            149,
+            842,
+            253
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "9.2.2三角波发生器",
+        "text_level": 2,
+        "bbox": [
+            92,
+            266,
+            309,
+            286
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "在上述的方波发生器中， $R _ { \\mathtt { F } }$ 和C所构成的实为一积分电路，方波电压 $\\scriptstyle { u _ { 0 } }$ 经积分后得出三角波电压 $u _ { c } 。$ 如将此三角波电压作为输出信号，就成为三角波发生器。",
+        "bbox": [
+            53,
+            298,
+            836,
+            340
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "另外，如果在方波发生器的输出端接一个积分电路，以替代图9.2.1(a)中的 $R _ { \\mathrm { F } } C$ 电路，并将 $R _ { 2 }$ 的一端改接到后者的输出端，也构成三角波发生器，其电路和波形如图9.2.2所示。运算放大器 $\\mathbf { A } _ { 1 }$ 所组成的电路就成为比较器， $\\mathbf { A } _ { 2 }$ 组成积分电路。",
+        "bbox": [
+            52,
+            342,
+            838,
+            404
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/10ac4d3d2544e25e37e31c51acf1f688341596426ca27c66b44a6ea843dac5c7.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            107,
+            423,
+            515,
+            576
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/244f34d2e26987592867f40a54de64d2051b4d2993df46a8ddb02b111fa48d22.jpg",
+        "image_caption": [
+            "(b)",
+            "图9.2.2三角波发生器",
+            "(a) 电路；(b) 波形"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            556,
+            417,
+            779,
+            580
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "电路的工作稳定后，当 $\\boldsymbol { u } _ { 0 1 }$ 为 $- U _ { z }$ 时，可应用叠加定理求出 $\\mathbf { A } _ { 1 }$ 同相输入端的电位",
+        "bbox": [
+            90,
+            668,
+            766,
+            686
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a3334963389be6efa570eccf87b3867253ec9ffe4df4b76c18cb36286c9028d2.jpg",
+        "text": "$$\nu _ { 1 ^ { + } } = \\frac { R _ { 2 } } { R _ { 1 } + R _ { 2 } } ( - U _ { 2 } ) + \\frac { R _ { 1 } } { R _ { 1 } + R _ { 2 } } u _ { 0 }\\tag{9.2.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            321,
+            690,
+            563,
+            730
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "式中，第一项是 $\\mathbf { A } _ { 1 }$ 的输出电压 $\\boldsymbol { u } _ { 0 1 }$ 单独作用时 $( \\mathrm { { A } } _ { 2 }$ 的输出端接“地”短路，即 $u _ { 0 } = 0 ) \\mathrm { A } _ { 1 }$ 的同相输入端的电位;第二项是 $\\mathbf { A } _ { 2 }$ 的输出电压 $\\scriptstyle { u _ { 0 } }$ 单独作用时 $( \\mathrm { { A } } _ { 1 }$ 的输出端接“地”短路，即 $u _ { 0 1 } =$ 0) $\\mathbf { A } _ { 1 }$ 的同相输入端的电位。比较器的参考电压 $U _ { \\scriptscriptstyle \\mathrm { R } } = u _ { \\scriptscriptstyle 1 - } = 0$ 。要使 $\\boldsymbol { u } _ { 0 1 }$ 从 $- U _ { z }$ 变为 $+ U _ { z }$ ,必须有 $u _ { \\scriptscriptstyle { 1 + } } = u _ { \\scriptscriptstyle { 1 - } } = 0$ ,这时可从式(9.2.1)得出",
+        "bbox": [
+            48,
+            733,
+            833,
+            820
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d77797fbb9a1b00767afc9df81d716c8be57b4b3508fca45ecfb6c4ab54477fb.jpg",
+        "text": "$$\nu _ { 0 } = { \\frac { R _ { 2 } } { R _ { 1 } } } U _ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            824,
+            484,
+            863
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "即当 $\\scriptstyle { \\overline { { u _ { 0 } } } }$ 上升到 $| \\frac { R _ { 2 } } { R _ { 1 } } \\rangle$ U2时， $\\boldsymbol { u } _ { 0 1 }$ 才能从 $- { \\cal U } _ { z }$ 变为 $+ { \\cal U } _ { z }$",
+        "bbox": [
+            45,
+            868,
+            452,
+            907
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "同理，当 $\\boldsymbol { u } _ { 0 1 }$ 为 $+ U _ { z }$ 时， $\\mathbf { A } _ { 1 }$ 同相输入端的电位为",
+        "bbox": [
+            87,
+            912,
+            480,
+            929
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "9.2 非正弦波信号发生电路",
+        "bbox": [
+            504,
+            65,
+            746,
+            82
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            764,
+            33,
+            828,
+            87
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "317",
+        "bbox": [
+            850,
+            65,
+            885,
+            82
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a895a676dafb5daa206722c5c36429720cafa6c8d79be58a076fd08aaceee235.jpg",
+        "text": "$$\nu _ { 1 + } = \\frac { R _ { 2 } } { R _ { 1 } + R _ { 2 } } U _ { 2 } + \\frac { R _ { 1 } } { R _ { 1 } + R _ { 2 } } u _ { 0 }\\tag{9.2.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            405,
+            103,
+            616,
+            145
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "要使 ${ \\boldsymbol { u } } _ { 0 1 }$ 从 $+ U _ { z }$ 变为 $- U _ { z }$ ,也必须有 $u _ { 1 + } = u _ { 1 - } = 0$ ,这时",
+        "bbox": [
+            112,
+            154,
+            561,
+            173
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ad3e5790cbd4a978496e5aa71a2c69417146084c145975c57d1ee1aa1ea56ecf.jpg",
+        "text": "$$\nu _ { 0 } = - \\frac { R _ { 2 } } { R _ { 1 } } U _ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            460,
+            183,
+            563,
+            222
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "如此周期性地变化， $\\mathbf { A } _ { 1 }$ 输出的是方波电压 $u _ { 0 1 }$ $\\mathbf { A } _ { 2 }$ 输出的是三角波电压 $u _ { 0 \\circ }$ 所以图9.2.2(a)所示的也称为方波-三角波发生器电路。",
+        "bbox": [
+            114,
+            225,
+            910,
+            268
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "9.2.3 锯齿波发生器",
+        "text_level": 2,
+        "bbox": [
+            152,
+            279,
+            378,
+            300
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "锯齿波电压在示波器、数字仪表等电子设备中作为扫描之用。锯齿波发生器的电路与上述的三角波发生器的电路基本相同，只是积分电路反相输入端的电阻 $R _ { 4 }$ 分为两路，使正、负向积分的时间常数大小不等，故两者积分速率明显不等。图9.2.3所示是锯齿波发生器的电路和波形。",
+        "bbox": [
+            114,
+            311,
+            912,
+            395
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/cb603f1aa5dead5e079ae031db5bd8fe674f5377c9a98fe5a5dd86c6719f924f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            285,
+            406,
+            744,
+            546
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/9db830e248485923e8dc56db4003ce011ea9f0a7f89c73e73e9aa4e317c11005.jpg",
+        "image_caption": [
+            "(a)",
+            "图9.2.3 锯齿波发生器",
+            "(a) 电路；(b) 波形"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            393,
+            577,
+            642,
+            797
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "当 $\\boldsymbol { u } _ { 0 1 }$ 为 $+ U _ { z }$ 时，二极管D导通，故积分时间常数为 $( R _ { 4 } / / R _ { 4 } ^ { \\prime } ) C _ { F }$ ,远小于 $u _ { 0 1 }$ 为 $- { \\boldsymbol { U } } _ { z }$ 时的积分时间常数 $R _ { 4 } C _ { F 0 }$ 可见，正、负向积分的速率相差很大， $T _ { 2 } \\ll T _ { 1 }$ ，从而形成锯齿波电压。",
+        "bbox": [
+            121,
+            857,
+            915,
+            898
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "318",
+        "bbox": [
+            68,
+            64,
+            107,
+            80
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            114,
+            29,
+            193,
+            87
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "第9章 信号发生电路",
+        "bbox": [
+            210,
+            61,
+            410,
+            79
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "bbox": [
+            52,
+            103,
+            181,
+            121
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "9.2.1 如何通过改造方波发生器获得矩形波输出？试画出实现电路及波形。",
+        "bbox": [
+            48,
+            120,
+            615,
+            140
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "9.3555 集成定时器及其应用",
+        "text_level": 2,
+        "bbox": [
+            253,
+            159,
+            628,
+            183
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "555集成定时器是一种数字电路和模拟电路相结合的数模混合中规模集成电路，设计巧妙，价格低廉，性能稳定，应用极其灵活。只通过其外部加少量的元件和适当连接，就可以构成单稳态电路、多谐振荡电路和施密特触发器电路。广泛应用于仪器仪表、电子测量、家用电器、工业控制、检测报警等方面。",
+        "bbox": [
+            48,
+            202,
+            835,
+            291
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "9.3.1555集成定时器",
+        "text_level": 2,
+        "bbox": [
+            89,
+            302,
+            329,
+            323
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "用双极型工艺制作的555集成定时器称为555;用CMOS工艺制作的称为7555。两者的引脚编号和功能是一致的，它们的结构及工作原理基本相同。556和7556分别为双定时器，即一个芯片中有两个555和7555。不同厂家的同型号产品在参数上略有差别，使用时应该阅读相应的产品手册。通常，双极型555集成定时器具有较大的驱动能力，而CMOS型555集成定时器具有低功耗、输入阻抗高等优点。",
+        "bbox": [
+            50,
+            330,
+            836,
+            438
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "今以双极型555集成定时器CB555为例进行分析，其内部电路和引脚排列如图9.3.1所示。",
+        "bbox": [
+            52,
+            436,
+            835,
+            482
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/ad4709b4f43b91635453d24d43079b9b4e04e0e451270ba20172022b4ff67785.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            65,
+            489,
+            600,
+            822
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/45757da2130f533786c4e66d958ce36a607dbca1b4746355e0a1aa598dd718e7.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "555集成定时器实物图"
+        ],
+        "bbox": [
+            842,
+            557,
+            922,
+            614
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "chart",
+        "img_path": "images/8096beb661124b602cc3d488af1b65c8fca984ce31bff0d22b1ef46b2290537d.jpg",
+        "content": "",
+        "chart_caption": [
+            "(b)",
+            "图 9.3.1 CB555 集成定时器",
+            "(a) 内部电路；(b) 引脚排列图"
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            642,
+            686,
+            830,
+            802
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "CB555定时器含有两个电压比较器C₁和C2、一个由与非门组成的基本RS触发器、一个 $\\mathbf { C } _ { 1 }$ ${ \\mathrm { C } } _ { 2 }$ 与门、一个非门、一个放电晶体管T以及由3个5kΩ的电阻组成的分压器。当5脚无外接电压时，比较器 $\\mathsf C _ { 1 }$ 的参考电压为 $\\frac { 2 } { 3 } \\boldsymbol { U } _ { \\mathrm { c c } }$ ,加在同相输入端； ${ \\mathrm { C } } _ { 2 }$ 的参考电压为 $\\frac { 1 } { 3 } \\boldsymbol { U } _ { \\mathrm { c c } }$ ,加在反相输入端。两者均由分压器取得。各引脚的功能如下：",
+        "bbox": [
+            57,
+            884,
+            843,
+            931
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "9.3555 集成定时器及其应用",
+        "bbox": [
+            480,
+            54,
+            736,
+            73
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            754,
+            20,
+            823,
+            78
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "319",
+        "bbox": [
+            840,
+            53,
+            878,
+            70
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            117,
+            99,
+            910,
+            160
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "2为低电平触发端(TL)。当2端的输入电压 $u _ { \\perp }$ 高于 $\\frac { 1 } { 3 } { U _ { \\mathrm { c c } } }$ 时， ${ \\mathrm { C } } _ { 2 }$ 的输出为1;当输人电压低于 $\\frac { 1 } { 3 } { U _ { \\mathrm { c c } } }$ 时， $\\mathrm { C } _ { 2 }$ 的输出为0,使基本 RS 触发器置1。",
+        "bbox": [
+            117,
+            164,
+            909,
+            235
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "6为高电平触发端(TH)。当输入电压 $u _ { \\mathrm { { I I } } }$ 低于 $\\frac { 2 } { 3 } { U _ { \\mathrm { c c } } }$ 时， $\\mathsf C _ { 1 }$ 的输出为1;当输入电压高于$\\frac { 2 } { 3 } { \\cal U } _ { \\mathrm { c c } }$ 时 $\\mathbf { \\Delta } , \\mathbf { C _ { 1 } }$ 的输出为0,使触发器置 $\\mathbf { 0 } _ { \\circ }$",
+        "bbox": [
+            119,
+            240,
+            910,
+            313
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4为复位端(RST)，由此输入负脉冲(或使其电位低于0.7V)而使触发器直接复位(置0)。",
+        "bbox": [
+            119,
+            317,
+            910,
+            356
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "5为电压控制端(VC)，在此端可外加一电压以改变比较器的参考电压。不用时，经0.01μF的电容接“地”，以防止干扰的引入。",
+        "bbox": [
+            117,
+            360,
+            910,
+            399
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "7为放电端(DIS)，当与门的输出端为1时，放电晶体管T导通，外接电容元件通过T放电。",
+        "bbox": [
+            117,
+            403,
+            912,
+            442
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "3为输出端(OUT)，输出电流可达200mA，由此可直接驱动继电器、发光二极管、扬声器、指示灯等。输出高电压约低于电源电压 $U _ { \\mathrm { c c } } 1 { \\sim } 3 \\mathrm { ~ V ~ } _ { \\ }$ 9",
+        "bbox": [
+            119,
+            444,
+            910,
+            485
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "8为电源端 $( U _ { \\mathrm { c c } } )$ ,可在5\\~18V范围内使用。",
+        "bbox": [
+            159,
+            487,
+            551,
+            505
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "1 为接“地”端(GND)。",
+        "bbox": [
+            159,
+            508,
+            361,
+            525
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "上述CB555 定时器的工作原理可列表9.3.1来说明。",
+        "bbox": [
+            161,
+            529,
+            613,
+            546
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "table",
+        "img_path": "images/bbf20e9517d861c20ff8db7f4739a7b5e5f6d8578c7731b5823dcf490729c35d.jpg",
+        "table_caption": [
+            "表9.3.1 CB555 定时器的工作原理说明表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td> $\\overline { { R _ { \\mathrm { ~ p ~ } } ^ { \\prime } } }$ </td><td> $u _ { \\mathfrak { U } }$ </td><td> $u _ { \\perp }$ </td><td> $\\overline { { R } } _ { \\mathrm { { p } } }$ </td><td> $\\overline { { S } } _ { \\mathrm { { p } } }$ </td><td>Q</td><td> $\\scriptstyle { \\boldsymbol { u } } _ { 0 }$ </td><td>T</td></tr><tr><td>0</td><td>×</td><td>×</td><td>×</td><td>×</td><td>×</td><td>低电平电压(0)</td><td>导通</td></tr><tr><td>1</td><td> $> \\frac { 2 } { 3 } U _ { \\mathrm { c c } }$ </td><td> $> \\frac { 1 } { 3 } U _ { \\mathrm { c c } }$ </td><td>0</td><td>1</td><td>0</td><td>低电平电压(0)</td><td>导通</td></tr><tr><td>1</td><td> $< \\frac { 2 } { 3 } > c c$ </td><td> $< \\frac { 1 } { 3 } U _ { \\mathrm { c c } }$ </td><td>1</td><td>0</td><td>1</td><td>高电平电压(1)</td><td>截止</td></tr><tr><td>1</td><td> $< \\frac { 2 } { 3 } v _ { \\alpha }$ </td><td> $> \\frac { 1 } { 3 } U _ { \\mathrm { c c } }$ </td><td>1</td><td>1</td><td>保持</td><td>保持</td><td>保持</td></tr></table>",
+        "bbox": [
+            121,
+            575,
+            909,
+            763
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "9.3.2 由555 定时器组成的单稳态触发器",
+        "text_level": 2,
+        "bbox": [
+            157,
+            789,
+            584,
+            809
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "前面讲述的都是双稳态触发器，它有两个稳定状态，从一个稳定状态翻转为另一个稳定状态必须靠信号脉冲进行触发，脉冲消失后，稳定状态能一直保持下去。单稳态触发器与此不同，在触发信号未加之前，触发器处于稳定状态，经信号触发后，触发器翻转，但新的状态只能暂时保持(暂稳状态)，经过一定时间(由电路参数决定)后自动翻转到原来的稳定状态。所以只有一个稳定状态，这是“单稳态”名称的由来。",
+        "bbox": [
+            115,
+            821,
+            910,
+            926
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "320",
+        "bbox": [
+            73,
+            61,
+            110,
+            77
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            119,
+            26,
+            196,
+            85
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "第9章信号发生电路",
+        "bbox": [
+            213,
+            59,
+            410,
+            77
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "图9.3.2(a)和(b)所示是由 CB555定时器组成的单稳态触发器。R 和C是外接元件,负触发脉冲由2端输入。下面对照图9.3.2(c)所示的波形图进行分析。",
+        "bbox": [
+            53,
+            104,
+            840,
+            146
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/fead01eabcae92b7ac90a530ba5aeb2642e02a8c0f2fbdf1551fc59dd29c43b3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            132,
+            156,
+            731,
+            482
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/d61126015dedac3b1a42c79ea3a82a01daa73c933b059e431035d0b9ddc90dec.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            176,
+            552,
+            400,
+            734
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/9dcd026baf2ddd23a03562863d9601f1fc6a05882def2999e6f793ebbdd35c56.jpg",
+        "image_caption": [
+            "图9.3.2 由 CB555 定时器组成的单稳态触发器",
+            "(a) 电路图；（b) 接线图；（c) 波形图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            492,
+            489,
+            761,
+            738
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "1. 稳定状态 $( O \\sim t _ { 1 } )$",
+        "bbox": [
+            92,
+            814,
+            258,
+            832
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "在t， 以前，触发脉冲尚未输入，u为高电平电压(1)，其值大于 $t _ { 1 }$ $u _ { 1 }$ $\\frac { 1 } { 3 } { U _ { \\mathrm { c c } } }$ ,故比较器 $\\mathrm { C } _ { 2 }$ 的输出 $\\overline { { S } } _ { \\mathrm { { D } } }$ 为 $\\mathbf { 1 } _ { \\circ }$ 若触发器的原状态 $\\stackrel { \\ O } { Q } = { \\bf 0 } , \\stackrel { \\ O } { Q } = { \\bf 1 }$ ,则晶体管T饱和导通， $\\overline { { u _ { c } \\approx 0 . 3 ~ \\mathrm { V } } }$ ,故 $\\overline { { \\mathbf { C } _ { 1 } } }$ 的输出 $R _ { \\mathrm { p } }$ 也为1，触发器的状态保持不变。若原状态 $Q = 1 , { \\overline { { Q } } } = \\mathbf { 0 }$ ,则T截止， $U _ { \\mathrm { c c } }$ 通过R 对电容C 充电，当 $u _ { c }$ 上升略高于 $\\frac { 2 } { 3 } { U _ { \\mathrm { c c } } }$ 时，比较器 $\\mathrm { C } _ { 1 }$ 的输出 $\\overline { { R } } _ { \\mathrm { { p } } }$ 为0,使触发器翻转为 $Q = \\mathbf { 0 } , \\overline { { Q } } = \\mathbf { 1 }$ 0可见,在稳定状态时，基本RS触发器输出Q=0,即输出电压u。为低电平电压(0)。 $u _ { 0 }$",
+        "bbox": [
+            16,
+            835,
+            838,
+            931
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "9.3555 集成定时器及其应用",
+        "bbox": [
+            487,
+            63,
+            742,
+            79
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            761,
+            27,
+            838,
+            86
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "321",
+        "bbox": [
+            848,
+            61,
+            884,
+            78
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            124,
+            103,
+            878,
+            161
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "2. 暂稳状态 $( t _ { 1 } \\sim t _ { 2 } )$",
+        "text_level": 2,
+        "bbox": [
+            163,
+            166,
+            332,
+            183
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "在t，时刻，输入触发负脉冲，其幅度低于 $t _ { 1 }$ $\\frac { 1 } { 3 } { \\cal U } _ { \\sf c c }$ ,故 $\\mathrm { C } _ { 2 }$ 的输出 $\\overline { { S } } _ { \\mathrm { { D } } }$ 为0,将触发器置1， $u _ { 0 }$ 由低电平电压(0)变为高电平电压(1)，电路进入暂稳状态。这时放电管T截止，电源又对电容充电。当 ${ \\boldsymbol { \\mathbf { \\mathit { u } } } } _ { c }$ 上升略高于 $\\frac { 2 } { 3 } { U _ { \\mathrm { c c } } }$ 时(在 t， 时刻)， $t _ { 2 }$ $\\mathbf { C } _ { 1 }$ 的输出 $\\overline { { R } } _ { \\mathrm { p } }$ 为0,从而使触发器自动翻转到Q=0的稳定状态。此后电容C迅速放电，使 $u _ { c } < \\frac { 2 } { 3 } U _ { \\mathrm { c c } }$ ,而 $u _ { 1 } > \\frac { 1 } { 3 } U _ { \\mathrm { c c } }$ ,于是 $\\overline { { R } } _ { \\mathrm { D } } = \\overline { { S } } _ { \\mathrm { D } } = { \\bf 1 }$ ,触发器保持0态不变， $u _ { 0 }$ 也为低电平电压(0)。",
+        "bbox": [
+            124,
+            185,
+            924,
+            335
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "输出的是矩形脉冲，其宽度(暂稳状态持续时间)",
+        "bbox": [
+            166,
+            335,
+            589,
+            354
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5ce4df02450282bc1fcb936cc774653dce70de6511ae2a8c3a1abe08654690d4.jpg",
+        "text": "$$\nt _ { \\mathrm { p } } = R C \\ln 3 = 1 . 1 R C\\tag{9.3.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            438,
+            356,
+            610,
+            375
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "单稳态触发器常用于脉冲整形和定时控制等方面。",
+        "bbox": [
+            168,
+            378,
+            608,
+            395
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(1)由上式可知，改变RC值，可改变脉冲宽度 $t _ { p }$ ,从而可以进行定时控制。例如在图9.3.3中，单稳态触发器输出的是一宽度为 $t _ { p }$ 的矩形脉冲 $u _ { \\mathrm { B } }$ ,把它作为与门的输人信号之一，只有在它存在的 $t _ { p }$ 时间内(譬如1 s内)，信号 $u _ { \\kappa }$ 才能通过与门。",
+        "bbox": [
+            126,
+            398,
+            926,
+            462
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/48f8e29a14c814ad7fc269653b581cde139b278e68f69c082318b77a1062175b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            277,
+            577,
+            541,
+            673
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/4af8d8d61a1fd357b7b71cc3beb00b2693f269e0a2caea58dcd293521c927e41.jpg",
+        "image_caption": [
+            "(a)",
+            "图9.3.3 单稳态触发器的定时控制"
+        ],
+        "image_footnote": [
+            "(a) 电路示意图；(b) 波形图"
+        ],
+        "bbox": [
+            583,
+            472,
+            774,
+            694
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(2)输入脉冲的波形往往是不规则的(例如由光电管构成的脉冲源)，边沿不陡，幅度不齐，不能直接输入数字装置，需要经单稳态触发器或另外某种触发器整形。因为单稳态触发器的输出只有1和0两种状态，在RC值一定时，就可得到幅度和宽度一定的方波输出脉冲，如图9.3.4所示。",
+        "bbox": [
+            126,
+            756,
+            926,
+            840
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "9.3.3由555 定时器组成的多谐振荡器",
+        "text_level": 2,
+        "bbox": [
+            166,
+            852,
+            573,
+            872
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "多谐振荡器也称无稳态触发器，它没有稳定状态，且无须外加触发脉冲，就能输出一定频率的矩形脉冲(自激振荡)。因为方波含有丰富的谐波，故称为多谐振荡器。多谐振荡器是常用的一种方波发生器。触发器和时序电路中的时钟脉冲一般是由多谐振荡器产生的。",
+        "bbox": [
+            127,
+            884,
+            926,
+            926
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "322",
+        "bbox": [
+            77,
+            63,
+            114,
+            78
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            122,
+            28,
+            200,
+            85
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "第9章 信号发生电路",
+        "bbox": [
+            220,
+            60,
+            418,
+            78
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/56b105575fc31f50ec5f0a9adeeaeb101ce35f4783b2166accae8a5d8bd4df52.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            124,
+            105,
+            416,
+            200
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/f5f0473db29d4a9c76e190fc5bfadabdc3982dd4e65451f9c58d3fe395ac5b39.jpg",
+        "image_caption": [
+            "图 9.3.4 脉冲整形"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            485,
+            107,
+            779,
+            199
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            57,
+            236,
+            847,
+            278
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "图9.3.5(a)和(b)所示是由CB555定时器组成的多谐振荡器。 $R _ { 1 } , R _ { 2 }$ 和C是外接元件。",
+        "bbox": [
+            95,
+            279,
+            847,
+            299
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/8b2f2a63cde7328fffd158d93db69f9120484220a6c88e336e92f057a7fc26e2.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            121,
+            310,
+            746,
+            626
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/bd92e33a7a23edcee9e9f325fa2b364d7c3b45e48e4d0a00d7056f04619dfabc.jpg",
+        "image_caption": [
+            "(b)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            119,
+            661,
+            342,
+            847
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "chart",
+        "img_path": "images/72b3b56af26fa7152ae7e950fb8f1f499530258f3dc6b2efe3058eb4ffeb53a0.jpg",
+        "content": "",
+        "chart_caption": [
+            "(c)",
+            "图9.3.5由CB555定时器组成的多谐振荡器"
+        ],
+        "chart_footnote": [
+            "(a) 电路图；（b) 接线图；（c) 波形图"
+        ],
+        "bbox": [
+            418,
+            633,
+            786,
+            850
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "9.3555集成定时器及其应用",
+        "bbox": [
+            494,
+            61,
+            752,
+            78
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            769,
+            28,
+            838,
+            85
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "323",
+        "bbox": [
+            855,
+            61,
+            894,
+            77
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "接通电源 $U _ { \\mathrm { c c } }$ 后，它经 $R _ { 1 }$ 和 $R _ { 2 }$ 对电容C充电， $u _ { c }$ 上升。当 $0 < u _ { c } < \\frac { 1 } { 3 } U _ { \\mathrm { c c } }$ 时， $\\overline { { S } } _ { \\mathrm { D } } = \\bf { 0 } , \\overline { { R } } _ { \\mathrm { D } } =$ 1.将触发器置1,u。为高电平电压(1)。当 $\\boldsymbol { u } _ { 0 }$ $\\frac { 1 } { 3 } U _ { \\mathrm { c c } } < u _ { c } < \\frac { 2 } { 3 } U _ { \\mathrm { c c } }$ 时 $\\overline { { S } } _ { \\mathrm { D } } = { 1 , } \\overline { { R } } _ { \\mathrm { D } } = { 1 }$ ,触发器状态保持不变，u。仍为高电平电压(1)。当 $\\boldsymbol { \\mathscr { u } } _ { 0 }$ $u _ { c }$ 上升略高于 $\\frac { 2 } { 3 } { U _ { \\mathrm { c c } } }$ 时，比较器 ${ \\mathrm { C } } _ { 1 }$ 的输出 $\\overline { { R } } _ { \\mathrm { { p } } }$ 为0,将触发器置 $\\mathbf { 0 } _ { \\mathbf { \\theta } } , u _ { \\mathbf { 0 } }$ 为低电平电压(0)。这时放电管T导通，电容C通过 $R _ { 2 }$ 和T放电， $u _ { c }$ 下降。当${ { u } _ { c } } \\mathrm { ~ \\ i ~ }$ 下降略低于 $\\frac { 1 } { 3 } \\boldsymbol { U } _ { \\mathrm { c c } }$ 时，比较器 $\\mathrm { C } _ { 2 }$ 的输出 $\\overline { { S } } _ { \\mathrm { { p } } }$ 为0,将触发器置1,u。又由低电平电压(0)变为 $\\boldsymbol { u } _ { \\boldsymbol { o } }$ 高电平电压(1)。这时放电管T截止， $U _ { \\infty }$ 又经 $R _ { 1 }$ 和 $R _ { 2 }$ 对电容C充电。如此重复上述过程，$\\boldsymbol { u } _ { 0 }$ 为连续的方波，如图9.3.5(c)所示。",
+        "bbox": [
+            114,
+            104,
+            914,
+            328
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "第一个暂稳状态的脉冲宽度 $t _ { \\mathsf { p l } }$ ，即电容C充电的时间",
+        "bbox": [
+            156,
+            329,
+            626,
+            347
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/282881b4f44f22524dbbd3961f24837a15a3c37154f384bbe5bca155783d52d3.jpg",
+        "text": "$$\nt _ { \\mathrm { p l } } \\approx \\left( R _ { \\mathrm { 1 } } + R _ { \\mathrm { 2 } } \\right) C \\ln 2 = 0 . 7 \\left( R _ { \\mathrm { 1 } } + R _ { \\mathrm { 2 } } \\right) C\\tag{9.3.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            361,
+            349,
+            672,
+            368
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "第二个暂稳状态的脉冲宽度 $t _ { \\mathrm { p 2 } }$ ，即电容C放电的时间",
+        "bbox": [
+            157,
+            372,
+            626,
+            390
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6118f13dde572c5af77970ca60fd10f06d7791106797607e2ffc8c497e15c819.jpg",
+        "text": "$$\nt _ { _ { p 2 } } { \\approx } R _ { 2 } C \\ln 2 = 0 . 7 ~ R _ { 2 } C\\tag{9.3.3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            413,
+            392,
+            620,
+            412
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "振荡周期",
+        "bbox": [
+            157,
+            413,
+            248,
+            431
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0dfc18d85adaf061ed6730574a40ee2e833b12890c1007aefd3f89ee1c609543.jpg",
+        "text": "$$\nT { = } t _ { \\mathrm { p } 1 } { + } t _ { \\mathrm { p } 2 } { \\approx } 0 . 7 ( R _ { 1 } { + } 2 R _ { 2 } ) C\\tag{9.3.4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            401,
+            435,
+            633,
+            455
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "振荡频率",
+        "bbox": [
+            159,
+            456,
+            250,
+            474
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/61e3044f0ad9420e1f542d0869e2feaa0f428322fededb4f0499f539ac8ef4d8.jpg",
+        "text": "$$\nf { = } \\frac { 1 } { T } { = } \\frac { 1 { . 4 3 } } { ( R _ { 1 } { + } 2 R _ { 2 } ) C }\\tag{9.3.5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            430,
+            478,
+            601,
+            514
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "由555 定时器组成的振荡器，最高工作频率可达300kHz。",
+        "bbox": [
+            157,
+            518,
+            660,
+            536
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "输出波形的占空比",
+        "bbox": [
+            157,
+            539,
+            329,
+            557
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7d3d5c3b0f53dc43f9430cae49005a7a86d6a3a3bbfd50c8d0eac6de73ee3683.jpg",
+        "text": "$$\nD = \\frac { t _ { \\mathrm { p 1 } } } { t _ { \\mathrm { p 1 } } + t _ { \\mathrm { p 2 } } } { = } \\frac { R _ { 1 } + R _ { 2 } } { R _ { 1 } + 2 R _ { 2 } }\\tag{9.3.6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            272,
+            562,
+            442,
+            601
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "图9.3.6所示是占空比可调的多谐振荡器。图中用 $\\mathbf { D } _ { 1 }$ 和 $\\mathrm { D } _ { 2 }$ 两只二极管将电容C的充、放电电路分开，并接一电位器 $R _ { \\mathfrak { p } }$ 0",
+        "bbox": [
+            115,
+            604,
+            593,
+            664
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "充电电路：",
+        "bbox": [
+            157,
+            668,
+            257,
+            684
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/15923f2803fe0be39269450ff66e52fb8fecea45cc6e4f9a209b1e18cbc22886.jpg",
+        "text": "$$\nU _ { \\mathrm { c c } } { \\longrightarrow } R _ { 1 } ^ { \\prime } { \\longrightarrow } \\mathrm { D } _ { 1 } { \\longrightarrow } C { \\longrightarrow } ^ { \\ast } \\pm { \\not \\in } ^ { \\prime \\prime }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            243,
+            688,
+            470,
+            706
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "放电电路：",
+        "bbox": [
+            159,
+            709,
+            257,
+            727
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3bb2c4ebc18256940a7824cc37d41df1d1e0aae87974a95715efa90a480b394f.jpg",
+        "text": "$$\nC \\to \\mathrm { D } _ { 2 } { \\to } R _ { 2 } ^ { \\prime } { \\to } \\mathrm { T } \\to { } ^ { \\infty } \\dag \\dag \\downarrow ^ { \\prime \\prime }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            252,
+            731,
+            460,
+            749
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "充电和放电的时间分别为",
+        "bbox": [
+            157,
+            752,
+            388,
+            769
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/1c3e43a20fad8fc9592cd1b952e301ac8e27b8280c0fe8afee803e4d719c6de1.jpg",
+        "image_caption": [
+            "图9.3.6 占空比可调的多谐振荡器"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            615,
+            570,
+            887,
+            757
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ffa42fef6c8b2c31e7e9d6ad6e53786bfbcff47b201827f3e3a0fd58b67a2455.jpg",
+        "text": "$$\nt _ { \\mathrm { p 1 } } { \\approx } 0 . 7 R _ { 1 } ^ { \\prime } C , \\quad t _ { \\mathrm { p 2 } } { \\approx } 0 . 7 R _ { 2 } ^ { \\prime } C\n$$",
+        "text_format": "latex",
+        "bbox": [
+            235,
+            772,
+            480,
+            793
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "占空比为",
+        "bbox": [
+            161,
+            795,
+            248,
+            812
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/61a4d5b2f160fab3b379f3764a38e3f4505c1a1e409c39500d49a2f9c8b7d85a.jpg",
+        "text": "$$\nD = { \\frac { t _ { \\mathsf { p } 1 } } { t _ { \\mathsf { p } 1 } + t _ { \\mathsf { p } 2 } } } = { \\frac { R _ { 1 } ^ { \\prime } } { R _ { 1 } ^ { \\prime } + R _ { 2 } ^ { \\prime } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            436,
+            818,
+            598,
+            857
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "下面举一例进一步说明由555定时器组成的多谐振荡器的工作原理。",
+        "bbox": [
+            159,
+            860,
+            759,
+            878
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "图9.3.7(a)所示是由两个多谐振荡器构成的模拟声响发生器。调节定时元件 $R _ { 1 1 } , R _ { 1 2 } , C _ { 1 }$ 使第1个振荡器的振荡频率为1Hz,调节 $R _ { 2 1 } , R _ { 2 2 } , C _ { 2 }$ 使第2个振荡器的振荡频率为2kHz。",
+        "bbox": [
+            117,
+            882,
+            915,
+            923
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "324",
+        "bbox": [
+            68,
+            63,
+            105,
+            77
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            114,
+            27,
+            193,
+            84
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "第9章 信号发生电路",
+        "bbox": [
+            211,
+            60,
+            411,
+            77
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "由于低频振荡器的输出端3接到高频振荡器的置0输入端4，因此当振荡器1的输出电压$u _ { 0 1 }$ 为高电平电压时，振荡器2就振荡；u0为低电平电压时，振荡器2停止振荡。从而扬声器 ${ \\boldsymbol u } _ { 0 1 }$ 便发出“鸣……鸣……”的间隙声响。u01和u02的波形如图9.3.7(b)所示。 $u _ { 0 1 }$ $\\scriptstyle u _ { 0 2 }$",
+        "bbox": [
+            53,
+            102,
+            838,
+            167
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/cbb9385b63bb31731af0f6c013f0c93a17a9572ccd1692dbf31446800d0ab50c.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            122,
+            179,
+            531,
+            348
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "chart",
+        "img_path": "images/cbdabc56a6b63adcb4bff118c9c16c1991140d350bd3a9900440a9cc99e84d4c.jpg",
+        "content": "",
+        "chart_caption": [
+            "(b)",
+            "图9.3.7 模拟声响发生器"
+        ],
+        "chart_footnote": [
+            "(a) 电路图；(b) 波形图"
+        ],
+        "bbox": [
+            544,
+            231,
+            769,
+            341
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "9.3.4由555 定时器组成的施密特触发器",
+        "text_level": 2,
+        "bbox": [
+            94,
+            429,
+            517,
+            450
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "图9.3.8 所示是由CB555 定时器组成的施密特触发器。",
+        "bbox": [
+            95,
+            462,
+            563,
+            481
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "将555 的高电平触发端TH(6脚)和低电平触发端TL(2脚)连在一起作为信号 u输入 $u _ { 1 }$ 端，u0(3脚)作为输出端，就构成了一个施密特触发器。放电端DIS(7脚)通过外接电阻R $u _ { 0 } ( 3$ 接电源UDD，当7脚作为u'输出端时，其高电平由UDD决定。u0(3 $U _ { \\mathrm { p p } }$ $\\pmb { u } _ { 0 } ^ { \\prime }$ $U _ { \\mathfrak { d } \\mathfrak { d } }$ $u _ { 0 } ( 3$ 脚)和 $u _ { \\mathrm { ~ o ~ } } ^ { \\prime } ( 7$ 脚)输出的波形是相同的。如图9.3.8(a)和(b)所示。",
+        "bbox": [
+            55,
+            483,
+            842,
+            571
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "该电路的工作原理为：",
+        "bbox": [
+            95,
+            575,
+            292,
+            592
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "当输入端信号 $u _ { 1 } < \\frac { 1 } { 3 } U _ { \\mathrm { c c } }$ 时，C₁输出为高电平，C2输出为低电平，输出u0为高电平；当输 $C _ { 1 }$ $\\mathrm { C } _ { 2 }$ $\\scriptstyle { u _ { 0 } }$ 人端信号 $\\frac { 1 } { 3 } U _ { \\mathrm { c c } } < u _ { 1 } < \\frac { 2 } { 3 } U _ { \\mathrm { c c } }$ 时，C1输出为高电平，C2输出为高电平，输出u。继续保持高电平 $\\mathsf C _ { 1 }$ $C _ { 2 }$ $\\scriptstyle { u _ { 0 } }$ 不变；当输入端信号 $\\frac { 2 } { 3 } U _ { \\mathrm { c c } } < u _ { 1 }$ 时，C₁输出为低电平，C2输出为高电平，输出u。由高电平变为 ${ \\mathsf C } _ { 1 }$ ${ \\mathrm { C } } _ { 2 }$ $\\scriptstyle { u _ { 0 } }$ 低电平，随后u₁再继续增加，输出u。保持低电平不变。 $u _ { 1 }$ $u _ { 0 }$",
+        "bbox": [
+            55,
+            599,
+            842,
+            740
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "当输入端信号 $u _ { 1 }$ 从大于 $\\frac { 2 } { 3 } = \\frac { 1 } { 2 }$ 的电压值下降时，只要 $\\frac { 1 } { 3 } U _ { \\mathrm { c c } } < u _ { 1 } < \\frac { 2 } { 3 } U _ { \\mathrm { c c } }$ ,输出 $u _ { 0 }$ 依然保持低电平不变；一旦当 $u _ { 1 } < \\frac { 1 } { 3 } U _ { \\mathrm { c c } }$ 时，C1输出为高电平，C2输出为低电平，输出u。翻转为高电 $\\mathrm { C } _ { 1 }$ $\\mathrm { C } _ { 2 }$ $\\scriptstyle { u _ { 0 } }$ 平。如图9.3.8(c)所示。",
+        "bbox": [
+            55,
+            740,
+            842,
+            847
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "该电路的电压传输特性具有滞回性，如图9.3.8(d)所示，因而称其为施密特电路或施密特触发器。",
+        "bbox": [
+            57,
+            846,
+            842,
+            889
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "$u _ { 1 }$ 在升高过程中对应的上限阈值电压 $U _ { \\tau * } = \\frac { 2 } { 3 } U _ { \\tau \\epsilon } ; u _ { 1 }$ 在下降过程中对应的下限阈值电压",
+        "bbox": [
+            95,
+            891,
+            843,
+            927
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "9.3555 集成定时器及其应用",
+        "bbox": [
+            485,
+            59,
+            742,
+            76
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            759,
+            23,
+            823,
+            82
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "325",
+        "bbox": [
+            847,
+            58,
+            884,
+            73
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/0f482fe1a830d94f77bedd82eb5264338aa2b6b341b33e04185152daccb991f4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            117,
+            103,
+            697,
+            430
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/7ab630468b7ccfe1522d420ed872cca24be7a0ebb3d8e8a488c6c109bfbbe086.jpg",
+        "image_caption": [
+            "(b)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            705,
+            221,
+            932,
+            422
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/c4e3559d4e40a2e90aad0eb06c8868bec25b76e2d83d3462a8010e4933466a83.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            215,
+            438,
+            559,
+            659
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "chart",
+        "img_path": "images/1931b54951100fc3a2a5cd757ec8c8d57cdef9bed12f919065da9f5a3a06002f.jpg",
+        "content": "",
+        "chart_caption": [
+            "(d)",
+            "图 9.3.8 由 CB555 定时器组成的施密特触发器",
+            "(a) 电路图；(b) 接线图；(c)波形图；(d)电压传输特性"
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            675,
+            510,
+            919,
+            643
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$U _ { \\tau - } = \\frac { 1 } { 3 } U _ { \\mathsf { c c } }$ ;回差电压 $\\Delta U = U _ { \\tilde { 1 } + } - U _ { \\tilde { 1 } - } = \\frac { 1 } { 3 } U _ { \\ t c }$ 0",
+        "bbox": [
+            126,
+            714,
+            509,
+            750
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "如图 9.3.9 所示，若在电压控制端VC(5脚)外加电压$U _ { \\mathbf { X } }$ ,则 $U _ { \\tau { + } } = U _ { \\mathbf { x } } , U _ { \\tau { - } } = U _ { \\mathbf { x } } / 2 , \\Delta U = U _ { \\tau { + } } - U _ { \\tau { - } } = U _ { \\mathbf { x } } / 2$ ,改变 $U _ { x }$ 时，上、下限阈值电压和回差电压也将随之改变。",
+        "bbox": [
+            124,
+            755,
+            625,
+            815
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "由于施密特触发器具有较强的抗干扰能力，因而在脉冲产生、整形、鉴幅及波形变换电路中有着广泛应用。除了由555 定时器可以构成外，还有专门的TTL和CMOS集成施密特触发门电路可供选择使用，读者可参阅有关的器件资料。",
+        "bbox": [
+            124,
+            818,
+            625,
+            921
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/9dac4beabaf6ab31ed20d4378a8a7576b7076bc78c512b6759d9e26fe616c497.jpg",
+        "image_caption": [
+            "图 9.3.9 电压控制端 VC(5 脚)外加电压 $U _ { x }$"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            645,
+            726,
+            887,
+            883
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "326",
+        "bbox": [
+            84,
+            65,
+            121,
+            80
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            129,
+            30,
+            206,
+            87
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "第9章 信号发生电路",
+        "bbox": [
+            223,
+            64,
+            420,
+            80
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "bbox": [
+            48,
+            108,
+            174,
+            126
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "9.3.1 单稳态触发器为什么能用于定时控制和脉冲整形？",
+        "bbox": [
+            47,
+            129,
+            478,
+            146
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "9.3.2 试证明式(9.3.1)，略去放电晶体管的饱和压降 $U _ { \\mathbb { C } ( \\mathbf { s a t } ) }$ 。",
+        "bbox": [
+            47,
+            149,
+            509,
+            165
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "9.3.3试证明式(9.3.4)。",
+        "bbox": [
+            47,
+            168,
+            242,
+            184
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "9.3.4 在图 9.3.5(a)多谐振荡器中,若 $R _ { 1 } = 1 5 \\mathrm { ~ k } \\Omega , R _ { 2 } = 6 8 \\mathrm { ~ k } \\Omega , C = 1 0 \\mathrm { ~ \\mu k }$ ,则其输出信号的周期为多少？",
+        "bbox": [
+            45,
+            187,
+            801,
+            204
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "9.3.5 在图 9.3.8 中 $\\boldsymbol { u } _ { 0 } ^ { \\prime }$ 与 $\\scriptstyle { u _ { 0 } }$ 输出的波形相同， $\\boldsymbol { u } _ { 0 } ^ { \\prime }$ 输出端的意义在哪里？",
+        "bbox": [
+            45,
+            206,
+            586,
+            223
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": ") 327",
+        "bbox": [
+            752,
+            30,
+            880,
+            90
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "9.3555 集成定时器及其应用",
+        "bbox": [
+            480,
+            65,
+            736,
+            82
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【第9章新形态资源二维码及Abook数字资源访问地址】",
+        "text_level": 1,
+        "bbox": [
+            157,
+            127,
+            872,
+            151
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "一、数字资源二维码",
+        "text_level": 2,
+        "bbox": [
+            156,
+            183,
+            342,
+            200
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/825958006a8d611167c6595f5962b44385fa7ee5abac020ee254c6bec5a39181.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第9章思维导图"
+        ],
+        "bbox": [
+            159,
+            216,
+            295,
+            318
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/27ba92fead8a52d28f7cbc2aaf41013ba286eba8fb2f0eb03937fb1c63d3cab0.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第9章教学建议"
+        ],
+        "bbox": [
+            349,
+            216,
+            484,
+            319
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/0cdf0606d8fc5fdd5f84985d17c888bebcd2c597f56807e171435529947a89e9.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第9章本章总结"
+        ],
+        "bbox": [
+            542,
+            216,
+            675,
+            321
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/a818c45ba16206025c39f22783664fddf50dcd0db67e8d36e293cac93e0ad280.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第9章典型例题解析"
+        ],
+        "bbox": [
+            731,
+            217,
+            865,
+            321
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/6b9107df76bea094316b5fc550008844ff1e0e7db085060601d4de0032a41e60.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第9童重点难点视频"
+        ],
+        "bbox": [
+            157,
+            360,
+            295,
+            463
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/3a312bc20cb4fb4f754857da9d3f797f7fbf7360507ad1fcbad1b02cb242c2ff.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第9章拓展阅读1"
+        ],
+        "bbox": [
+            349,
+            361,
+            485,
+            464
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/848d54b06204e23c0b87f4dd40e397486ff6a6253ed2072c04328c9218c855a1.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第9章 拓展阅读2"
+        ],
+        "bbox": [
+            542,
+            362,
+            673,
+            464
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/9bc2cede280899baab3bad4f3d6f21d7bcd6ac6ea71ae98003dae38c2c728fe1.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第9章拓展阅读3"
+        ],
+        "bbox": [
+            731,
+            365,
+            863,
+            466
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "二、Abook数字资源访问地址及资源列表",
+        "text_level": 2,
+        "bbox": [
+            154,
+            535,
+            522,
+            554
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "地址:https:/abooks.hep.com.cn/61931",
+        "bbox": [
+            154,
+            569,
+            494,
+            587
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "1. 第9章 思维导图  \n2. 第9章 教学建议  \n3.第9章 电子课件(PPT)  \n4. 第9章 本章总结  \n5. 第9章 典型例题解析  \n6. 第9章 重点难点视频  \n7.第9章 仿真电路源文件  \n8.第9章 图片与仿真截图  \n9. 第9章 拓展阅读1  \n10.第9章 拓展阅读2  \n11.第9章 拓展阅读3",
+        "bbox": [
+            151,
+            596,
+            408,
+            826
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "328",
+        "bbox": [
+            70,
+            67,
+            109,
+            83
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            115,
+            33,
+            194,
+            91
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "第9章 信号发生电路",
+        "bbox": [
+            213,
+            66,
+            413,
+            83
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "习 题",
+        "text_level": 2,
+        "bbox": [
+            384,
+            122,
+            502,
+            145
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "A 选择题",
+        "text_level": 2,
+        "bbox": [
+            371,
+            177,
+            515,
+            196
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "9.1.1 图 9.01 所示是RC 正弦波振荡电路，在维持等幅振荡时，若 $R _ { \\mathrm { F } } = 2 0 0 ~ \\mathrm { k } \\Omega$ ,则 $R _ { 1 }$ 为()。",
+        "bbox": [
+            47,
+            209,
+            756,
+            227
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "(1) 100 kΩ (2) 200 kΩ (3) 50 kΩ",
+        "bbox": [
+            104,
+            230,
+            401,
+            247
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/e77607a3d6435603f00e765d55943687ec872c740cc0ebe197edaf0c4d87086b.jpg",
+        "image_caption": [
+            "图9.01习题9.1.1的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            334,
+            258,
+            556,
+            426
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "B基本题",
+        "text_level": 2,
+        "bbox": [
+            371,
+            473,
+            515,
+            491
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "9.1.2图9.02所示是用运算放大器构成的音频信号发生器的简化电路。(1)R大致调到多大才能起振？ $R _ { 1 }$ (2) Rp为双联电位器，可从0调到14.4 kΩ,试求振荡频率的调节范围。 $R _ { P }$",
+        "bbox": [
+            47,
+            505,
+            836,
+            545
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/fdf920f8cc26e0221397fd45b32c7aa88acac732f2721929a947a8530c5cc40f.jpg",
+        "image_caption": [
+            "图9.02习题9.1.2的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            273,
+            558,
+            615,
+            787
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "9.1.3图9.03所示是简易电子琴电路，按下不同琴键(图示为开关)就可以改变R2的阻值。当 $R _ { 2 }$ $C _ { 1 } { = } C _ { 2 } { = } C$ 而 $R _ { 1 } \\neq R _ { 2 }$ 时，振荡频率",
+        "bbox": [
+            47,
+            824,
+            835,
+            862
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/8b72a8218f5992db736ea99e47f342997964f9c327e99fb3254f6b8091a47d51.jpg",
+        "text": "$$\nf _ { 0 } = \\frac { 1 } { 2 \\pi C \\sqrt { R _ { 1 } R _ { 2 } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            408,
+            864,
+            531,
+            900
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "且在 $f _ { 0 }$ 时",
+        "bbox": [
+            104,
+            904,
+            181,
+            922
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "习题",
+        "bbox": [
+            700,
+            60,
+            741,
+            77
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            757,
+            26,
+            838,
+            84
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "329",
+        "bbox": [
+            847,
+            60,
+            885,
+            76
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/53fe99fb80867602b27d60c5159b0b27bb4befb88a1d2ca805d848020f3a5adc.jpg",
+        "image_caption": [
+            "图 9.03 习题9.1.3 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            310,
+            117,
+            742,
+            368
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/9ef5b456977b65540a83969e56b14380b32f1ed2fe3723a2095ebdff18ac0870.jpg",
+        "text": "$$\nF = \\frac { 1 } { 2 + \\displaystyle \\frac { R _ { 1 } } { R _ { 2 } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            517,
+            406,
+            593,
+            457
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "当 $R _ { 2 } > > R _ { 1 }$ 时 $F { \\approx } \\frac { 1 } { 2 }$ 。八个基本音阶在C调时所对应的频率见表9.01。",
+        "bbox": [
+            184,
+            460,
+            719,
+            491
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "table",
+        "img_path": "images/85abadb6a53ec2823856f6f407f2d13f69d8255fef673ddf7c9853b512f7804c.jpg",
+        "table_caption": [
+            "表9.01 基本音阶与频率的对应关系"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>C调</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>7</td><td rowspan=1 colspan=1>i</td></tr><tr><td rowspan=1 colspan=1> $f _ { 0 } / \\mathrm { H } z$ </td><td rowspan=1 colspan=1>264</td><td rowspan=1 colspan=1>297</td><td rowspan=1 colspan=1>330</td><td rowspan=1 colspan=1>352</td><td rowspan=1 colspan=1>396</td><td rowspan=1 colspan=1>440</td><td rowspan=1 colspan=1>495</td><td rowspan=1 colspan=1>528</td></tr></table>",
+        "bbox": [
+            129,
+            519,
+            926,
+            570
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "试问：(1) $R _ { 3 }$ 大致调到多大才能起振？(2)计算 $R _ { 2 1 } \\sim R _ { 2 8 }$ 0",
+        "bbox": [
+            161,
+            588,
+            601,
+            605
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "9.1.4试用相位条件判别图9.04所示两个电路能否产生自激振荡，并说明理由。",
+        "bbox": [
+            126,
+            607,
+            734,
+            623
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/af5176ccc15649aa24a17fc6beebdb8ecc24f67eb944d14cbb04133c53e0308c.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            252,
+            636,
+            452,
+            776
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/8bb2f8b817f25c68bc85a41e4db7fb914221397e0d04917405aed94dc6ea265d.jpg",
+        "image_caption": [
+            "(b)",
+            "图 9.04 习题9.1.4的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            477,
+            634,
+            803,
+            776
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "9.1.5在调试图9.1.3所示电路时，试解释下列现象：",
+        "bbox": [
+            126,
+            835,
+            531,
+            852
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "(1) 对调反馈线圈的两个接头后就能起振；",
+        "bbox": [
+            184,
+            856,
+            512,
+            871
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "(2) 调整 $R _ { \\mathrm { B } 1 } \\mathcal { R } _ { \\mathrm { B } 2 }$ 或 $R _ { \\mathrm { E } }$ 的阻值后就能起振；",
+        "bbox": [
+            184,
+            875,
+            509,
+            890
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "(3) 改用 $\\beta$ 较大的晶体管后就能起振；",
+        "bbox": [
+            184,
+            894,
+            477,
+            909
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "(4)适当增加反馈线圈的圈数后就能起振；",
+        "bbox": [
+            184,
+            912,
+            510,
+            928
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "330",
+        "bbox": [
+            80,
+            65,
+            117,
+            80
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            126,
+            29,
+            205,
+            87
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "第9章 信号发生电路",
+        "bbox": [
+            221,
+            63,
+            421,
+            80
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "(5) 适当增大L值或减小C 值后就能起振；",
+        "bbox": [
+            112,
+            105,
+            436,
+            122
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "(6) 反馈太强，波形变坏;",
+        "bbox": [
+            112,
+            124,
+            305,
+            141
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "(7) 调整 $R _ { \\mathrm { B } 1 } , R _ { \\mathrm { B } 2 }$ 或 $R _ { \\mathrm { E } }$ 的阻值后可使波形变好；",
+        "bbox": [
+            112,
+            145,
+            470,
+            161
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "(8)负载太大不仅影响输出波形，有时甚至不能起振。",
+        "bbox": [
+            110,
+            164,
+            510,
+            180
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "9.3.1 图9.05所示是一简易触摸开关电路，当手摸金属片时，发光二极管亮，经过一定时间，发光二极管熄灭。试说明其工作原理，并问发光二极管能亮多长时间？（输出端电路稍加改变也可接门铃、短时用照明灯、厨房排烟风扇等。)",
+        "bbox": [
+            53,
+            183,
+            842,
+            239
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/df2e0030f30714527fab3f517f9568e849c267477d3bafe53e5d5b50fcae53a6.jpg",
+        "image_caption": [
+            "图 9.05习题9.3.1 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            285,
+            255,
+            605,
+            399
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "9.3.2图9.06所示是一个防盗报警电路，a、b两端被一细铜丝接通，此铜丝置于盗窃者必经之处。当盗窃者闯入室内将铜丝碰断后，扬声器即发出报警声(扬声器电压为1.2 V，电流为40mA)。(1)试问555定时器接成何种电路？（2)说明本报警电路的工作原理。",
+        "bbox": [
+            50,
+            436,
+            836,
+            493
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/d3b7a922b4378591af836e16b21d166ad8352492a774a71336020a02c65ba0fe.jpg",
+        "image_caption": [
+            "图 9.06 习题 9.3.2 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            260,
+            508,
+            623,
+            650
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "9.3.3 图9.07所示是一门铃电路，试说明其工作原理。",
+        "bbox": [
+            47,
+            687,
+            457,
+            703
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/811b0a9961a97f6caf19fc52fdbf933313d0be06850e20c5c140f0104e61432f.jpg",
+        "image_caption": [
+            "图9.07 习题9.3.3的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            280,
+            720,
+            600,
+            877
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "习题",
+        "bbox": [
+            705,
+            65,
+            747,
+            82
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            764,
+            30,
+            842,
+            90
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "331",
+        "bbox": [
+            850,
+            65,
+            887,
+            83
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "C拓宽题",
+        "text_level": 2,
+        "bbox": [
+            445,
+            117,
+            591,
+            136
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "9.1.6 图9.08(a)和(b)所示分别为电感三点式和电容三点式振荡电路,试用相位条件判别它们是否能产生自激振荡，并说明哪一段上产生反馈电压。",
+        "bbox": [
+            119,
+            147,
+            915,
+            185
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/58ade8e09eb308a2519b959e0e21d780b975eb95e8bce316b9ccdf3d9663de28.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            216,
+            197,
+            495,
+            365
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            252,
+            397,
+            366,
+            423
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/4109f426507b50556dd7f22d04cdd9629cef43999086c98ecedd893da6946261.jpg",
+        "image_caption": [
+            "(a)",
+            "(b)",
+            "图 9.08 习题9.1.6 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            542,
+            197,
+            820,
+            366
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "page_number",
+        "text": "332",
+        "bbox": [
+            78,
+            66,
+            117,
+            83
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            122,
+            32,
+            201,
+            91
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "第9章 信号发生电路",
+        "bbox": [
+            216,
+            65,
+            416,
+            83
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/0689628f6d556e904a8d636fa74330b103ced6d25a5dac9ff91df2c5cf52c876.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            47,
+            5,
+            939,
+            181
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "存储器不仅能够大量存放数据、资料和运算程序等二进制数，而且可以大量存放文字、声音和图像等二元信息代码。存储器是电子计算机、可编程控制器和一些数字电路系统的重要组成部分。随着半导体集成技术的发展，半导体存储器得到了广泛应用。",
+        "bbox": [
+            60,
+            271,
+            813,
+            354
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "半导体存储器的分类：如按存储功能分，有只读存储器和随机存储器；如按构成器件分，有双极型晶体管存储器和MOS型场效应晶体管存储器。双极型存储器功耗大；MOS型存储器功耗小，集成度高。",
+        "bbox": [
+            58,
+            357,
+            811,
+            418
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "可编程逻辑器件是一种新型的逻辑芯片。在这种芯片上，用 $\\dot { \\mathcal { P } }$ 使用专用的编程器和编程软件，可以在计算机的控制下灵活地编制自己需要的逻辑程序。有的芯片还可以多次编程、多次修改逻辑设计，甚至可以先将芯片装配成产品，然后对芯片进行在系统编程，大大简化了设计过程和生产流程。",
+        "bbox": [
+            57,
+            422,
+            811,
+            504
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "本章首先分析只读存储器和随机存储器的基本结构和工作原理，然后简单介绍可编程逻辑器件的结构原理和主要类型。",
+        "bbox": [
+            55,
+            506,
+            810,
+            546
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "提示：",
+        "bbox": [
+            826,
+            564,
+            885,
+            580
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "10.1 只读存储器",
+        "text_level": 2,
+        "bbox": [
+            322,
+            589,
+            542,
+            612
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "①ROM是英文 readonly memory的缩写。",
+        "bbox": [
+            826,
+            580,
+            905,
+            650
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "只读存储器 $( \\mathsf { R O M } ^ { \\mathbb { O } } )$ 是存储器中结构最简单的一种，它存储的信息是固定不变的。工作时，只能读出信息，不能写入信息，所以称为只读存储器。",
+        "bbox": [
+            38,
+            633,
+            823,
+            675
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "10.1.1ROM的结构方框图",
+        "text_level": 2,
+        "bbox": [
+            78,
+            687,
+            368,
+            707
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "图10.1.1所示是ROM的结构方框图，它是由存储矩阵和地址译码器两个主要部分组成的。为了增加存储矩阵带负载的能力，在存储矩阵的输出端接有读出电路，通过读出电路读出ROM中所存信息。",
+        "bbox": [
+            36,
+            719,
+            825,
+            781
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "1. ROM 的存储矩阵",
+        "text_level": 2,
+        "bbox": [
+            77,
+            784,
+            257,
+            802
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "存储矩阵是ROM的主体，含有大量存储单元，每个存储单元可以存放1位二进制数码(或二元信息代码)1或 $\\mathbf { 0 } _ { \\circ }$ 存储单元排成若干行和若干列，形成矩阵结构。",
+        "bbox": [
+            38,
+            806,
+            821,
+            846
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "通常，数据和信息是用若干位(例如：4位、8位、16位等)二进制数(或二元代码)来表示的，这样的多位二进制数称为一个字，一个字的位数称为字长。在图10.1.1中，存放一个字长为M的字，从左至右需要M个存储单元，这M个存储单元称为字单元；整个存储矩阵，从上至下共有N个字单元。",
+        "bbox": [
+            35,
+            848,
+            823,
+            933
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/d75c361678fe538c0371b79d654de533a530ef8038406c036a50814ad528c640.jpg",
+        "image_caption": [
+            "图 10.1.1ROM 的结构方框图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            290,
+            117,
+            756,
+            361
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "2. ROM 的地址译码器",
+        "text_level": 2,
+        "bbox": [
+            166,
+            401,
+            368,
+            418
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "地址译码器是ROM的另一个重要组成部分。为了从存储矩阵中取出信息，它的每个字单元都有一个地址标号。在图10.1.1中， $\\mathbb { W } _ { 0 } \\sim \\mathbb { W } _ { N - 1 }$ 分别为N个字单元的地址标号，这N条连线称为字线，一条字线连接着一个字单元。那么，怎样找到每个字单元？这由地址译码器来完成，只要找到每个字单元的地址标号，就能找到每个字单元。",
+        "bbox": [
+            124,
+            423,
+            921,
+            504
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "地址译码器有n位输入地址码 $( A _ { 0 } \\sim A _ { n - 1 } )$ ,能译出 $N = 2 ^ { n }$ 个最小项地址，用 $m _ { 0 } \\sim m _ { N - 1 }$ 表示。最小项地址与字单元地址标号一一对应。访问存储器时，任何情况下，只能有一个地址标号(字线)被选中。于是，该字线所连接的字单元便经位线 $D _ { 0 } \\sim D _ { { \\scriptscriptstyle M } - 1 }$ ，再通过输出电路，在ROM的输出端得到该地址存储的信息。",
+        "bbox": [
+            124,
+            506,
+            921,
+            588
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "3. ROM 的存储容量",
+        "text_level": 2,
+        "bbox": [
+            166,
+            592,
+            346,
+            609
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "在实际应用中，常以字数N和位数M的乘积表示存储器的容量，存储容量愈大，存储的信息就愈多，存储功能就愈强。存储容量可用下式计算",
+        "bbox": [
+            124,
+            612,
+            919,
+            652
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "equation",
+        "img_path": "images/adbfa19189e6d5c3771fa03d7a8d6ef08c5d4be527da4491d858e5b5f4ba3b43.jpg",
+        "text": "$$\n\\frac { 1 } { A B } : \\frac { A C } { A E } = \\frac { 1 } { A B } = \\frac { 1 } { B C } = \\frac { 1 } { 2 } \\times 1\n$$",
+        "text_format": "latex",
+        "bbox": [
+            416,
+            655,
+            628,
+            671
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "式中，n为地址译码器输入地址码的位数(或地址线的条数)。",
+        "bbox": [
+            126,
+            676,
+            652,
+            694
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "10.1.2ROM的工作原理",
+        "text_level": 2,
+        "bbox": [
+            166,
+            707,
+            433,
+            726
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "今以图10.1.2所示二极管 ROM存储器(图中未画出读出电路)为例，具体说明 ROM的工作原理。图中的存储矩阵和地址译码器均由二极管构成。在存储矩阵和地址译码器之间，由字线联系起来。",
+        "bbox": [
+            124,
+            739,
+            917,
+            799
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "1. 存储矩阵",
+        "text_level": 2,
+        "bbox": [
+            166,
+            803,
+            277,
+            819
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "在图10.1.2中，存储矩阵有四条字线 $\\mathbb { W } _ { 0 } \\sim \\mathbb { W } _ { 3 }$ 和四条位线 $D _ { 0 } \\sim D _ { 3 }$ ,共有 $N { \\times } M = 4 \\times 4 = 1 6$ 个交叉点(注意，不是结点)，每个交叉点都是一个存储单元，可以存放1位二进制数码1或$\\mathbf { 0 } _ { \\circ }$ 交叉点处接有二极管(二极管阳极接字线，阴极接位线)的相当于存1,没有接二极管的相当于存 $\\mathbf { 0 } _ { \\circ }$ 例如：字线 $\\textstyle \\mathbb { W } _ { 0 }$ 与位线有四个交叉点(1\\~4),其中有两处(2和4)接有二极管。当 $\\textstyle \\ W _ { 0 }$ 为高电平1(其余字线均为低电平0)时,两个二极管因正偏而导通，使位线 $D _ { 2 }$ 和 $D _ { \\circ }$ 均为高电平 $\\mathbf { 1 } ;$ 而另两个交叉点由于没有接二极管，使位线 $D _ { 3 }$ 和 $D _ { 1 }$ 均为低电平 $\\mathbf { 0 } _ { \\circ }$",
+        "bbox": [
+            122,
+            824,
+            919,
+            929
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "page_number",
+        "text": "334",
+        "bbox": [
+            82,
+            67,
+            121,
+            82
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            127,
+            32,
+            205,
+            90
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            223,
+            64,
+            537,
+            82
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/db409c26df49384c2d99a84ef249b379948cea4dc01e0f1edd52b1cb624ccd24.jpg",
+        "image_caption": [
+            "图 10.1.2 二极管 ROM 存储器"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            97,
+            105,
+            771,
+            423
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            42,
+            463,
+            726,
+            485
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "存储单元存1还是存0,这取决于ROM需要存储什么内容，设计时已经确定，制造时便完全“固化”在存储器芯片里，用户使用时，不能改变它的内容，因此ROM又称为固定存储器。ROM出厂后，它内部存储矩阵的结构已经定型，所存内容不能更改。因此，工作时，即使断开电源，ROM所存信息也不会消失，可以长期保存，所存信息具有非易失性。ROM适于大批量生产，成本较低。",
+        "bbox": [
+            42,
+            485,
+            830,
+            592
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "2. 地址译码器",
+        "text_level": 2,
+        "bbox": [
+            80,
+            595,
+            213,
+            612
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "在图10.1.2中，地址译码器的输入端有2位地址码 $A _ { 1 } A _ { 0 }$ .在其输出端能译出四个不同的地址00,01,10和11,即最小项 $m _ { 0 } \\sim m _ { 3 }$",
+        "bbox": [
+            42,
+            612,
+            828,
+            656
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "在图示地址译码器中，含有四个与逻辑门。例如：以第一行电路为例，可以画出如图10.1.3(a)所示的二极管与门电路，另外三行电路也是如此，四个与门电路构成了一个与逻辑矩阵。该地址译码器译出了四个最小项地址，四个最小项见式(10.1.1)。",
+        "bbox": [
+            42,
+            656,
+            830,
+            721
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/5d30f096ffeeaa9c798a196434c8a1fb741ad97a0f0f3e64be2d16412b502676.jpg",
+        "image_caption": [
+            "图 10.1.3 ROM 中的与门和或门",
+            "(a) 与门电路；(b) 或门电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            208,
+            731,
+            662,
+            881
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "header",
+        "text": "10.1 只读存储器",
+        "bbox": [
+            576,
+            60,
+            731,
+            77
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            749,
+            26,
+            813,
+            83
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "page_number",
+        "text": "335",
+        "bbox": [
+            836,
+            59,
+            873,
+            76
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "img_path": "images/612866e8804ff0d6017c5adc9b5809839db655e38ec5cffc0ff5821c8065b674.jpg",
+        "text": "$$\n\\begin{array} { r } { m _ { 0 } = \\overline { { A } } _ { 1 } \\overline { { A } } _ { 0 } ) } \\\\ { m _ { 1 } = \\overline { { A } } _ { 1 } A _ { 0 } } \\\\ { m _ { 2 } = A _ { 1 } \\overline { { A } } _ { 0 } } \\\\ { m _ { 3 } = A _ { 1 } A _ { 0 } } \\end{array}\\tag{10.1.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            465,
+            102,
+            559,
+            205
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "因此，地址译码器也称为最小项译码器。",
+        "bbox": [
+            119,
+            210,
+            467,
+            228
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "此外，在图10.1.2中,N=4,四条字线的逻辑式与式(10.1.1)相同，即",
+        "bbox": [
+            157,
+            228,
+            746,
+            248
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "img_path": "images/38b2910c18d2c5d6cee6091beff04d18ab1926d535f2810d80c740626be3303b.jpg",
+        "text": "$$\n\\begin{array} { r } { \\overline { { \\mathbb { W } } } _ { 0 } = \\overline { { A } } _ { 1 } \\overline { { A } } _ { 0 } ) } \\\\ { \\overline { { \\mathbb { W } } } _ { 1 } = \\overline { { A } } _ { 1 } A _ { 0 } } \\\\ { \\overline { { W } } _ { 2 } = A _ { 1 } \\overline { { A } } _ { 0 } \\Bigg [ } \\\\ { \\overline { { W } } _ { 3 } = A _ { 1 } A _ { 0 } \\Bigg ] } \\end{array}\\tag{10.1.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            468,
+            253,
+            564,
+            356
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "当地址码 $A _ { 1 } A _ { 0 }$ 分别为00.01.10和11四种情况时，由上式可知，四条字线 $\\textstyle \\mathbb { W } _ { \\circ }$ $\\mathbb { W } _ { 1 }$ $\\mathbb { W } _ { 2 }$ 和 $\\mathbb { W } _ { 3 }$ 分别为高电平 $\\scriptstyle \\mathbf { 1 } _ { \\circ }$ 这就是说，无论地址码 $A _ { 1 } A _ { 0 }$ 为何种取值，四条字线中必有一条为高电平1,它被选中(4选1)，其余字线均为低电平0,见表10.1.1。因此，地址译码器又称为N选1译码器。例如，当 $A _ { 1 } A _ { 0 } = 0 1$ 时,字线 $\\mathbb { W } _ { 1 } = \\overline { { A } } _ { 1 } A _ { 0 } = 1$ ,因此， $\\mathbb { W } _ { 1 }$ 就是唯一被选中的字线。此时在存储矩阵中,字线 $\\mathbb { W } _ { 1 }$ 与各位线的交叉点上，5,7和8三处的三个二极管因阳极为高电平1而导通，使位线 $D _ { 3 } , D _ { 1 }$ 和D均为高电平 $D _ { \\circ }$ $\\mathbf { 1 } ;$ 而6处因无二极管，位线 $D _ { 2 }$ 为低电平 $\\mathbf { 0 } _ { \\circ }$ 于是，存储矩阵输出的数据(存储内容)为 $D _ { 3 } D _ { 2 } D _ { 1 } D _ { 0 } = 1 0 1 1$ ,见表10.1.1。",
+        "bbox": [
+            121,
+            359,
+            919,
+            510
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "table",
+        "img_path": "images/cff94d70e35d3af47f35c24710c44e196d9f358b3abd70458c37db6f6a6f889b.jpg",
+        "table_caption": [
+            "表10.1.1 最小项译码和 N选1 译码"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td colspan=\"2\">地址码</td><td colspan=\"2\">最小项译码</td><td colspan=\"3\">N选1译码</td><td colspan=\"4\">存储内容</td></tr><tr><td> $A _ { 1 }$ </td><td> $A _ { 0 }$ </td><td>最小项</td><td>编号</td><td> $\\mathbb { W } _ { 3 }$ </td><td> $\\mathbb { W } _ { 2 }$   $\\textstyle \\overline { { W } } _ { 1 }$ </td><td> $\\textstyle \\mathbb { W } _ { 0 }$ </td><td> $D _ { 3 }$ </td><td> $D _ { 2 }$ </td><td> $D _ { 1 }$ </td><td> $D _ { \\mathfrak { o } }$ </td></tr><tr><td>0</td><td>0</td><td> $\\overline { { A } } _ { 1 }$   $\\stackrel { - } { A } _ { 0 }$ </td><td> $m _ { 0 }$ </td><td>0</td><td>0</td><td>0</td><td>1</td><td>0 1</td><td>0</td><td></td><td>1</td></tr><tr><td>0</td><td>1</td><td> $\\overline { { A } } _ { 1 }$ </td><td> $A _ { 0 }$   $m _ { 1 }$ </td><td></td><td>0 0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td> $\\overline { { A } } _ { 0 }$   $A _ { 1 }$ </td><td> $m _ { 2 }$ </td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr><td>1</td><td>1</td><td> $A _ { 1 }$   $A _ { 0 }$ </td><td> $m _ { 3 }$ </td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td></tr></table>",
+        "bbox": [
+            124,
+            535,
+            915,
+            759
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "10.1.3 ROM 的阵列图",
+        "text_level": 2,
+        "bbox": [
+            166,
+            788,
+            411,
+            807
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "如上所述，图10.1.2中ROM的地址译码器是一个与逻辑矩阵。那么，ROM的存储矩阵是什么性质的矩阵呢？以位线D这一列电路为例，可以画出如图10.1.3(b)所示的二极管 $D _ { 0 }$ 或门电路，另外三列电路也是如此，四个或门电路构成了一个或逻辑矩阵。四条位线的逻辑式为",
+        "bbox": [
+            124,
+            818,
+            922,
+            902
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cf28ab69c64bee4c4d53e05ac5f74d5b02d16fd52a4f4b33705900281b97b9d8.jpg",
+        "text": "$$\nD _ { 0 } = \\mathbb { W } _ { 0 } + \\mathbb { W } _ { 1 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            440,
+            904,
+            544,
+            923
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "page_number",
+        "text": "336",
+        "bbox": [
+            72,
+            63,
+            109,
+            78
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            117,
+            26,
+            194,
+            85
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            213,
+            59,
+            529,
+            77
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3a7ceb042ad9ccd18d85745a27d5de32e6697954caa57531d57b1c816593dc06.jpg",
+        "text": "$$\n\\begin{array} { r l } & { D _ { 1 } = W _ { 1 } + W _ { 3 } } \\\\ & { D _ { 2 } = W _ { 0 } + W _ { 2 } + W _ { 3 } } \\\\ & { D _ { 3 } = W _ { 1 } + W _ { 2 } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            349,
+            102,
+            489,
+            164
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "在图10.1.2中，地址译码器和存储矩阵的行线和列线交叉点处的二极管，可以用一圆点“”代替，将图10.1.2画成图10.1.4所示的ROM阵列图(图中的与门电阻和或门电阻省略不画出)。ROM的阵列图可以很直观地表示出地址译码器和存储矩阵之间对应的逻辑关系。例如：当地址码 $A _ { 1 } A _ { 0 } = 1 0$ 时，译码器输出最小项 $m _ { 2 } = A _ { 1 } \\overline { { A } } _ { 0 } = \\mathbf { 1 }$ ,同时字线 $\\mathbb { V } _ { 2 } = \\mathbf { 1 }$ ,该字线上两个交叉点(9,10)有圆点(存1),另两个交叉点(11,12)无圆点(存0),R0M输出的信息为$D _ { 3 } D _ { 2 } D _ { 1 } D _ { 0 } = 1 1 0 0$ 0",
+        "bbox": [
+            36,
+            166,
+            826,
+            300
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/4449f3111bd9c00db6e3f186a47788142252071b17ce82c5be6450abf2c5c6f5.jpg",
+        "image_caption": [
+            "图 10.1.4 ROM 阵列图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            215,
+            307,
+            670,
+            504
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "图10.1.4也可画成图10.1.5所示的简化ROM阵列图，把地址译码器用一方框表示，标出其输入地址码和输出最小项。这样的简化阵列图能更清晰地表示出各种不同地址时ROM存储矩阵中所存储的内容。由图可以看出，该ROM的存储矩阵中存储了四个字(即字单元),每字4位。当地址码A1A0分别为00,01,10和11时，ROM输出的数据则分别为 $A _ { 1 } A _ { 0 }$ 0101.1011,1100和0110,与表10.1.1一致。",
+        "bbox": [
+            40,
+            542,
+            830,
+            649
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/685b082740a6097bb1a2a078520358febdb66fc470db23c2d54cc1f38b685ea1.jpg",
+        "image_caption": [
+            "图 10.1.5 简化 ROM 阵列图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            235,
+            657,
+            638,
+            837
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "图10.1.2所示R0M存储矩阵是由二极管构成的。存储矩阵也可由双极型晶体管或M0S型场效应晶体管构成，分别如图10.1.6和图10.1.7所示。在它们的存储矩阵中，每个存储单元存储的二进制数码1或0，也是以该单元有无管子来表示的。",
+        "bbox": [
+            42,
+            877,
+            831,
+            921
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "header",
+        "text": "10.1只读存储器",
+        "bbox": [
+            576,
+            58,
+            729,
+            76
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            747,
+            23,
+            825,
+            82
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "page_number",
+        "text": "337",
+        "bbox": [
+            833,
+            57,
+            872,
+            74
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            127,
+            101,
+            712,
+            121
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "在图10.1.6中，字线和位线交叉点处(存储单元)接有晶体管时(基极接字线，发射极接位线)，相当于存1,无晶体管时，相当于存 $\\smash { \\mathbf { 0 } } _ { \\circ } , R$ 是射极电阻，位线由射极输出。当 $\\mathbb { W } _ { 0 } \\sim \\mathbb { W } _ { 3 }$ 中某字线(例如W1)被选中时，该字线给出高电平，即 $\\overline { { W } } _ { 1 } )$ $\\mathbb { W } _ { 1 } = \\mathbf { 1 }$ 使接在这条字线上的所有晶体管均导通，这些晶体管的发射极所接的位线均为高电平1,即 $D _ { 2 } = 1 , D _ { 1 } = 1 , D _ { 0 } = 1$ ;未接晶体管的位线为低电平，即 $D _ { 3 } = \\mathbf { 0 } _ { \\circ }$ 因而 ROM的数据输出端输出为 $D _ { 3 } D _ { 2 } D _ { 1 } D _ { 0 } = 0 1 1 1$ 0",
+        "bbox": [
+            127,
+            121,
+            924,
+            231
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "在图10.1.7中，字线和位线交叉点处(存储单元)接有N沟道增强型MOS 管时(栅极接字线，漏板接位线)，相当于存0,无MOS管时，相当于存1。图中负载管当作存储单元MOS $\\mathbf { 1 } _ { \\circ }$ 管的漏极电阻使用，位线由漏极接出。当 $\\overline { { \\mathbb { W } } } _ { 0 } \\sim \\overline { { \\mathbb { W } } } _ { 3 }$ 中某字线(例如 $\\overline { { \\ u { W } } } _ { 0 } \\dag )$ 被选中时，该字线给出高电平(其余字线均为低电平)，即 $\\mathbb { W } _ { 0 } = { \\bf 1 }$ 使接在这条字线上的1和2存储单元的MOS管均导通，这两个MOS管的漏极所接的位线均为低电平，即 $d _ { 3 } = \\mathbf { 0 } , d _ { 2 } = \\mathbf { 0 }$ ,而3和4存储单元因无MOS管，相应的位线恒为高电平(由 $+ U _ { \\mathrm { D D } }$ 决定)，即 $d _ { \\scriptscriptstyle 1 } = \\mathbf { 1 } , d _ { \\scriptscriptstyle 0 } = \\mathbf { 1 } _ { \\scriptscriptstyle 0 }$ 因而此时ROM的四条位线的输出为 $d _ { 3 } d _ { 2 } d _ { 1 } d _ { 0 } = 0 . 0 1 1$ ，再经四个反相器(输出电路)反相，ROM的数据输出端输出为$D _ { 3 } D _ { 2 } D _ { 1 } D _ { 0 } = 1 1 0 0$ 0",
+        "bbox": [
+            131,
+            231,
+            927,
+            407
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "图10.1.6和图10.1.7两个存储矩阵中所存储的内容，读者可自行分析并练习画出它们的简化阵列图。",
+        "bbox": [
+            134,
+            407,
+            927,
+            451
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/a36a50772c77c194f0401b1de78bb9797addd221c7148f7b15b658a1de51ae81.jpg",
+        "image_caption": [
+            "图10.1.6双极型存储矩阵"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            136,
+            470,
+            537,
+            755
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/13f8a1b461f3fce110d4827cd1d251a2291b65fb175ed2cc0e8cad5fb8f8b617.jpg",
+        "image_caption": [
+            "图 10.1.7 MOS 型存储矩阵"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            571,
+            461,
+            926,
+            752
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "10.1.4 ROM的应用举例",
+        "text_level": 2,
+        "bbox": [
+            178,
+            810,
+            445,
+            831
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "由于ROM能大量固定存储二进制数(或二元代码)，所以它在数字系统中得到了广泛应用。例如：用于组合逻辑电路、波形变换、字符发生、函数运算以及计算机的数据表格和程序代码的存储等。特别适合于那些对所存内容确定后长期保存的应用场合。例如，微型计算机的管理和监控程序、汇编程序等。",
+        "bbox": [
+            137,
+            841,
+            936,
+            928
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "page_number",
+        "text": "338",
+        "bbox": [
+            82,
+            64,
+            119,
+            78
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            129,
+            28,
+            206,
+            86
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            225,
+            59,
+            539,
+            77
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【例10.1.1】试用ROM构成全加器。",
+        "bbox": [
+            82,
+            107,
+            413,
+            124
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【解】全加器有三个输入量和两个输出量。设A,B为两个输入的待加数，C0为输入的 $C _ { \\mathfrak { o } }$ 低位进位数;输出量S为本位和数，输出量C为本位向高位的进位数。全加器输出量S和C的逻辑式为①",
+        "bbox": [
+            42,
+            126,
+            830,
+            191
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "提示：",
+        "bbox": [
+            830,
+            165,
+            889,
+            180
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "①与式",
+        "bbox": [
+            828,
+            183,
+            884,
+            198
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "img_path": "images/672b4e003c487542ebcd235b4ffa966d07c450ce9620e623d9512603979ea08a.jpg",
+        "text": "$$\n\\begin{array} { l } { { S = \\overline { { { A } } } \\ \\overline { { { B } } } C _ { 0 } + \\overline { { { A } } } B \\overline { { { C } } } _ { 0 } + A \\overline { { { B } } } \\overline { { { C } } } _ { 0 } + A B C _ { 0 } } } \\\\ { { \\ = m _ { 1 } + m _ { 2 } + m _ { 4 } + m _ { 7 } } } \\end{array}\\tag{7.7.3)和}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            304,
+            193,
+            563,
+            240
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "(10.1.3)",
+        "bbox": [
+            747,
+            217,
+            821,
+            235
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4b763ad537afb05d408737b3a773a52e8255cc6615b020f294ab8489edec547f.jpg",
+        "text": "$$\n\\begin{array} { l } { { C = \\overline { { { A } } } B C _ { 0 } + A \\overline { { { B } } } C _ { 0 } + A B \\overline { { { C } } } _ { 0 } + A B C _ { 0 } } } \\\\ { { \\ = m _ { 3 } + m _ { 5 } + m _ { 6 } + m _ { 7 } } } \\end{array}\\tag{式(7.7.4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            307,
+            242,
+            559,
+            288
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "相比，这里",
+        "bbox": [
+            830,
+            236,
+            905,
+            252
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b1eeab90b456e121d839b5c7ad1e4fabc0d1a8b937afaf11e751efeb92d4dbf6.jpg",
+        "text": "$$\nC _ { i - 1 }\\tag{10.1.4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            877,
+            273,
+            904,
+            287
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "全加器的逻辑状态及三输入变量的最小项编号见表10.1.2。三个输入变量A,B和C0作为地改为C。。 $C _ { \\mathfrak { o } }$ $c _ { \\circ }$ 址码，即 $n = 3$ ,最小项数 $N = 2 ^ { 3 } = 8$ o",
+        "bbox": [
+            43,
+            288,
+            899,
+            335
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "table",
+        "img_path": "images/bbd461b0f526defc4350f3390ae629099b0b9a3cfa75de8c8268df9a0a2014a4.jpg",
+        "table_caption": [
+            "表10.1.2用 ROM 构成全加器的逻辑状态"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td colspan=\"4\">地址译码器</td><td colspan=\"3\">存储矩阵</td></tr><tr><td colspan=\"2\">输人变量</td><td colspan=\"2\">译码输出</td><td rowspan=\"2\">被选中的字线</td><td colspan=\"2\">位线(输出)</td></tr><tr><td>A</td><td>B  $C _ { \\circ }$ </td><td>最小项</td><td>编号</td><td>S</td><td>C</td></tr><tr><td>0</td><td>0</td><td>0</td><td> $\\overline { { A } } \\overline { { B } } \\overline { { C } } _ { 0 }$ </td><td> $m _ { 0 }$ </td><td> $\\mathbb { W } _ { 0 } = 1$ </td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>1</td><td> $\\overline { { A } } \\overline { { B } } \\overline { { C } } _ { \\circ }$ </td><td> $m _ { \\parallel }$ </td><td> $\\mathbb { W } _ { 1 } = 1$ </td><td>1</td><td>0</td></tr><tr><td>0</td><td>1</td><td>0</td><td> $\\overline { { A } } B \\overline { { C } } _ { \\circ }$ </td><td> $m _ { 2 }$ </td><td> $\\mathbb { W } _ { z } = 1$ </td><td>1</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td><td> $\\overline { { A } } B C _ { \\circ }$ </td><td> $m _ { 3 }$ </td><td> $\\mathbb { V } _ { 3 } = 1$ </td><td>0</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td> $A \\overline { { B } } \\ : \\overline { { C } } _ { 0 }$ </td><td> $m _ { 4 }$ </td><td> $\\mathbb { V } _ { * } = 1$ </td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td><td> $A \\overline { { B } } C _ { \\circ }$ </td><td> $m _ { s }$ </td><td> $\\mathbb { W } _ { s } = 1$ </td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>0</td><td> $A B { \\overline { { C } } } _ { \\circ }$ </td><td> $m _ { 6 }$ </td><td> $\\mathbb { W } _ { 6 } = 1$ </td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td><td> $A B C _ { \\circ }$ </td><td> $m _ { 7 }$ </td><td> $\\mathbb { V } _ { 7 } = 1$ </td><td>1</td><td>1</td></tr></table>",
+        "bbox": [
+            45,
+            361,
+            826,
+            659
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "根据表10.1.2,用ROM构成的全加器阵列图如图10.1.8所示。",
+        "bbox": [
+            84,
+            675,
+            616,
+            695
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/9b83bcc53400d22f5984a1c320a2bec526ed4f3ff4dcd4f2b12568b4571b714c.jpg",
+        "image_caption": [
+            "图 10.1.8 用 ROM 构成的全加器阵列图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            228,
+            702,
+            647,
+            904
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "header",
+        "text": "10.1只读存储器",
+        "bbox": [
+            576,
+            61,
+            731,
+            78
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            749,
+            28,
+            816,
+            85
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "page_number",
+        "text": "339",
+        "bbox": [
+            836,
+            61,
+            873,
+            77
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【例10.1.2】图10.1.9所示是用ROM构成的七段译码电路方框图。 $A _ { 3 } A _ { 2 } A _ { 1 } A _ { 0 }$ 为4位二进制数，ROM七段译码器的输出端 $a \\sim g$ 别控制半导体数码管七个相应的字段(共阴极接法，高电平有效)。试列出ROM七段译码状态表，画出ROM阵列图。",
+        "bbox": [
+            122,
+            109,
+            527,
+            233
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "table",
+        "img_path": "images/546ecb8b114bde66dad2734f2476496350366becda525e82e5d1ac46bfbe3829.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>A3</td><td>ROM</td><td>a</td><td rowspan=\"8\">a f b</td></tr><tr><td></td><td rowspan=\"8\">七 段译码器</td><td>b</td></tr><tr><td rowspan=\"2\">A2</td><td>c</td></tr><tr><td>d</td></tr><tr><td rowspan=\"2\">A1</td><td>e</td><td rowspan=\"4\">g 1c e d</td></tr><tr><td>f</td></tr><tr><td rowspan=\"2\">A0</td><td>g</td></tr><tr><td></td></tr></table>",
+        "bbox": [
+            544,
+            121,
+            890,
+            241
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "【解】4位二进制数 $A _ { 3 } A _ { 2 } A _ { 1 } A _ { 0 }$ 共有 $N =$ $2 ^ { 4 } = 1 6$ 个最小项，其中 $m _ { 0 } \\sim m _ { 9 }$ 对应十进制数的0\\~9十个数码，见表10.1.3①。",
+        "bbox": [
+            122,
+            236,
+            527,
+            300
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "table",
+        "img_path": "images/af8b92de2fbeab01b06004e0e07ac3f2d0567ad3ce08df272117d87dde69ae53.jpg",
+        "table_caption": [
+            "图10.1.9 ROM 构成的七段译码电路方框图",
+            "表10.1.3ROM 七段译码状态表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td colspan=\"4\">输 人</td><td colspan=\"7\">输 出</td><td rowspan=\"2\">数码显示</td></tr><tr><td> $A _ { 3 }$ </td><td> $A _ { 2 }$ </td><td> $A _ { 1 }$ </td><td> $A _ { 0 }$ </td><td>最小项</td><td>a b</td><td>c</td><td> $d$ </td><td>e.</td><td>f</td><td>g</td></tr><tr><td>0</td><td></td><td>0</td><td>0</td><td> $m _ { 0 }$ </td><td>1</td><td>1 1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>1</td><td> $m _ { 1 }$ </td><td>0</td><td>1 1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>0</td><td>0</td><td>1</td><td>0</td><td> $m _ { 2 }$ </td><td>1</td><td>1 0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>2</td></tr><tr><td>0</td><td>0</td><td>1</td><td>1</td><td> $m _ { 3 }$ </td><td>1</td><td>1 1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>3</td></tr><tr><td>0</td><td>1</td><td>0</td><td>0</td><td> $m _ { * }$ </td><td>0</td><td>1 1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>4</td></tr><tr><td>0</td><td>1</td><td>0</td><td>1</td><td> $m _ { s }$ </td><td>1</td><td>0 1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>5</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td><td> $m _ { 6 }$ </td><td>1</td><td>0 1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>6</td></tr><tr><td>0</td><td>1</td><td>1</td><td>1</td><td> $m _ { 7 }$ </td><td>1</td><td>1 1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>7</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td> $m _ { 8 }$ </td><td>1</td><td>1 1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>8</td></tr><tr><td>1</td><td>0</td><td>0</td><td>1</td><td> $m _ { 9 }$ </td><td>1 1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>9</td></tr><tr><td>1</td><td>0</td><td>1</td><td>0</td><td> $m _ { 1 0 }$ </td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>..</td><td></td><td></td><td>...</td><td></td><td></td><td>此区间</td><td></td><td></td><td></td><td>无显示</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td> $m _ { 1 5 }$ </td><td></td><td></td><td>a~g均为0</td><td></td><td></td><td></td><td></td></tr></table>",
+        "bbox": [
+            124,
+            334,
+            915,
+            831
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "图10.1.10所示电路为R0M七段译码器的阵列图，交叉点上的圆点表示存1,无圆点表示存 $\\mathbf { 0 } _ { \\circ }$ 字线 $\\mathbb { W } _ { 1 0 } \\sim \\mathbb { W } _ { 1 5 }$ 的所有交叉点，全部存 $\\mathbf { 0 } _ { \\circ }$",
+        "bbox": [
+            117,
+            848,
+            915,
+            890
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "在ROM七段译码器的七个输出端 $\\alpha \\sim g$ ,按图10.1.9所示连接半导体数码管的七个相应字段。",
+        "bbox": [
+            117,
+            894,
+            915,
+            933
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "page_number",
+        "text": "340",
+        "bbox": [
+            80,
+            67,
+            119,
+            83
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            129,
+            32,
+            205,
+            91
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "header",
+        "text": "第10章 存储器和可编程逻辑器件",
+        "bbox": [
+            230,
+            66,
+            536,
+            84
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "table",
+        "img_path": "images/9364c5d5615f2b7e81111e6f8822514444f6b41f81a0526ff4acc22e55bdb9d2.jpg",
+        "table_caption": [
+            "(b)",
+            "图10.1.10 ROM七段译码器阵列图"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td></td><td></td><td></td><td rowspan=1 colspan=3>存储矩阵</td><td rowspan=1 colspan=2></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=17 colspan=1>地址译码器</td><td rowspan=1 colspan=1> $m _ { 0 }$         $\\mathcal { W } _ { 0 }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 1 }$         $W _ { 1 }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 2 }$         $W _ { 2 }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 3 }$         $\\mathcal { W } _ { 3 }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 4 }$         $\\mathcal { W } _ { 4 }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 5 }$         $ \\mathcal { W } _ { 5 }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 6 }$         ${ \\cal { W } } _ { 6 }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 7 }$         $\\mathcal { W } _ { 7 }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 8 }$         $\\mathcal { W } _ { 8 }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 9 }$         ${ { \\cal { W } } _ { 9 } }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 1 0 }$        ${ \\underline { { W _ { 1 0 } } } }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 1 1 }$         $\\mathcal { W } _ { 1 1 }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 1 2 }$        ${ \\underline { { W _ { 1 2 } } } }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 1 3 }$         $\\overline { { W } } _ { 1 3 }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 1 4 }$        ${ \\cal { W } } _ { 1 4 }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1> $m _ { 1 5 }$        $\\underline { { W _ { 1 5 } } }$ </td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=2 colspan=1></td></tr><tr><td></td><td></td><td></td><td></td><td rowspan=1 colspan=1>d</td><td rowspan=1 colspan=1>e</td><td rowspan=1 colspan=1>f</td><td rowspan=1 colspan=1></td></tr></table>",
+        "bbox": [
+            211,
+            107,
+            673,
+            416
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【例10.1.3】试用ROM构成字符发生器。",
+        "bbox": [
+            90,
+            457,
+            462,
+            476
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【解】字符发生器常用于显示终端、打印机以及其他一些数字装置。用ROM构成字符发生器的原理是:将各种字母、数字和符号等字符的点阵预先存储在ROM的存储矩阵中，再以适当方式顺序地给出地址码，按地址码从存储矩阵中逐行输出字符的点阵信息，并送入显示器即可显示出字符。",
+        "bbox": [
+            50,
+            476,
+            838,
+            562
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "常用的字符发生器的字形规格有9×7,7×7和7×5等几种。图10.1.11(a)和(b)表示用ROM构成字符发生器显示字母“R”的原理。7行5列构成存储矩阵，将字母“R”的字形分割成点阵状，并在相应的存储单元存入信息1。可以看出，该存储矩阵中存储了七个字(即 $\\scriptstyle \\mathbf { 1 } _ { \\circ }$ 字单元)，每字5位，共有35个存储单元。除存1的存储单元外，其余的存储单元一律存 $\\mathbf { 0 } _ { \\circ }$",
+        "bbox": [
+            48,
+            562,
+            838,
+            645
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/8a0af7280f9e9fffda54327519d74049e0c33ce129de72dd2ae6b99d16921f79.jpg",
+        "image_caption": [
+            "(a)",
+            "图10.1.11 用ROM构成字符发生器"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            183,
+            656,
+            704,
+            844
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "当地址输入由000\\~110周期地循环变化时，即可逐行扫描各字线，把 $\\overline { { W } } _ { 0 } \\sim \\overline { { W } } _ { 6 }$ 各字单元所存储的字母“R”的字形信息从位线 $D _ { 0 } \\sim D _ { 4 }$ 送出，并在显示器上显示出图10.1.11(b)所示的“R”字形(本图中未画出显示器)。",
+        "bbox": [
+            90,
+            900,
+            840,
+            921
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "header",
+        "text": "10.1 只读存储器",
+        "bbox": [
+            588,
+            60,
+            742,
+            78
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "header",
+        "text": ")",
+        "bbox": [
+            759,
+            27,
+            838,
+            84
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "page_number",
+        "text": "341",
+        "bbox": [
+            847,
+            60,
+            882,
+            76
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            115,
+            102,
+            912,
+            145
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "text_level": 2,
+        "bbox": [
+            117,
+            168,
+            250,
+            186
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "10.1.1只读存储器(ROM)是由哪两个主要部分构成的？它们的主要作用是什么？",
+        "bbox": [
+            115,
+            189,
+            741,
+            205
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "10.1.2ROM的存储矩阵是如何构成的？怎样表示它的存储容量？",
+        "bbox": [
+            117,
+            209,
+            623,
+            225
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "10.1.3在ROM的存储矩阵中，什么是存储单元？什么是字单元？",
+        "bbox": [
+            117,
+            228,
+            620,
+            244
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "10.1.4ROM的地址译码器为什么又称最小项译码器和N选1译码器？",
+        "bbox": [
+            117,
+            248,
+            660,
+            265
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "10.1.5ROM为什么只能读出信息而不能写入信息？为什么断电时不会丢失信息？",
+        "bbox": [
+            119,
+            267,
+            742,
+            285
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "10.2 随机存储器",
+        "text_level": 2,
+        "bbox": [
+            403,
+            306,
+            630,
+            329
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "随机存储器 $( \\mathbf { R A M } ^ { \\mathbb { O } } )$ 不仅可以随时从指定的存储单元读出数据，而且可以随时向指定的存储单元写入数据。因此，RAM也称为读/写存储器，它的读、写非常方便，使用起来更加灵活。",
+        "bbox": [
+            121,
+            353,
+            915,
+            414
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "10.2.1 RAM 的结构方框图",
+        "text_level": 2,
+        "bbox": [
+            159,
+            426,
+            452,
+            447
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "与ROM一样，存储矩阵和地址译码器也是RAM的基本组成部分。此外，RAM还有读/写控制 $( R / { \\overline { { \\mathbb { W } } } } )$ 电路，片选控制(CS)电路，以及输入/输出控制(I/O)电路。RAM的结构方框图如图10.2.1所示。",
+        "bbox": [
+            117,
+            460,
+            917,
+            521
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/3b96f236459397119ee24c4960253df8e7d3c1c18617934a5622070c0fb0e67c.jpg",
+        "image_caption": [
+            "图 10.2.1 RAM 的结构方框图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            267,
+            533,
+            771,
+            732
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "memory的 10.2.2 RAM的工作原理",
+        "text_level": 2,
+        "bbox": [
+            31,
+            789,
+            426,
+            809
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "③DRAM是 1. 存储矩阵",
+        "text_level": 2,
+        "bbox": [
+            33,
+            822,
+            272,
+            840
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "dynamic RAM的存储矩阵和ROM一样，也是由大量存储单元组成的。它的存储单元有静态和random 动态两种类型。静态 $\\mathrm { R A M } ( \\mathrm { S R A M } ^ { \\textcircled { 2 } } )$ 的存储单元由触发器构成，用双稳态触发器的记忆功能access  \n储存信息。动态 $\\mathsf { R A M } ( \\mathsf { D R A M } ^ { \\mathfrak { D } } )$ 存储单元由MOS管电路构成，用MOS 管栅极电容的电荷存memory  \n的缩写。 储作用(也是一种记忆功能)储存信息，但电容电荷会因漏电流而流失，影响信息的保存，为",
+        "bbox": [
+            30,
+            844,
+            915,
+            929
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "page_number",
+        "text": "342",
+        "bbox": [
+            72,
+            65,
+            110,
+            79
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "aside_text",
+        "text": "①RAM是randomaccess mem-ory的缩写。",
+        "bbox": [
+            31,
+            342,
+            114,
+            429
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            117,
+            30,
+            196,
+            87
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            216,
+            60,
+            529,
+            78
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "此必须在存储单元中设置专门的电路及时给电容补充电荷(称为刷新)，在动态中保持信息，故称为动态存储单元。",
+        "bbox": [
+            50,
+            107,
+            836,
+            147
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "无论是静态存储单元还是动态存储单元，在RAM通电时，均靠存储单元的记忆作用保存信息。但是，在RAM断电时，存储单元的记忆作用消失，保存的信息也消失，下次通电时重新记忆新的信息。所以RAM是易失性存储器，有丢失信息的缺点，不利于数据和信息的长期保存。",
+        "bbox": [
+            48,
+            149,
+            840,
+            233
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "SRAM相较于DRAM速度较快，不过价格也比较贵，两者各自有不同的应用领域。DRAM一般用于主存储器，而 SRAM一般被采用在内存缓存(cache memory)上。SRAM与DRAM主要特点比较如表10.2.1所示。",
+        "bbox": [
+            48,
+            235,
+            838,
+            297
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "table",
+        "img_path": "images/8ded20802ae4a7665f03b375f540d84f893b1cf61392ef6f3f2ff5fde2ef896a.jpg",
+        "table_caption": [
+            "表 10.2.1 SRAM 与 DRAM 主要特点比较"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>比较内容</td><td>SRAM</td><td>DRAM</td></tr><tr><td>是否需要充电才能储存</td><td>否</td><td>是</td></tr><tr><td>体积大小</td><td>较大</td><td>较小</td></tr><tr><td>制作成本</td><td>较高</td><td>较低</td></tr><tr><td>工作速度</td><td>较快</td><td>较慢</td></tr><tr><td>主要应用</td><td>内存缓存</td><td>主存储器</td></tr></table>",
+        "bbox": [
+            52,
+            322,
+            835,
+            467
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "2. 地址译码器",
+        "text_level": 2,
+        "bbox": [
+            89,
+            485,
+            221,
+            502
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "RAM的地址译码器的作用与ROM相似，也是对输入的地址码进行译码，一个译码地址对应着一条字线。当某条字线被选中后，与该字线相联系的字单元中的数据便与位线相通，就可以进行读出数据或写入数据。",
+        "bbox": [
+            48,
+            504,
+            836,
+            567
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "3. 读/写控制电路",
+        "text_level": 2,
+        "bbox": [
+            89,
+            569,
+            245,
+            586
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "当一个译码地址选中存储矩阵中相应一组存储单元时，是进行读出数据还是进行写人入数据，由读/写控制端 $( R / { \\overline { { \\mathbb { W } } } } )$ 来决定：当 $R / \\overline { { \\mathbb { W } } } = \\mathbf { 1 }$ 时，执行读出操作，RAM将存储矩阵中的内容送到输入/输出端(I/0);当 $R / { \\overline { { W } } } = 0$ 时，执行写入操作，RAM将输入/输出端(I/O)上的输入数据写入存储矩阵中。在同一时间内，不会同时发出读出和写入的指令，RAM的读出和写入是有序进行的。因此，原来分开的输入线和输出线可以合用一条双向数据线。同理，读/写线也应是双向的。",
+        "bbox": [
+            47,
+            588,
+            838,
+            714
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "4. 片选控制电路",
+        "text_level": 2,
+        "bbox": [
+            87,
+            717,
+            240,
+            734
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "数字系统中的随机存储器容量很大，一般由多片RAM组成。访问存储器时，每次只与其中的一片或几片来往，交流信息。因此，在每片RAM上均加有片选端CS，低电平有效，即 $\\overline { { C S } }$ 当 $\\overline { { C S } } = \\mathbf { 0 }$ 时，该片(或几片)RAM工作;当 $\\overline { { C S } } = 1$ 时，该片(或几片)RAM不工作。于是，只有$\\overrightarrow { C S } = \\mathbf { 0 }$ 的一片(或几片)RAM的输入/输出端(I/O)与外部总线接通，交换数据，而其余各片RAM的输入/输出端(I/O)呈高阻状态，不能与总线交换数据。",
+        "bbox": [
+            45,
+            736,
+            838,
+            847
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "10.2.3RAM 芯片简介",
+        "text_level": 2,
+        "bbox": [
+            87,
+            858,
+            332,
+            879
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "图10.2.2所示为2114RAM的引脚排列图。它有18条引脚，双列直插式封装，其中：",
+        "bbox": [
+            87,
+            890,
+            805,
+            910
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "(1) $A _ { \\circ } \\sim A _ { \\circ }$ 是RAM的地址输入端。有10条(n=10)地址线(10位地址码)。该RAM",
+        "bbox": [
+            87,
+            912,
+            836,
+            932
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "10.2 随机存储器",
+        "bbox": [
+            586,
+            64,
+            741,
+            80
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            759,
+            29,
+            835,
+            87
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "page_number",
+        "text": "343",
+        "bbox": [
+            845,
+            64,
+            882,
+            80
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/a79137bd70fb197ca761d12693f67f8667fd80d4d0bc9dfc5699608d07cc21fa.jpg",
+        "image_caption": [
+            "图 10.2.2 2114RAM 引脚排列图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            334,
+            114,
+            690,
+            228
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "的字数为 $2 ^ { \\circ } = 2 ^ { 1 0 } = 1 ~ 0 2 4$ (即1024个字单元)。1024字习惯上称为1K字。",
+        "bbox": [
+            115,
+            268,
+            763,
+            287
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "存储器的字数常以 $2 ^ { 1 0 } = 1 0 2 4$ 的倍数来表示。例如：n=11时，则 $2 ^ { 1 1 } = 2 \\times 2 ^ { 1 0 } = 2 \\times 1 0 2 4 =$ 2K,称为2K字。",
+        "bbox": [
+            115,
+            287,
+            910,
+            330
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(2) $I / O _ { \\circ } { \\sim } I / O _ { 3 }$ 是RAM的数据输入/输出端。有四条数据线，数据为4位。",
+        "bbox": [
+            157,
+            331,
+            806,
+            349
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(3)该RAM的存储容量为1024×4=4096个存储单元。可表示为1024字×4位RAM或1K×4RAM(“字”和“位”可省略)。",
+        "bbox": [
+            115,
+            350,
+            915,
+            393
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(4) $R / { \\overline { { \\mathbb { W } } } }$ 是RAM的读/写控制端。 $R / { \\overline { { \\mathbb { W } } } } = \\mathbf { 1 }$ 时，RAM执行读出操作； $R / { \\overline { { \\mathbb { W } } } } = \\mathbf { 0 }$ 时，RAM执行写入操作。",
+        "bbox": [
+            115,
+            392,
+            915,
+            436
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(5) $\\overline { { c s } }$ 是RAM的片选控制端。 $\\overline { { C S } } = \\mathbf { 0 }$ 时，该片RAM被选中，可以进行读/写操作。$\\overline { { C S } } = { \\bf 1 }$ 时，该片RAM不工作。",
+        "bbox": [
+            115,
+            441,
+            917,
+            487
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(6) 2114 RAM 采用 NMOS 工艺制造，电源 $U _ { \\mathrm { p 0 } }$ 为+5 V。",
+        "bbox": [
+            159,
+            489,
+            643,
+            508
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "10.2.4 RAM 的扩展",
+        "text_level": 2,
+        "bbox": [
+            159,
+            520,
+            384,
+            539
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "一片RAM的位数和字数都是有限的。使用时为增加RAM的位数和字数，可把几片RAM按一定方式组合在一起，扩展使用。RAM的扩展分位数扩展和字数扩展，也可以将位数和字数同时扩展。",
+        "bbox": [
+            117,
+            551,
+            917,
+            614
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "1. RAM 位数的扩展",
+        "text_level": 2,
+        "bbox": [
+            161,
+            617,
+            341,
+            633
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "当所用的单片RAM的位数不够用时，就需扩展位数。图10.2.3(a)所示电路就是用两片2114型1 K字×4 位 RAM扩展成1K字×8 位 RAM的接线图。RAM的数据端的个数就是RAM所存数据的位数，所以位数扩展的关键是如何增加RAM的数据端，要从输入/输出(I/0)方面考虑。在图10.2.3(a)中，电路的连接十分简单，只需将两片RAM的地址端 $A _ { 0 } \\sim$ $A _ { 9 }$ 、读/写控制端R/W和片选控制端CS都对应地并联在一起即可，两片共用。余下的数据端并行输出，从低4位至高4位共8位 $I / O _ { \\circ } { \\sim } I / O _ { \\tau }$ .扩展成为1K字×8位的RAM存储器，其等效单元电路如图10.2.3(b)所示。",
+        "bbox": [
+            119,
+            637,
+            919,
+            782
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "2. RAM 字数的扩展",
+        "text_level": 2,
+        "bbox": [
+            163,
+            784,
+            342,
+            801
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "当所用的单片RAM的字数不够用时，就需扩展字数。RAM的字数由其地址输入端的个数决定，所以字数扩展的关键是如何增加RAM的地址输入端的个数。图10.2.4所示的电路是用两片2114型1K字×4位RAM扩展为2K字×4位RAM的接线图。图中，先将两片RAM的地址输入端 $A _ { 0 } \\sim A _ { 9 }$ 、读/写控制端 $R / { \\overline { { \\mathbb { W } } } }$ 和输入/输出端 $I / O _ { \\circ } { \\sim } I / O _ { 3 }$ 都对应地并联起来，再用一个非门控制两片RAM的片选端即可。这里的地址输入端应在 $A _ { 0 } \\sim A _ { 9 }$ 的基础上再增加1位高位码 $A _ { 1 0 }$ 。当 ${ \\cal A } _ { 1 0 } = \\mathbf { 0 }$ 时.第一片RAM被选中，可以对第一片的1K字进行读/写操作；当 $A _ { 1 0 } = \\mathbf { 1 }$ 时，第二片RAM被选中，可以对第二片的1K字进行读/写操作。由此得到2K字×4位RAM,字数扩展至两倍,共有 $A _ { 0 } \\sim A _ { 1 0 } ^ { \\prime }$ 十一个地址输入端。",
+        "bbox": [
+            121,
+            803,
+            921,
+            931
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "page_number",
+        "text": "344",
+        "bbox": [
+            70,
+            66,
+            109,
+            80
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            115,
+            29,
+            194,
+            89
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            213,
+            63,
+            529,
+            80
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "chart",
+        "img_path": "images/54271d350fb8d90634075e82feeeb59853c1caea091e3b541f16094bfceaa56a.jpg",
+        "content": "",
+        "chart_caption": [
+            "(a)"
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            137,
+            114,
+            579,
+            348
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "chart",
+        "img_path": "images/a2f35dfa1c6bf5841e657b3404ccaeb3d073eea3960ddb17d454d0ea6f57c3b6.jpg",
+        "content": "",
+        "chart_caption": [
+            "(b)",
+            "图10.2.3 用两片 2114RAM 实现位数扩展",
+            "(a) 用两片1K字×4位RAM的位数扩展；(b)扩展后的1K字×8位RAM的等效单元电路"
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            608,
+            158,
+            769,
+            347
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            55,
+            429,
+            845,
+            470
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/c259630035b602fcee19ac8f4f3ee06fe5714e5847c4fe6b5c61f68cbfe5c662.jpg",
+        "image_caption": [
+            "图 10.2.4 用两片 2114RAM 实现字数扩展"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            243,
+            481,
+            657,
+            720
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "【例10.2.1】试用4片2114型1K字×4位RAM构成4K字×4位RAM。",
+        "bbox": [
+            95,
+            759,
+            737,
+            778
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "【解】此例字数扩展至4倍，所以地址端应增加2位高位地址码 $A _ { 1 1 } A _ { 1 0 }$ ,扩展后的电路如图10.2.5 所示。各片RAM 的地址端 $A _ { 0 } \\sim A _ { 9 }$ ,读/写控制端 $R / { \\overline { { \\mathbb { W } } } }$ 和输入/输出端 $I / O _ { \\circ } { \\sim } I / O _ { 3 }$ 的连接方式与图10.2.4相同。",
+        "bbox": [
+            55,
+            781,
+            845,
+            844
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "用新增的2位高位地址码 $A _ { 1 1 } A _ { 1 0 }$ 通过外加的2线-4线译码器将 $A _ { 1 1 } A _ { 1 0 }$ 的00,01,10和11分别译成 $\\overline { { Y } } _ { 1 } , \\overline { { Y } } _ { 2 } , \\overline { { Y } } _ { 3 }$ 和 $\\overline { { Y } } _ { 4 }$ (低电平有效)控制4片RAM的片选端 $\\overline { { C S } } _ { \\circ }$ 译码器和各 RAM 片选端CS的状态见表10.2.2。由表可以看出：当 $A _ { 1 1 } A _ { 1 0 } = \\mathbf { 0 0 }$ 时， $\\overline { { C S } } ( 1 ) = \\bf 0$ ,第一片 RAM 被选中，可以对第一片RAM的1K字进行读/写操作；当 $A _ { 1 1 } A _ { 1 0 } = \\mathbf { 0 1 }$ 时， $\\overline { { C S } } ( 2 ) = \\bf 0$ ,第二片RAM被选中，可以对第二片RAM的1K字进行读/写操作；同理，当 $A _ { 1 1 } A _ { 1 0 } = 1 0$ 和11时， $\\overline { { C S } } ( 3 ) = 0$ 和$\\overline { { C S } } ( 4 ) = 0$ ,第三片和第四片RAM分别被选中，可以对第三片和第四片RAM的1K字分别进行读/写操作。扩展后的RAM有12位地址端，总字数为 $2 ^ { 1 2 } = 2 ^ { 2 } \\times 2 ^ { 1 0 } = 4 \\mathrm { ~ K ~ }$ 字，成为4K×4RAM。",
+        "bbox": [
+            55,
+            845,
+            847,
+            931
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "header",
+        "text": "10.2 随机存储器",
+        "bbox": [
+            598,
+            63,
+            752,
+            80
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            769,
+            29,
+            847,
+            86
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "page_number",
+        "text": "345",
+        "bbox": [
+            857,
+            64,
+            895,
+            78
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/a121fdeaf770b908ec0425605a47b1150b4f5e8dde76d0aa2859072543c152c2.jpg",
+        "image_caption": [
+            "图 10.2.5 用四片 2114RAM 实现字数扩展"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            193,
+            115,
+            826,
+            372
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            109,
+            414,
+            915,
+            500
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "table",
+        "img_path": "images/a23e1936cc70c05e150e1d2d8ef9fdb2117a1159bf02d3c735a62728a1514485.jpg",
+        "table_caption": [
+            "表 10.2.2 译码器及各 RAM 片选端状态表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>高位地址码</td><td> $\\overline { { C S } } ( 1 )$ </td><td> $\\overline { { C S } } ( 2 )$ </td><td> $\\overline { { C S } } ( 3 )$ </td><td> $\\overline { { C S } } ( 4 )$ </td><td rowspan=\"2\">被选中的 RAM</td></tr><tr><td> $A _ { 1 1 }$   $A _ { 1 0 }$ </td><td> $\\overline { { Y } } _ { 1 } = \\overline { { A _ { 1 1 } A _ { 1 0 } } }$ </td><td> $\\overline { { Y } } _ { 2 } = \\overline { { A _ { 1 1 } A _ { 1 0 } } }$ </td><td> $\\overline { { Y } } _ { 3 } = \\overline { { A _ { 1 1 } A _ { 1 0 } } }$ </td><td> $\\overline { { Y } } _ { \\ast } = \\overline { { A _ { 1 1 } A _ { 1 0 } } }$ </td></tr><tr><td>0</td><td></td><td>1</td><td>1</td><td>1</td><td>(1)</td></tr><tr><td>0</td><td></td><td>0</td><td>1</td><td>1</td><td>(2)</td></tr><tr><td>1</td><td></td><td>1</td><td>0</td><td>1</td><td>(3)</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>(4)</td></tr></table>",
+        "bbox": [
+            112,
+            527,
+            912,
+            707
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "由于RAM存取速度快，使用灵活，因而在计算机中得到广泛应用。例如用来存放各种现场的输入和输出数据、中间结果以及与外存交换信息等。",
+        "bbox": [
+            112,
+            724,
+            915,
+            765
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "bbox": [
+            114,
+            789,
+            247,
+            808
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "10.2.1 随机存储器(RAM)是由哪些主要部分构成的？它的读/写控制端和片选控制端各起什么作用?",
+        "bbox": [
+            112,
+            809,
+            890,
+            827
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "10.2.2现有256×8RAM一片，试回答以下问题：",
+        "bbox": [
+            114,
+            831,
+            492,
+            847
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "(1) 该 RAM有多少位地址码？",
+        "bbox": [
+            179,
+            851,
+            418,
+            868
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "(2) 该 RAM 有多少个字?",
+        "bbox": [
+            181,
+            871,
+            384,
+            888
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "(3) 该RAM 字长多少位？",
+        "bbox": [
+            181,
+            891,
+            383,
+            909
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "(4) 该RAM共有多少个存储单元?",
+        "bbox": [
+            181,
+            912,
+            453,
+            929
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "page_number",
+        "text": "346",
+        "bbox": [
+            60,
+            66,
+            99,
+            82
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            107,
+            32,
+            186,
+            89
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            206,
+            63,
+            524,
+            80
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "page_number",
+        "text": "一",
+        "bbox": [
+            969,
+            80,
+            983,
+            93
+        ],
+        "page_idx": 31
+    }
+]

@@ -1,0 +1,6337 @@
+[
+    {
+        "type": "text",
+        "text": "7.5逻辑代数",
+        "text_level": 2,
+        "bbox": [
+            337,
+            123,
+            554,
+            147
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "7.5.1 逻辑代数运算法则",
+        "text_level": 2,
+        "bbox": [
+            87,
+            178,
+            356,
+            199
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "逻辑代数或称布尔代数，它是分析与设计逻辑电路的数学工具。它虽然和普通代数一样也用字母(A，B，C.…)表示变量，但变量的取值只有1和0两种，所谓逻辑1和逻辑0。它们不是数字符号，如7.2节所述，而是代表两种相反的逻辑状态。逻辑代数所表示的是逻辑关系，不是数量关系，这是它与普通代数本质上的区别。",
+        "bbox": [
+            47,
+            210,
+            843,
+            293
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "在逻辑代数中只有逻辑乘(与运算)、逻辑加(或运算)和求反(非运算)三种基本运算。根据这三种基本运算可以推导出逻辑运算的一些法则，就是下面列出的逻辑代数运算法则。",
+        "bbox": [
+            47,
+            294,
+            842,
+            335
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. 基本运算法则",
+        "bbox": [
+            87,
+            338,
+            242,
+            357
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(1) $\\mathbf { 0 } \\cdot A = \\mathbf { 0 }$",
+        "bbox": [
+            89,
+            365,
+            211,
+            385
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/fb741cc65421a959d7dc3c0eb2a20b34a65b2037fb2c683c01a3c379a572c2de.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            450,
+            362,
+            636,
+            384
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(2) $1 \\cdot A = A$",
+        "bbox": [
+            89,
+            398,
+            210,
+            418
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/1b48a0fffb05a659df8ec6e1c0eb8f40cc56ece37a93e12be3cae7c634c2ec73.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            450,
+            392,
+            636,
+            419
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(3) $A \\cdot A = A$",
+        "bbox": [
+            89,
+            437,
+            211,
+            457
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/39e4dd0f29b0337fc0800608a626ad5f0bbd7369b778e2760c3fdcef6696acb6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            450,
+            429,
+            636,
+            462
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(4) $A \\cdot { \\overline { { A } } } = \\mathbf { 0 }$",
+        "bbox": [
+            90,
+            485,
+            211,
+            508
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/a00ac8947abcb02dc0949bd79521fca49012049664086300c5092b90b6dbde1b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            450,
+            473,
+            638,
+            514
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(5) $\\mathbf { 0 } + A = A$",
+        "bbox": [
+            90,
+            541,
+            200,
+            560
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/32220acfd52a8c179f37f53f42fa21046aa984fd6a4423e7674e7ab7fb2a3787.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            447,
+            525,
+            640,
+            570
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(6) $\\mathbf { 1 } + A = \\mathbf { 1 }$",
+        "bbox": [
+            92,
+            600,
+            200,
+            619
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/32976bf55c177d17d5a759c64559738f4ba3de9c33f6238350b93f70c5c44fbe.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            447,
+            580,
+            640,
+            636
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(7) $A + A = A$",
+        "bbox": [
+            90,
+            664,
+            201,
+            684
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/af08ad0eefe48a82c88f6287f11b53d9b2901d1e8c549a39fe38ddc09ad1aba8.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            447,
+            643,
+            638,
+            701
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(8) $A + { \\overline { { A } } } = \\mathbf { 1 }$",
+        "bbox": [
+            90,
+            732,
+            200,
+            755
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/d6f1db8b0c4780bd2a9c222aabcfcd452920ad027d42cb106930af9f52a93b9a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            447,
+            712,
+            640,
+            770
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(9) $\\overline { { \\overline { { A } } } } = A$",
+        "bbox": [
+            89,
+            781,
+            178,
+            803
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2. 基本定律",
+        "bbox": [
+            85,
+            807,
+            200,
+            826
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "交换律",
+        "bbox": [
+            89,
+            828,
+            157,
+            846
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(10) $A B = B A$",
+        "bbox": [
+            89,
+            848,
+            213,
+            868
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(11) $A + B = B + A$",
+        "bbox": [
+            89,
+            870,
+            235,
+            888
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "结合律",
+        "bbox": [
+            87,
+            892,
+            157,
+            910
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(12) $A B C = ( A B ) C = A ( B C )$",
+        "bbox": [
+            89,
+            913,
+            331,
+            932
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "7.5 逻辑代数",
+        "bbox": [
+            616,
+            61,
+            746,
+            79
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            763,
+            27,
+            842,
+            86
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "219",
+        "bbox": [
+            848,
+            61,
+            889,
+            78
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(13) $A + B + C = A + \\left( B + C \\right) = \\left( A + B \\right) + C$",
+        "bbox": [
+            161,
+            103,
+            480,
+            121
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "分配律",
+        "bbox": [
+            161,
+            127,
+            228,
+            142
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(14) $A \\left( B + C \\right) = A B + A C$",
+        "bbox": [
+            163,
+            147,
+            368,
+            164
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(15) $A + B C = \\left( A + B \\right) \\left( A + C \\right)$",
+        "bbox": [
+            163,
+            167,
+            400,
+            185
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "证： ${ \\begin{array} { r l } { \\left( A + B \\right) \\left( A + C \\right) = A A + A B + A C + B C } \\\\ & { } \\\\ { = A + A \\left( B + C \\right) + B C } \\\\ & { } \\\\ { = A { \\left[ 1 + \\left( B + C \\right) \\right] } + B C = A + B C } \\end{array} }$",
+        "bbox": [
+            161,
+            189,
+            556,
+            248
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "吸收律",
+        "bbox": [
+            163,
+            253,
+            231,
+            268
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(16) $A \\left( A + B \\right) = A$",
+        "bbox": [
+            164,
+            273,
+            321,
+            291
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "证： $A ( A + B ) = A A + A B = A + A B = A ( 1 + B ) = A$",
+        "bbox": [
+            163,
+            293,
+            524,
+            312
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(17) $A \\left( { \\overline { { A } } } + B \\right) = A B$",
+        "bbox": [
+            166,
+            319,
+            334,
+            338
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(18) $A + A B = A$",
+        "bbox": [
+            166,
+            342,
+            299,
+            360
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(19) $A + \\overline { A } B = A + B$",
+        "bbox": [
+            166,
+            367,
+            322,
+            386
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "证： $A + \\overline { { A } } B = ( A + \\overline { { A } } ) ( A + B ) = A + B$",
+        "bbox": [
+            164,
+            392,
+            436,
+            413
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(20) $A B + A B = A$",
+        "bbox": [
+            168,
+            420,
+            312,
+            439
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(21) $\\left( A + B \\right) \\left( A + \\overline { { B } } \\right) = A$",
+        "bbox": [
+            168,
+            445,
+            371,
+            466
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "证： ${ \\begin{array} { c } { \\left( A + B \\right) \\left( A + { \\overline { { B } } } \\right) = A A + A B + A { \\overline { { B } } } + B { \\overline { { B } } } = A + A \\left( B + { \\overline { { B } } } \\right) } \\\\ { = A + A = A } \\end{array} }$",
+        "bbox": [
+            164,
+            469,
+            578,
+            512
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(22) $A B + \\overline { { A } } C + B C = A B + \\overline { { A } } C$",
+        "bbox": [
+            168,
+            519,
+            396,
+            539
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "证:AB+AC+BC=AB+AC+(A+A)BC =AB+AC+ABC+ABC =AB(1+C)+AC(1+B) =AB+AC",
+        "bbox": [
+            166,
+            545,
+            492,
+            645
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "反演律(摩根定律)",
+        "bbox": [
+            166,
+            650,
+            336,
+            667
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(23) $\\overline { { A B } } = \\overline { { A } } + \\overline { { B } }$",
+        "bbox": [
+            168,
+            675,
+            302,
+            693
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "证：",
+        "bbox": [
+            166,
+            699,
+            203,
+            715
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/6757ef57a3d8ce958b18518bd8dc17deea89e9b8469324ddc33556af4ed43092.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>A</td><td>B</td><td>A</td><td>B</td><td>AB</td><td>A+B</td></tr><tr><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table>",
+        "bbox": [
+            127,
+            717,
+            919,
+            801
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(24) $\\overline { { A + B } } = \\overline { { A } } \\overline { { B } }$",
+        "bbox": [
+            169,
+            820,
+            307,
+            840
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "证：",
+        "bbox": [
+            168,
+            846,
+            203,
+            862
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/a2be5865f8663655175bf18d999f9c8c67de58784f2029f3fab970482c43fca0.jpg",
+        "table_caption": [],
+        "table_footnote": [
+            "续表"
+        ],
+        "table_body": "<table><tr><td>A</td><td>B</td><td>A</td><td>B</td><td>A+B</td><td>AB</td></tr><tr><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr><tr><td>A</td><td>B</td><td>A</td><td> $\\overline { B }$ </td><td> $\\overline { { A + B } }$ </td><td> $\\overline { { A } } \\overline { { B } }$ </td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table>",
+        "bbox": [
+            129,
+            864,
+            919,
+            922
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "220",
+        "bbox": [
+            72,
+            65,
+            112,
+            80
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            119,
+            28,
+            198,
+            86
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "第7章门电路和组合逻辑电路",
+        "bbox": [
+            216,
+            60,
+            490,
+            78
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "",
+        "table_caption": [],
+        "table_footnote": [
+            ""
+        ],
+        "bbox": [
+            47,
+            118,
+            831,
+            177
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "7.5.2逻辑函数及其表示方法",
+        "text_level": 2,
+        "bbox": [
+            84,
+            204,
+            391,
+            224
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "表7.4.2所列的各逻辑式中，A和B是输人变量，Y是输出变量；字母上面无反号的称为原变量：有反号的称为反变量。这几个式子分别表达了相应的与、或、非、与非和或非逻辑关系。输出变量Y也就是输入变量A和B的逻辑函数。逻辑函数常用逻辑式、逻辑状态表、逻辑图、波形图和卡诺图几种方法表示，它们之间可以相互转换。",
+        "bbox": [
+            42,
+            236,
+            831,
+            321
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "1. 逻辑式",
+        "text_level": 2,
+        "bbox": [
+            82,
+            323,
+            173,
+            340
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "逻辑式是用与、或、非等运算来表达逻辑函数的表达式。",
+        "bbox": [
+            80,
+            343,
+            557,
+            361
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(1)常见逻辑表达式",
+        "bbox": [
+            84,
+            366,
+            272,
+            382
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ec9dcbce5ea86bd710fa9961d1751aa5abb84c395aeaa7040617e7f6e64932f8.jpg",
+        "text": "$$\nY = A B C + \\overline { A } B C + A \\overline { B } C ( 5 \\overrightarrow { A } + \\overrightarrow { A } + \\overrightarrow { I } )\\tag{7.5.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            82,
+            390,
+            388,
+            409
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5ed2b836f7a1e45f00ca923bb430d5ea3f49a79672862fd8805e4aaaf04d4aac.jpg",
+        "text": "$$\nY = B C + C A ( 5 \\overrightarrow { a } \\overrightarrow { } \\overrightarrow { } \\overrightarrow { x } ) + \\overrightarrow { x } \\overrightarrow { x } )\\tag{7.5.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            82,
+            412,
+            319,
+            430
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "img_path": "images/27797755602aab769ba4a0ee08c8c55b295ead0b3bf9fb1dcc22c05e56715727.jpg",
+        "text": "$$\nY = \\overline { B C } \\cdot \\overline { C A } ( \\Xi \\sharp \\sharp \\sharp \\sharp \\sharp \\sharp \\sharp \\sharp \\sharp )\\tag{7.5.3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            82,
+            439,
+            364,
+            460
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3b07f10dc331c260307b4109d5cb616b42ef427fd148701642039e9530a55b91.jpg",
+        "text": "$$\nY = ( \\overline { { B } } + \\overline { { C } } ) \\cdot ( \\overline { { C } } + \\overline { { A } } ) ( \\overline { { = } } \\sharp , \\Xi \\sharp \\sharp - 1 2 \\jmath \\overline { { \\Sigma } } \\overline { { \\imath } } )\\tag{7.5.4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            82,
+            469,
+            413,
+            488
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "其中，与或逻辑表达式最为常见。",
+        "bbox": [
+            42,
+            493,
+            329,
+            510
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(2) 最小项及最小项表达式",
+        "text_level": 2,
+        "bbox": [
+            84,
+            514,
+            331,
+            531
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.B.C是上列各式的三个输人变量，它们共有八种组合，相应的乘积项也有八个 $: \\overline { { A } } \\ \\overline { { B } } \\ \\overline { { C } }$ $\\overline { { A } } \\overline { { B } } C , \\overline { { A } } B \\overline { { C } } , \\overline { { A } } B C , A \\overline { { B } } \\overline { { C } } , A \\overline { { B } } C , A B \\overline { { C } } , A B C ,$ 它们的特点如下：",
+        "bbox": [
+            40,
+            537,
+            826,
+            585
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "a.每项都含有三个输人变量，每个变量是它的一个因子。",
+        "bbox": [
+            80,
+            587,
+            563,
+            605
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "b.每项中每个因子或以原变量(A,B,C)的形式或以反变量 $( \\overline { { A } } , \\overline { { B } } , \\overline { { C } } )$ 的形式出现一次。",
+        "bbox": [
+            80,
+            612,
+            811,
+            631
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "这八个乘积项就是输入变量A，B，C的最小项(n个输入变量有 $2 ^ { n }$ 个最小项)。式(7.5.1)中的是对应于Y=1的三个最小项。式(7.5.2)中的BC,CA 显然不是最小项，但该式也可用最小项表示",
+        "bbox": [
+            40,
+            634,
+            831,
+            696
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "img_path": "images/bed038b2a9ebc2500215c24c26b64fbf0f59623b3dacca519556865cbd0695f8.jpg",
+        "text": "$$\n\\begin{array} { c } { { Y = B C + C A = B C ( A + \\overline { { { A } } } ) + C A ( B + \\overline { { { B } } } ) } } \\\\ { { { } } } \\\\ { { = A B C + \\overline { { { A } } } B C + A \\overline { { { B } } } C + A B C } } \\\\ { { { } } } \\\\ { { { } = A B C + \\overline { { { A } } } B C + A \\overline { { { B } } } C } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            290,
+            700,
+            576,
+            776
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "此即为式(7.5.1)。可见，同一个逻辑函数可以用不同的逻辑式来表达。其实上列四个逻辑式是相等的，都表达了同一个逻辑函数，即它们最终都能化为同一个最小项之和的形式(称为“标准与-或表达式”)。读者可自行分析。",
+        "bbox": [
+            38,
+            780,
+            830,
+            843
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "2. 逻辑状态表",
+        "text_level": 2,
+        "bbox": [
+            78,
+            846,
+            210,
+            864
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "逻辑状态表(即直值表)是用输入、输出变量的逻辑状态(1或0)以表格形式来表示逻辑函数的，十分直观明了。",
+        "bbox": [
+            25,
+            866,
+            828,
+            907
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(1) 由逻辑式列出逻辑状态表",
+        "text_level": 2,
+        "bbox": [
+            80,
+            910,
+            349,
+            928
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "7.5 逻辑代数",
+        "bbox": [
+            610,
+            59,
+            737,
+            76
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            754,
+            26,
+            833,
+            83
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "221",
+        "bbox": [
+            842,
+            60,
+            877,
+            76
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "例如式(7.5.1)的逻辑式",
+        "bbox": [
+            157,
+            103,
+            374,
+            121
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "img_path": "images/fb7240c3731fd9b4ec649240aacf6bf37713c730d1878bcdbab2dae7e154ab70.jpg",
+        "text": "$$\nY = A B C + \\overline { { A } } B C + A \\overline { { B } } C\n$$",
+        "text_format": "latex",
+        "bbox": [
+            431,
+            128,
+            603,
+            147
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "有三个输入变量，八种组合，把各种组合的取值(1或0)分别代人逻辑式中进行运算，求出相应的逻辑函数值，即可列出状态表，见表7.5.1。",
+        "bbox": [
+            115,
+            152,
+            919,
+            192
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/590a93c7ee9ec8486d594c97a2fbd8adcbab580160ee3ea5223704ff1d0b7151.jpg",
+        "table_caption": [
+            "表7.5.1 $Y = A B C + A B C + A B C$ 的逻辑状态表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>A</td><td>B</td><td>C</td><td>Y</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>0</td><td>1</td><td></td><td>0</td></tr><tr><td>0</td><td>1</td><td></td><td>1</td></tr><tr><td>1</td><td></td><td></td><td>0</td></tr><tr><td>1</td><td></td><td>1</td><td>1</td></tr><tr><td>1</td><td></td><td>0</td><td>0</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td></tr></table>",
+        "bbox": [
+            117,
+            217,
+            915,
+            372
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(2) 由逻辑状态表写出逻辑式",
+        "bbox": [
+            156,
+            387,
+            430,
+            405
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "a. 取Y=1(或Y=0)列逻辑式。",
+        "bbox": [
+            154,
+            409,
+            430,
+            426
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "b. 对一种组合而言，输入变量之间是与逻辑关系。对应于Y=1,如果输入变量为1,则取其原变量(如A);如果输入变量为0,则取其反变量(如A)。而后取乘积项。 $\\overline { { A } } )$",
+        "bbox": [
+            114,
+            431,
+            915,
+            472
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "c. 各种组合之间是或逻辑关系，故取以上乘积项之和。",
+        "bbox": [
+            152,
+            473,
+            630,
+            492
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "例如由逻辑状态表7.5.1写出逻辑式(7.5.1)。",
+        "bbox": [
+            152,
+            494,
+            554,
+            514
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "3. 卡诺图",
+        "text_level": 2,
+        "bbox": [
+            152,
+            517,
+            247,
+            533
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "逻辑函数还可以用卡诺图表示。所谓卡诺图，就是与变量的最小项对应的按一定规则排列的方格图，每一小方格对应一个最小项。逻辑函数中包含的最小项所对应的小方格填入1，逻辑式中未出现的最小项所对应的小方格填入 $\\mathbf { 0 } _ { \\circ }$",
+        "bbox": [
+            110,
+            538,
+            915,
+            600
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "n个变量有2\"种组合，最小项就有2\"个，卡诺图也相应有2\"个小方格。图7.5.1所示分 $2 ^ { n }$ $2 ^ { n } \\cdot$ 别为二变量、三变量和四变量卡诺图。在卡诺图的行和列分别标出变量及其状态。变量状态的次序是00,01,11,10,而不是二进制递增的次序00,01,10,11。这样排列是为了使任意两个相邻最小项之间只有一个变量改变(即逻辑相邻)。小方格也可用二进制数对应于十进制数编号，如图中的四变量卡诺图，也就是变量的最小项可用m0，m1，m2，…来编号。 $m _ { 0 }$ $m _ { 1 }$ $m _ { 2 }$",
+        "bbox": [
+            109,
+            602,
+            914,
+            709
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/ed7ece98518de666aac41fb4b29651c14e75b7ec8285b9d85be1babdd4f1cce3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            226,
+            743,
+            342,
+            821
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/4e5c7813cdfa8349cb8b7c3ec49d87036c0c10a43706544d3de9d1b6e95c3219.jpg",
+        "table_caption": [
+            "(a)",
+            "(b)"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td colspan=\"2\">BC A 00</td><td>01</td><td>11</td><td>10</td></tr><tr><td rowspan=\"2\">0 1</td><td>ABČ</td><td>ABC</td><td>ABC</td><td>ABČ</td></tr><tr><td>ABC</td><td>ABC</td><td>ABC</td><td>ABČ</td></tr></table>",
+        "bbox": [
+            369,
+            744,
+            564,
+            824
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/74f36d65e5a3d66823b05a4feddb4342c6e7be652fba7d080409e2d265e05e88.jpg",
+        "table_caption": [
+            "(c)",
+            "图 7.5.1 卡诺图",
+            "(a) 二变量；(b) 三变量；(c) 四变量"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>CD 00 AB</td><td></td><td>01</td><td>11</td><td>10</td></tr><tr><td>00</td><td> $m _ { 0 }$ </td><td> $m _ { 1 }$ </td><td> $m _ { 3 }$ </td><td> $m _ { 2 }$ </td></tr><tr><td>01</td><td> $m _ { 4 }$ </td><td> $m _ { 5 }$ </td><td> $m _ { 7 }$ </td><td> $m _ { 6 }$ </td></tr><tr><td>11</td><td> $m _ { 1 2 }$ </td><td> $m _ { 1 3 }$ </td><td> $m _ { 1 5 }$ </td><td> $m _ { 1 4 }$ </td></tr><tr><td>10</td><td> $m _ { 8 }$ </td><td> $m _ { 9 }$ </td><td> $m _ { 1 1 }$ </td><td> $m _ { 1 0 }$ </td></tr></table>",
+        "bbox": [
+            591,
+            717,
+            788,
+            854
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "222",
+        "bbox": [
+            72,
+            63,
+            110,
+            77
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            117,
+            27,
+            198,
+            85
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "第7章门电路和组合逻辑电路",
+        "bbox": [
+            215,
+            61,
+            494,
+            79
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "4. 逻辑图",
+        "text_level": 2,
+        "bbox": [
+            89,
+            108,
+            181,
+            126
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "一个逻辑式可以画出相应的逻辑图。式中的逻辑乘用与门实现，逻辑加用或门实现，求反用非门实现。式(7.5.1)就可用两个非门、三个与门和一个或门来实现，如图7.5.2所示。式(7.5.3)用三个与非门就可实现。",
+        "bbox": [
+            48,
+            126,
+            836,
+            191
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/357684316966178163f4a544db265a369f77c29528ea0152816602e98d3647f6.jpg",
+        "image_caption": [
+            "图7.5.2 $Y = A B C + \\overline { { A } } B C + A \\overline { { B } } C$ 的逻辑图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            270,
+            199,
+            615,
+            413
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "可见表示一个逻辑函数的逻辑式不是唯一的，所以逻辑图也不是唯一的。但是由最小项组成的与或逻辑式则是唯一的，而逻辑状态表是用最小项表示的，因此也是唯一的。",
+        "bbox": [
+            50,
+            453,
+            836,
+            494
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "由逻辑图也可以写出逻辑式，见下节例7.6.1。",
+        "bbox": [
+            90,
+            497,
+            484,
+            516
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "7.5.3 逻辑函数的化简",
+        "text_level": 2,
+        "bbox": [
+            90,
+            529,
+            332,
+            550
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "由逻辑状态表写出的逻辑式，以及由此而画出的逻辑图，往往比较复杂。如果经过化简，就可以少用元器件，可靠性也因而提高。",
+        "bbox": [
+            50,
+            558,
+            836,
+            602
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "1. 应用逻辑代数运算法则化简",
+        "text_level": 2,
+        "bbox": [
+            90,
+            605,
+            359,
+            623
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(1) 并项法",
+        "text_level": 2,
+        "bbox": [
+            92,
+            626,
+            201,
+            644
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "应用 $A + { \\overline { { A } } } = \\mathbf { 1 }$ 将两项合并为一项，并可消去一个或两个变量。如",
+        "bbox": [
+            90,
+            651,
+            642,
+            670
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "img_path": "images/06c22e756278237d9ff62ad7d94c784ceb7096dfc518c0951bb74afe4a7d52bb.jpg",
+        "text": "$$\n{ \\begin{array} { r l } & { Y = A B C + A { \\overline { { B } } } \\ { \\overline { { C } } } + A B { \\overline { { C } } } + A { \\overline { { B } } } C } \\\\ & { \\quad = A B ( \\ C + { \\overline { { C } } } ) + A { \\overline { { B } } } ( \\ C + { \\overline { { C } } } ) } \\\\ & { \\quad = A B + A { \\overline { { B } } } = A ( B + { \\overline { { B } } } ) = A } \\end{array} }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            329,
+            671,
+            559,
+            744
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(2) 配项法",
+        "text_level": 2,
+        "bbox": [
+            92,
+            747,
+            200,
+            765
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "应用 $B = B \\left( A + { \\overline { { A } } } \\right)$ ,将 $( A + { \\overline { { A } } } )$ 与某乘积项相乘，而后展开、合并化简。如",
+        "bbox": [
+            90,
+            771,
+            687,
+            793
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "img_path": "images/bd6fabc4c64c1cc9c674aa34b0b96ded32a70f5312fe57f36d4dfb0ae9287c3b.jpg",
+        "text": "$$\n\\begin{array} { l } { { { \\cal Y } = A B + \\overline { { { A } } } ~ \\overline { { { C } } } + B \\overline { { { C } } } } } \\\\ { { \\ ~ = A B + \\overline { { { A } } } ~ \\overline { { { C } } } + B \\overline { { { C } } } \\left( A + \\overline { { { A } } } \\right) } } \\\\ { { \\ ~ = A B + \\overline { { { A } } } ~ \\overline { { { C } } } + A B \\overline { { { C } } } + \\overline { { { A } } } B \\overline { { { C } } } } } \\\\ { { \\ ~ = A B \\left( { \\bf 1 } + \\overline { { { C } } } \\right) + \\overline { { { A } } } ~ \\overline { { { C } } } \\left( { \\bf 1 } + B \\right) = A B + \\overline { { { A } } } ~ \\overline { { { C } } } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            189,
+            795,
+            490,
+            890
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(3) 加项法",
+        "text_level": 2,
+        "bbox": [
+            92,
+            895,
+            200,
+            913
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "应用 $A + A = A$ ,在逻辑式中加相同的项，而后合并化简。如",
+        "bbox": [
+            90,
+            914,
+            583,
+            933
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "7.5逻辑代数",
+        "bbox": [
+            613,
+            61,
+            741,
+            78
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            757,
+            27,
+            835,
+            85
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "223",
+        "bbox": [
+            843,
+            61,
+            884,
+            77
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "img_path": "images/81c6a7203eb9c829b773793dad01d17cec0344b2c9387a2cf143ad1acf2db06d.jpg",
+        "text": "$$\n{ \\begin{array} { r l } { Y } & { = A B C + { \\overline { { A } } } B C + A { \\overline { { B } } } C } \\\\ & { = A B { \\overline { { C + A } } } B C + A { \\overline { { B } } } C + A B { \\overline { { C } } } } \\\\ & { = B C ( A + { \\overline { { A } } } ) + A C ( B + { \\overline { { B } } } ) = B C + A C } \\end{array} }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            376,
+            109,
+            677,
+            178
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(4)吸收法",
+        "bbox": [
+            169,
+            179,
+            280,
+            197
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "应用 $A + A B = A$ ，消去多余因子。如",
+        "bbox": [
+            168,
+            200,
+            470,
+            218
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d777b0e880e9c356adc70572f51274e4b73cb1f0e482cfb41208943400259cb0.jpg",
+        "text": "$$\nY = \\overline { { B } } C + A \\overline { { B } } C ( \\overline { { D } } + E ) = \\overline { { B } } C\n$$",
+        "text_format": "latex",
+        "bbox": [
+            415,
+            224,
+            638,
+            244
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【例7.5.1】应用逻辑代数运算法则化简下列逻辑式",
+        "bbox": [
+            168,
+            248,
+            635,
+            267
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d7d61cabce7d11da29793371126134c32321bdab147d1952f6bfa6145a205a4c.jpg",
+        "text": "$$\nY = A B C + A B D + \\overline { { A } } B \\overline { { C } } + C D + B \\overline { { D } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            401,
+            269,
+            652,
+            290
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【解】简化得",
+        "bbox": [
+            168,
+            291,
+            304,
+            310
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/c2999887a140816e15823b459d5ff13098e0016d915b1d843f5cd3622dbab3df.jpg",
+        "text": "$$\nY = A B C + \\overline { { A } } B \\overline { { C } } + C D + B ( \\overline { { D } } + D A )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            396,
+            315,
+            652,
+            336
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "由法则(19) $A + \\overline { A } B = A + B$ 得 $\\overline { { D } } + \\overline { { D } } A = \\overline { { D } } + A$ ,所以",
+        "bbox": [
+            127,
+            342,
+            524,
+            363
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/edc245752d60398290742dc22831170a4055d154346bbbbaec73706b7c52bb46.jpg",
+        "text": "$$\n\\begin{array} { l } { { Y = A B C + \\overline { { { A } } } B \\overline { { { C } } } + C D + B \\overline { { { D } } } + A B } } \\\\ { { { } } } \\\\ { { = A B \\left( { { \\bf 1 } } + C \\right) + \\overline { { { A } } } B \\overline { { { C } } } + C D + B \\overline { { { D } } } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            369,
+            655,
+            417
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "由法则(6)1+A=1得1+C=1,所以",
+        "bbox": [
+            129,
+            419,
+            423,
+            437
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/110432d32b303a96ddf3f64e1dd36056b5696ff2d5dd8f81887953b12b38e27e.jpg",
+        "text": "$$\n\\begin{array} { c } { { Y = A B + \\overline { { { A } } } B \\overline { { { C } } } + C D + B \\overline { { { D } } } } } \\\\ { { = B ( A + \\overline { { { A } } } \\overline { { { C } } } ) + C D + B \\overline { { { D } } } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            430,
+            442,
+            638,
+            492
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "由法则(19)得 $A + \\overline { A } C = A + \\overline { C }$ ,所以",
+        "bbox": [
+            127,
+            495,
+            420,
+            517
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2d5d10c37d38ab3eb381b4f79459dd31b3a97e9684eff03ee80ca16a9b3c5c0f.jpg",
+        "text": "$$\n\\begin{array} { c } { { Y = A B + B \\overline { { { C } } } + C D + B \\overline { { { D } } } } } \\\\ { { = A B + B ( \\overline { { { C } } } + \\overline { { { D } } } ) + C D } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            435,
+            524,
+            625,
+            571
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "由法则(23) $\\stackrel { - } { A } + \\stackrel { \\_ } { B } = \\stackrel { \\_ } { A B }$ 得 $\\overline { C } + \\overline { D } = \\overline { C D }$ ,所以",
+        "bbox": [
+            127,
+            576,
+            470,
+            598
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/57c41b5693fc20c4ef01784530a98adefebb9b3918f6b5d72c66c284c931b496.jpg",
+        "text": "$$\nY = A B + B \\overline { { C D } } + C D\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            605,
+            601,
+            624
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "由法则(19)得 $C D + \\overline { { C D } } = C D + B$ ,所以",
+        "bbox": [
+            126,
+            632,
+            458,
+            650
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b0aa25ab931db0efc00e55e7c1146d1afee021b323ce446335666e13dfa3dd67.jpg",
+        "text": "$$\n\\begin{array} { c } { { Y = A B + C D + B } } \\\\ { { { } } } \\\\ { { = B \\left( { \\bf 1 } + A \\right) + C D } } \\\\ { { { } } } \\\\ { { { } = B + C D } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            438,
+            653,
+            589,
+            707
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【例7.5.2】试证明 $A B C D + A B D + B C \\overline { { { D } } } + A B C + B D + B \\overline { { { C } } } = B _ { c }$",
+        "bbox": [
+            166,
+            712,
+            663,
+            732
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【证】",
+        "bbox": [
+            166,
+            737,
+            216,
+            757
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/300d77bcb2961eb508d90bd75113c3efcfe8955e85144e1ad5e558dbd38d9cc9.jpg",
+        "text": "$$\n\\begin{array} { c c } { { } } & { { A B C \\overline { { D } } + A B D + B C \\overline { { D } } + A B C + B D + B \\overline { { C } } } } \\\\ { { } } & { { } } \\\\ { { } } & { { = A B C ( \\mathbf { 1 } + \\overline { { D } } ) + B D ( \\mathbf { 1 } + A ) + B C \\overline { { D } } + B \\overline { { C } } } } \\\\ { { } } & { { } } \\\\ { { } } & { { = A B C + B D + B C \\overline { { D } } + B \\overline { { C } } } } \\\\ { { } } & { { } } \\\\ { { } } & { { = B \\left( A C + D + C \\overline { { D } } + \\overline { { C } } \\right) } } \\\\ { { } } & { { } } \\\\ { { } } & { { = B \\left( A C + D + C + \\overline { { C } } \\right) } } \\\\ { { } } & { { } } \\\\ { { } } & { { = B \\left( A C + D + \\mathbf { 1 } \\right) } } \\\\ { { } } & { { } } \\\\ { { } } & { { = B } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            284,
+            734,
+            663,
+            887
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "2.应用卡诺图化简",
+        "bbox": [
+            166,
+            891,
+            349,
+            910
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "应用卡诺图化简逻辑函数时，先将逻辑式中的最小项(或逻辑状态表中取值为1的最小",
+        "bbox": [
+            163,
+            913,
+            919,
+            932
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "224",
+        "bbox": [
+            85,
+            65,
+            124,
+            80
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            131,
+            29,
+            208,
+            89
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "第7章门电路和组合逻辑电路",
+        "bbox": [
+            226,
+            64,
+            502,
+            82
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "项)分别用1填入卡诺图相应的小方格内。如果逻辑式中的最小项不全，则填写0或空着不填。如果逻辑式不是由最小项构成的，一般应先化为最小项(或列其逻辑状态表)，也可按例7.5.6的方法填写。",
+        "bbox": [
+            47,
+            107,
+            835,
+            168
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "应用卡诺图化简逻辑函数时，应了解下列几点原则：",
+        "bbox": [
+            85,
+            172,
+            531,
+            189
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "a.将取值为1的相邻小方格圈成矩形或方形，相邻小方格包括最上行与最下行及最左列与最右列同列或同行两端的两个小方格。",
+        "bbox": [
+            47,
+            193,
+            833,
+            233
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "所圈取值为1的相邻小方格的个数应为 $2 ^ { n } ( n { = } 0 , 1 , 2 , 3 , \\cdots )$ ,即 $1 , 2 , 4 , 8 , \\cdots$ 9",
+        "bbox": [
+            85,
+            236,
+            744,
+            253
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "b. 圈的个数应尽可能少，圈内小方格个数应尽可能多。每圈一个新的圈时，必须包含至少一个在已圈过的圈中未出现过的最小项，否则重复而得不到最简式。",
+        "bbox": [
+            45,
+            256,
+            831,
+            297
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "每一个取值为1的小方格可被圈多次，但不能遗漏。",
+        "bbox": [
+            85,
+            300,
+            531,
+            317
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "c. 相邻的两项可合并为一项，并消去一个因子；相邻的四项可合并为一项，并消去两个因子;类推，相邻的 $2 ^ { n }$ 项可合并为一项，并消去n个因子。",
+        "bbox": [
+            45,
+            321,
+            830,
+            361
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "将合并的结果相加(进行逻辑或)，即为所求的最简与或式。",
+        "bbox": [
+            84,
+            363,
+            593,
+            381
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "最小圈可只含一个小方格，不能化简。",
+        "bbox": [
+            84,
+            386,
+            411,
+            403
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【例7.5.3】将 $Y = A B C + A B C + \\overline { { A } } B C + A \\overline { { B } } C$ 用卡诺图表示并化简。",
+        "bbox": [
+            85,
+            410,
+            630,
+            429
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【解】卡诺图如图7.5.3所示。将相邻的两个1圈在一起，共可圈成三个圈。三个圈的最小项分别为",
+        "bbox": [
+            45,
+            432,
+            526,
+            473
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e0c708971b223d07a40df8a3547d8bbd68f31c35e1d0030a37dcec369e1a2e68.jpg",
+        "text": "$$\n\\begin{array} { l } { A B C + A B \\overline { { C } } = A B ( C + \\overline { { C } } ) = A B } \\\\ { A B C + \\overline { { A } } B C = B C ( A + \\overline { { A } } ) = B C } \\\\ { A B C + A \\overline { { B } } C = C A ( B + \\overline { { B } } ) = C A } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            166,
+            478,
+            403,
+            551
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/24de147a37550c7de42e16b681b71d80885ae87c87d3e2f689fc9b30ccf48842.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            546,
+            439,
+            801,
+            545
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "于是得出化简后的逻辑式",
+        "bbox": [
+            47,
+            555,
+            273,
+            573
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cd38c9a230893fb7ea566f8f0b5a8a3f6f630a3cf68100a5a1c310be17d658d7.jpg",
+        "text": "$$\nY = A B + B C + C A\n$$",
+        "text_format": "latex",
+        "bbox": [
+            220,
+            575,
+            351,
+            592
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "图7.5.3例7.5.3的图",
+        "bbox": [
+            586,
+            564,
+            763,
+            580
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "与应用逻辑代数运算法则化简比较，是应用了加项法，加了两项 $A B C _ { \\circ }$ 对卡诺图化简法 讲，就是保留一个圈内最小项的相同变量，而除去相反的变量。",
+        "bbox": [
+            45,
+            596,
+            831,
+            636
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【例7.5.4】应用卡诺图化简逻辑函数",
+        "bbox": [
+            84,
+            638,
+            425,
+            656
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5420ced0c0a63247127f0a748ed5f3c2b386d1876bc43cb3ead6347cd01b17fc.jpg",
+        "text": "$$\nY = { \\overline { { A } } } { \\overline { { B } } } { \\overline { { C } } } + { \\overline { { A } } } { \\overline { { B } } } C + { \\overline { { A } } } B C + A { \\overline { { B } } } { \\overline { { C } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            319,
+            661,
+            556,
+            682
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【解】卡诺图如图7.5.4所示。根据图中三个圈可得出",
+        "bbox": [
+            84,
+            686,
+            563,
+            705
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5670ab8e382777033d8dc39a67a551401c249fa1f5024e45b0bea9985cd1134c.jpg",
+        "text": "$$\nY = \\overline { { B } } \\overline { { C } } + \\overline { { A } } C + \\overline { { A } } \\overline { { B } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            213,
+            709,
+            356,
+            730
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "但上式并非最简式，因为",
+        "bbox": [
+            43,
+            736,
+            260,
+            753
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "img_path": "images/89639b240d2a9bd096ef0e25ab52c73be237b0d8ce40a28885de063102ba7567.jpg",
+        "text": "$$\n\\begin{array} { l } { { Y = \\overline { { B } } \\overline { { C } } + \\overline { { A } } C + \\overline { { A } } \\overline { { B } } } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { } \\\\ { { \\ } } \\\\ { { \\ } } \\\\ { } \\\\ { { \\ } } \\\\ { } \\\\ { } \\\\ { { \\ } } \\\\ { } \\\\ { } \\\\ { } \\  \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            203,
+            759,
+            420,
+            884
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/fafcfb8d022763f2739b0a09c7dbb3200bd8d53e650b74730341f800510a9116.jpg",
+        "image_caption": [
+            "图 7.5.4 例 7.5.4 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            544,
+            718,
+            801,
+            822
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "上式才是最简的。问题在于圈法不对。如果先圈两个实线圈，所有的1都被圈过，再圈虚线圈，必然多出一项 $\\overline { { A } } \\ \\overline { { B } } _ { \\circ }$ 因此，每圈一个圈，不但要有未圈过的1，而且圈数要尽可能少，以避",
+        "bbox": [
+            40,
+            890,
+            828,
+            936
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "7.5逻辑代数",
+        "bbox": [
+            613,
+            64,
+            741,
+            80
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            757,
+            29,
+            826,
+            89
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "225",
+        "bbox": [
+            843,
+            65,
+            882,
+            80
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "免出现多余项。",
+        "bbox": [
+            121,
+            109,
+            258,
+            126
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【例7.5.5】应用卡诺图化简 $Y = A \\overline { { { B } } } \\overline { { { C } } } \\overline { { { D } } } + A \\ B C D + A B \\ C D + A B C D ,$",
+        "bbox": [
+            159,
+            133,
+            727,
+            152
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【解】卡诺图如图7.5.5所示。可将最上行两角的1圈在一起，将最下行两角的1圈在一起，则得出",
+        "bbox": [
+            119,
+            154,
+            915,
+            196
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7306111b70017a1ca0dac38c7f925844e4fae26c658dcb704ef0d0cafd462b46.jpg",
+        "text": "$$\n{ \\begin{array} { r c l } { Y } & { = { \\overline { { A } } } { \\overline { { B } } } { \\overline { { D } } } + A { \\overline { { B } } } { \\overline { { D } } } } \\\\ & { = { \\overline { { B } } } { \\overline { { D } } } ( A + { \\overline { { A } } } ) = { \\overline { { B } } } { \\overline { { D } } } } \\end{array} }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            198,
+            542,
+            247
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "也可将四个1圈在一起，其相同变量为 $\\overline { B D }$ 故直接得出",
+        "bbox": [
+            161,
+            255,
+            645,
+            274
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/c7c71f745f9582f90d62d2ff5ff93d0b71c1987e400a281810a451640ced6d30.jpg",
+        "text": "$$\nY = \\overline { { B } } \\overline { { { D } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            485,
+            279,
+            556,
+            299
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【例7.5.6】应用卡诺图化简 $Y = \\overline { { A } } + \\overline { { A } } \\ \\overline { { B } } + B C \\overline { { D } } + B \\overline { { D } } .$",
+        "bbox": [
+            161,
+            305,
+            608,
+            326
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【解】首先画出四变量的卡诺图(图7.5.6)，将式中各项在对应的卡诺图小方格内填入$\\mathbf { 1 } _ { \\circ }$ 在本例中，每一项并非只对应一个小方格。如 $\\overset { - } { A }$ 项，应在含有 $\\overset { - } { A }$ 的所有小方格内都填入1(与其他变量为何值无关)，即图中上面八个小方格。含有 $\\overline { { A B } }$ 的小方格有最上面四个，已含在$\\overset { - } { A }$ 项内。同理，可在 $B C { \\overline { { D } } }$ 和 $B \\overline { { D } }$ 所对应的小方格内也填入 $\\scriptstyle \\mathbf { 1 } _ { \\circ }$ 而后圈成两个圈，相邻项合并，得出",
+        "bbox": [
+            119,
+            329,
+            919,
+            450
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/74940bfd5f95db5b86b3351d4dd002fce225b784819da2401da26d07f5580660.jpg",
+        "text": "$$\nY = \\overline { { A } } + \\overline { { B D } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            477,
+            453,
+            564,
+            474
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/8179a5befc6e6cbc092a0bcba7aa6804199bc66e6210e624a7ecbefedc3cbd7f.jpg",
+        "image_caption": [
+            "图 7.5.5 例 7.5.5 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            236,
+            485,
+            492,
+            663
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/db084aa793bdbb8a754dff6bd17dff0f28a281e0750a6ed34eda589cfb0e82b3.jpg",
+        "image_caption": [
+            "图 7.5.6例 7.5.6的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            547,
+            485,
+            803,
+            663
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【例7.5.7】应用卡诺图化简 $Y = \\overline { { A } } \\overline { { B } } C + \\overline { { A } } B C + A \\overline { { B } } \\overline { { C } } + A \\overline { { B } } C + A B C + A B \\overline { { C } } + A B \\overline { { C } } \\mathrm { ~ c ~ }$",
+        "bbox": [
+            161,
+            702,
+            756,
+            722
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【解】卡诺图如图7.5.7所示。",
+        "bbox": [
+            161,
+            725,
+            438,
+            744
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(1)将取值为1的小方格圈成两个圈，得出",
+        "bbox": [
+            163,
+            746,
+            541,
+            765
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/bbccdf9d10a20dfb10377676b26f28f555b431838d47e8ad2ea68874288c4a33.jpg",
+        "text": "$$\nY { = } A { + } C\n$$",
+        "text_format": "latex",
+        "bbox": [
+            332,
+            768,
+            405,
+            784
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(2)也可将取值为0的两个小方格圈成一个圈，得出",
+        "bbox": [
+            121,
+            789,
+            611,
+            828
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/91eb9c5340219bbcca99a6cfa36f97623db6a62872c6982f9a69e55945f5475d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            633,
+            737,
+            885,
+            839
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/623a06f0813ca8fc5b12c9d551d56db67de840a56269f94c706dccbd52623c8d.jpg",
+        "text": "$$\n{ \\begin{array} { r c l } { { \\overline { { Y } } } = { \\overline { { A } } } { \\overline { { B } } } { \\overline { { C } } } + { \\overline { { A } } } B { \\overline { { C } } } = { \\overline { { A } } } { \\overline { { C } } } } \\\\ { Y = { \\overline { { A } } } { \\overline { { C } } } = A + C } \\end{array} }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            273,
+            832,
+            462,
+            883
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "图 7.5.7 例 7.5.7 的图",
+        "bbox": [
+            668,
+            858,
+            848,
+            875
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "如果卡诺图中0的小方格较1的小方格少得多时，则圈0更为简便，得到的结果是原来函数的非。",
+        "bbox": [
+            122,
+            887,
+            915,
+            927
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "226",
+        "bbox": [
+            75,
+            67,
+            114,
+            82
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            121,
+            32,
+            200,
+            89
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "第7章门电路和组合逻辑电路",
+        "bbox": [
+            215,
+            65,
+            492,
+            82
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "bbox": [
+            60,
+            108,
+            189,
+            127
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "7.5.1 逻辑代数和普通代数有什么区别？",
+        "bbox": [
+            58,
+            129,
+            371,
+            145
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "7.5.2 能否将 $A B = A C , A + B = A + C , A + A B = A + A C$ 这三个逻辑式化简为 $\\scriptstyle B = C ?$",
+        "bbox": [
+            58,
+            147,
+            621,
+            164
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "7.5.3 逻辑函数的四种表示法(逻辑式、逻辑状态表、卡诺图、逻辑图)之间是如何转换的？如何理解逻辑状态表和卡诺图是唯一的？",
+        "bbox": [
+            58,
+            166,
+            845,
+            203
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "7.5.4 什么是最小项？",
+        "bbox": [
+            58,
+            208,
+            235,
+            223
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "7.5.5试用卡诺图表示 $Y = \\overline { { A } } \\overline { { B } } C + \\overline { { A } } B \\overline { { C } } + A \\overline { { B } } \\overline { { C } } + A B C$ 试问从图上能否看出这已是最简式？",
+        "bbox": [
+            57,
+            228,
+            704,
+            247
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "7.5.6 试列出逻辑状态表来说明 $Y = { \\overline { { A } } } \\cdot { \\overline { { B } } }$ 和 $Y = { \\overline { { A \\cdot B } } } .$ 是否相等。",
+        "bbox": [
+            57,
+            252,
+            537,
+            271
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "7.6组合逻辑电路的分析和设计",
+        "text_level": 2,
+        "bbox": [
+            253,
+            292,
+            650,
+            316
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "下面就分析和设计这两个问题来讨论组合逻辑电路。",
+        "bbox": [
+            97,
+            337,
+            554,
+            356
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "7.6.1 组合逻辑电路的分析",
+        "text_level": 2,
+        "bbox": [
+            97,
+            369,
+            384,
+            390
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "分析组合逻辑电路的步骤大致如下：",
+        "bbox": [
+            97,
+            401,
+            415,
+            419
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "已知逻辑图→写逻辑式→运用逻辑代数化简或变换→列逻辑状态表→分析逻辑功能。",
+        "bbox": [
+            97,
+            420,
+            831,
+            441
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【例7.6.1】分析图7.6.1的逻辑图。",
+        "bbox": [
+            99,
+            444,
+            420,
+            462
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【解】（1）由逻辑图写出逻辑式",
+        "bbox": [
+            99,
+            466,
+            391,
+            485
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "从输入端到输出端，依次写出各个门的逻辑式，最后写出输出变量Y的逻辑式：",
+        "bbox": [
+            58,
+            487,
+            477,
+            527
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/31333b8d77c9cf93153df23bdef48555cc683d6752a06c9d15eae0f718135859.jpg",
+        "text": "$$\n\\scriptstyle { \\boldsymbol { X } } = { \\overline { { A B } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            220,
+            532,
+            282,
+            552
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/a28b9db87c1037e8cd91b0c4758ff40ed00df5c5ac04ac106cb8a75150c9c09c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            495,
+            451,
+            816,
+            565
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "G\\_2门 $Y _ { 1 } = { \\overline { { A X } } } = { \\overline { { A \\cdot { \\overline { { A B } } } } } }$",
+        "bbox": [
+            99,
+            562,
+            359,
+            583
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/43c65724d581877bdb1f3be8d4024961e72ee1fd0852df9eb53442f173d63f75.jpg",
+        "text": "$$\nY _ { 2 } = { \\overline { { B X } } } = { \\overline { { B \\cdot { \\overline { { A B } } } } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            221,
+            589,
+            359,
+            611
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "图7.6.1 例7.6.1的图",
+        "bbox": [
+            569,
+            575,
+            746,
+            592
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/50b105018770ad61a8885496604e490cd054125c30f8f733b490c06af6bf00b1.jpg",
+        "text": "$$\n{ \\begin{array} { r l } { Y = { \\overline { { Y _ { 1 } Y _ { 2 } } } } = { \\overline { { A \\cdot { \\overline { { A B } } } } } } \\cdot { \\overline { { B \\cdot { \\overline { { A B } } } } } } = { \\overline { { A \\cdot { \\overline { { A B } } } } } } + { \\overline { { B \\cdot { \\overline { { A B } } } } } } } \\\\ { = A \\cdot { \\overline { { A B } } } + B \\cdot { \\overline { { A B } } } = A ( { \\overline { { A } } } + { \\overline { { B } } } ) + B ( { \\overline { { A } } } + { \\overline { { B } } } ) } \\\\ { = A { \\overline { { A } } } + A { \\overline { { B } } } + B { \\overline { { A } } } + B { \\overline { { B } } } = A { \\overline { { B } } } + B { \\overline { { A } } } } \\end{array} }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            220,
+            617,
+            583,
+            696
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(2) 由逻辑式列出逻辑状态表(表7.6.1)",
+        "bbox": [
+            100,
+            701,
+            453,
+            720
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "table",
+        "img_path": "images/f265dc552b373c3c3d00e8dc451d35b450b1cf8bb893da6a2c3e3bf19f7ca096.jpg",
+        "table_caption": [
+            "表 7.6.1 例7.6.1的逻辑状态表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>Y</td></tr><tr><td rowspan=1 colspan=1>0011</td><td rowspan=1 colspan=1>0101</td><td rowspan=1 colspan=1>0110</td></tr></table>",
+        "bbox": [
+            60,
+            747,
+            847,
+            878
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(3) 分析逻辑功能",
+        "bbox": [
+            100,
+            895,
+            270,
+            913
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "当输入端A和B不是同为1或0时，输出为1;否则，输出为0。故该电路为异或门电路。 $\\mathbf { 0 } _ { \\circ }$",
+        "bbox": [
+            99,
+            914,
+            845,
+            934
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "7.6组合逻辑电路的分析和设计",
+        "bbox": [
+            470,
+            64,
+            751,
+            82
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "京",
+        "bbox": [
+            768,
+            29,
+            847,
+            87
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "227",
+        "bbox": [
+            855,
+            64,
+            892,
+            79
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【例7.6.2】某一组合逻辑电路如图7.6.2所示，试分析其逻辑功能。",
+        "bbox": [
+            159,
+            107,
+            756,
+            126
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/e3844c7b6d1063c05d62ff07c075575b94ee0e0b963479a1491cfbf007e3354a.jpg",
+        "image_caption": [
+            "图 7.6.2 例 7.6.2 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            337,
+            139,
+            699,
+            282
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【解】(1)由逻辑图写出逻辑式,并化简",
+        "bbox": [
+            159,
+            323,
+            526,
+            342
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5b78a19ee652556e8f03f56331abdb205a6359e92135d47b1f45d13114e010cf.jpg",
+        "text": "$$\n{ \\begin{array} { r l } & { Y = { \\overline { { A B C } } } \\cdot A + { \\overline { { A B C } } } \\cdot B + { \\overline { { A B C } } } \\cdot C } \\\\ & { \\quad = { \\overline { { A B C } } } ( A + B + C ) } \\\\ & { \\quad = { \\overline { { A B C } } } + { \\overline { { A + B + C } } } } \\\\ & { \\quad = A B C + { \\overline { { A } } } { \\overline { { B } } } { \\overline { { C } } } } \\end{array} }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            383,
+            348,
+            655,
+            456
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "(2) 由逻辑式列出逻辑状态表(表7.6.2)",
+        "bbox": [
+            163,
+            461,
+            519,
+            479
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "table",
+        "img_path": "images/df75b1faa03b46eab6142b996e9d25eddda1b17b79cc782fc56ffb85d9d40a2d.jpg",
+        "table_caption": [
+            "表 7.6.2 例7.6.2 的逻辑状态表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>A</td><td>B</td><td>C</td><td>Y</td></tr><tr><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>0</td><td>1</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td></tr></table>",
+        "bbox": [
+            121,
+            507,
+            910,
+            682
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "(3) 分析逻辑功能",
+        "text_level": 2,
+        "bbox": [
+            161,
+            699,
+            332,
+            717
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "只当A,B,C全为0或全为1时,输出Y才为1,否则为 $\\mathbf { 0 } _ { \\circ }$ 故该电路称为判一致电路，可用于判断三个输入端的状态是否一致。",
+        "bbox": [
+            119,
+            721,
+            912,
+            762
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "7.6.2组合逻辑电路的设计",
+        "text_level": 2,
+        "bbox": [
+            159,
+            774,
+            447,
+            794
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "设计组合逻辑电路的步骤大致如下：",
+        "bbox": [
+            159,
+            804,
+            477,
+            824
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "已知逻辑要求→列逻辑状态表→写逻辑式→运用逻辑代数化简或变换→画逻辑图。",
+        "bbox": [
+            159,
+            827,
+            877,
+            845
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【例7.6.3】试设计一逻辑电路供三人(A，B,C)表决使用。每人有一电键，如果赞成，就按电键，表示 ${ \\bf 1 } _ { \\mathrm { i } }$ 如果不赞成，不按电键，表示 $\\mathbf { 0 } _ { \\circ }$ 表决结果用指示灯来表示，如果多数赞成，则指示灯亮， $Y = \\mathbf { 1 }$ ;反之则不亮， $\\gamma = \\mathbf { 0 } _ { i }$ 9",
+        "bbox": [
+            117,
+            848,
+            912,
+            909
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【解】（1）由题意列出逻辑状态表",
+        "bbox": [
+            157,
+            912,
+            473,
+            932
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "228",
+        "bbox": [
+            75,
+            67,
+            114,
+            83
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            122,
+            32,
+            200,
+            90
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "第7章 门电路和组合逻辑电路",
+        "bbox": [
+            216,
+            65,
+            492,
+            83
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "共有八种组合，Y=1的只有四种。逻辑状态表见表7.6.3。",
+        "bbox": [
+            87,
+            108,
+            584,
+            128
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "table",
+        "img_path": "images/b229c6377ad3fe282dc217307219dfcd72aa3480724e012ae14878be26eab6c2.jpg",
+        "table_caption": [
+            "表7.6.3 例7.6.3 的逻辑状态表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>A</td><td>B</td><td>C</td><td>Y</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>0</td><td>1</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td></tr></table>",
+        "bbox": [
+            53,
+            155,
+            835,
+            338
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(2)由逻辑状态表写出逻辑式",
+        "bbox": [
+            90,
+            356,
+            361,
+            375
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/90dc4209ae27af3bf8720df5c6138f08cbdd3af2a7527fd659cfe0f31273a46a.jpg",
+        "text": "$$\nY = A B { \\overline { { C } } } + A { \\overline { { B } } } C + { \\overline { { A } } } B C + A B C\n$$",
+        "text_format": "latex",
+        "bbox": [
+            332,
+            379,
+            559,
+            400
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(3) 变换和化简逻辑式",
+        "bbox": [
+            90,
+            406,
+            300,
+            424
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "对上式应用逻辑代数运算法则(7)(8)和(14)进行变换和化简",
+        "bbox": [
+            89,
+            426,
+            626,
+            447
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/dc11e0d2f83891b5e25577349c09211ea01073f9d7abc6b0f5f5a1378edd2ebc.jpg",
+        "text": "$$\n{ \\begin{array} { r l } { Y = A B { \\overline { { C } } } + A { \\overline { { B } } } C + A B C + A B C + A B C + A B C + A B C } \\\\ { } \\\\ { = A B ( C + { \\overline { { C } } } ) + B C ( A + { \\overline { { A } } } ) + C A ( B + { \\overline { { B } } } ) } \\\\ { } \\\\ { = A B + B C + C A } \\end{array} }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            285,
+            451,
+            605,
+            520
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(4) 由逻辑式画出逻辑图",
+        "bbox": [
+            92,
+            526,
+            321,
+            545
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "由上式画出的逻辑图如图7.6.3所示。",
+        "bbox": [
+            90,
+            548,
+            421,
+            565
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【例7.6.4】在集成电路中，与非门是其基本器件之一。试用与非门来构成上例逻辑图。",
+        "bbox": [
+            50,
+            567,
+            840,
+            609
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【解】可用求反及逻辑代数运算法则(22)和(23)将与或逻辑式变换为与非逻辑式。",
+        "bbox": [
+            90,
+            609,
+            816,
+            630
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0d49aae81bbc107b83153f72684729ef380c3fe590a7cb2a1e3e4bb02bacc5ba.jpg",
+        "text": "$$\nY = A B + B C + C A = { \\overline { { { \\overline { { A B + B C + C A } } } } } } = { \\overline { { { \\overline { { A B } } } \\cdot { \\overline { { B C } } } } } } \\cdot { \\overline { { C A } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            257,
+            634,
+            636,
+            657
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "由此可画出逻辑图(图7.6.4)。",
+        "bbox": [
+            52,
+            664,
+            321,
+            682
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "在所用逻辑门数量相近的情况下，工程上一般尽量选用相同种类的逻辑门去实现逻辑要求。",
+        "bbox": [
+            50,
+            681,
+            840,
+            727
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/e2a68e25b043c81acb0d5222f06672c1230c82908b13a2d5f1d91d705fb05f27.jpg",
+        "image_caption": [
+            "图7.6.3例7.6.3的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            114,
+            738,
+            408,
+            896
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/2ec535a8a585e736beb16fd9ddb10fb932442a9550f879a791e4b64fb0fe0dbe.jpg",
+        "image_caption": [
+            "图 7.6.4 例 7.6.4 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            485,
+            736,
+            778,
+            894
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "7.6组合逻辑电路的分析和设计",
+        "bbox": [
+            460,
+            63,
+            741,
+            80
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            757,
+            27,
+            835,
+            86
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "229",
+        "bbox": [
+            843,
+            61,
+            882,
+            77
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【例7.6.5】本例为医院优先照顾重患者的呼唤电路。设医院某科有1,2,3,4四间病室，患者按病情由重至轻依次住进1\\~4号病室。为了优先照顾重患者，设计如下呼唤电路，即在每室分别装有A,B,C,D四个呼唤按钮，按下为 $\\mathbf { 1 } _ { \\circ }$ 值班室里对应的四个指示灯为 $L _ { 1 }$ $L _ { 2 } , L _ { 3 } , L _ { 4 }$ ,灯亮为 $\\mathbf { 1 } _ { \\circ }$ 现要求1号病室的按钮A按下时，无论其他病室的按钮是否按下，只有$L _ { 1 }$ 亮：当1号病室未按按钮，而2号病室的按钮B按下时，无论3,4号病室的按钮是否按下，只有 $L _ { 2 }$ 亮；当1,2号病室均未按按钮，而3号病室的按钮C按下时，无论4号病室的按钮是否按下，只有 $L _ { 3 }$ 亮；只有在1,2,3号病室的按钮均未按下，而只按下4号病室的按钮D时， $L _ { \\ 4 }$ 才亮。试画出满足上述要求的逻辑图。",
+        "bbox": [
+            105,
+            107,
+            907,
+            274
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【解】（1)按照要求列出逻辑状态表(表7.6.4)",
+        "bbox": [
+            147,
+            277,
+            573,
+            296
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "table",
+        "img_path": "images/079bdc50565a2c2f4ea1b4dee0115e935293f7330fe34af473c0745af47ce2d8.jpg",
+        "table_caption": [
+            "表7.6.4 例7.6.5的逻辑状态表"
+        ],
+        "table_footnote": [
+            "注：×表示任意态。"
+        ],
+        "table_body": "<table><tr><td>A</td><td>B</td><td>C</td><td>D</td><td> $L _ { 1 }$ </td><td> $L _ { z }$ </td><td> $L _ { 3 }$ </td><td> $L _ { * }$ </td></tr><tr><td>1</td><td>×</td><td>×</td><td>×</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>×</td><td>×</td><td>0</td><td>1</td><td>0</td><td>0</td></tr><tr><td>0</td><td>.0</td><td>1</td><td>×</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr></table>",
+        "bbox": [
+            110,
+            323,
+            904,
+            448
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(2)由逻辑状态表写出逻辑式",
+        "bbox": [
+            151,
+            479,
+            421,
+            497
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a390f2862c2bbdaf7a5912892a29a4b64f79c01b3aff616160baea20fa96fbec.jpg",
+        "text": "$$\nL _ { 1 } = A , L _ { 2 } = \\overline { { A } } B , L _ { 3 } = \\overline { { A } } \\overline { { B } } C , L _ { 4 } = \\overline { { A } } \\overline { { B } } \\overline { { C } } D\n$$",
+        "text_format": "latex",
+        "bbox": [
+            326,
+            508,
+            690,
+            531
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(3) 由逻辑式画出逻辑图(图7.6.5)",
+        "bbox": [
+            151,
+            537,
+            468,
+            556
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/753e977ae7499672eb17d404a7963f19759f850b351f7e487756f09be399a65a.jpg",
+        "image_caption": [
+            "图 7.6.5 例 7.6.5的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            354,
+            568,
+            663,
+            741
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【例7.6.6】某工厂有A,B,C三个车间和一个自备电站，站内有两台发电机 $G _ { 1 }$ 和 $G _ { 2 }$ o$G _ { 1 }$ 的容量是 $G _ { 2 }$ 的两倍。如果一个车间开工，只需 $G _ { 2 }$ 运行即可满足要求;如果两个车间开工，只需 $G _ { \\imath }$ 运行;如果三个车间同时开工，则 $G _ { \\imath }$ 和 $G _ { 2 }$ 均需运行。试画出控制 $G _ { \\imath }$ 和 $G _ { 2 }$ 运行的逻辑图。",
+        "bbox": [
+            109,
+            783,
+            907,
+            866
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【解】A,B,C分别表示三个车间的开工状态：开工为1,不开工为 $\\mathbf { 0 } ; G _ { 1 }$ 和 $G _ { 2 }$ 运行为1， 停机为 ${ \\bf 0 } _ { \\circ }$",
+        "bbox": [
+            109,
+            870,
+            904,
+            909
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(1)按题意列出逻辑状态表(表7.6.5)",
+        "bbox": [
+            151,
+            914,
+            489,
+            932
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "230",
+        "bbox": [
+            63,
+            65,
+            102,
+            80
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            109,
+            29,
+            188,
+            87
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "第7章 门电路和组合逻辑电路",
+        "bbox": [
+            206,
+            64,
+            480,
+            80
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "table",
+        "img_path": "images/b29a428c17e15a147a2054426fa7aeb905e37b1a2d8e533bf9bf7970ad25d26c.jpg",
+        "table_caption": [
+            "表 7.6.5例7.6.6 的逻辑状态表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>A</td><td>B</td><td>C</td><td> $G _ { \\ u { 1 } }$ </td><td> $G _ { z }$ </td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td></tr><tr><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr></table>",
+        "bbox": [
+            57,
+            124,
+            842,
+            316
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "(2)由逻辑状态表写出逻辑式并化简",
+        "bbox": [
+            92,
+            335,
+            421,
+            353
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6f16b6a5241e2414ff32f13a706f888127a8f849cac45c0cb4e96499e7059558.jpg",
+        "text": "$$\n\\left\\{ \\begin{array} { l l } { G _ { 1 } = \\overline { { A } } B C + A \\overline { { B } } C + A B \\overline { { C } } + A B C = A B + B C + C A = \\overline { { A B + B C + C A } } = \\overline { { A B \\cdot \\overline { { B C } } \\cdot \\overline { { C A } } } } } \\\\ { \\overline { { C _ { 2 } = \\overline { { A } } \\overline { { B } } C + \\overline { { A } } B \\overline { { C } } + A \\overline { { B } } \\overline { { C } } + A B C = \\overline { { A } } \\overline { { \\overline { { B C } } } \\cdot \\overline { { \\overline { { A } } \\overline { { B C } } \\cdot \\overline { { A } } \\overline { { B C } } \\cdot \\overline { { A B C } } } } } } } } \\end{array} \\right.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            196,
+            359,
+            786,
+            417
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "(3) 由逻辑式画出逻辑图(图7.6.6)",
+        "bbox": [
+            94,
+            422,
+            408,
+            441
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/ae17b71de56f482744a1fdfc97ef42847cd95077a12d80be2f5eafe328ed2ac9.jpg",
+        "image_caption": [
+            "图 7.6.6 例7.6.6的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            270,
+            451,
+            626,
+            783
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "bbox": [
+            50,
+            826,
+            181,
+            845
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "7.6.1 由逻辑式 $Y = \\overline { { A } } B C + A \\overline { { B } } C + A B \\overline { { C } }$ 列出逻辑状态表，并说明具有判偶(三个输入变量组合中有偶数个取1时，Y为1)逻辑功能。",
+        "bbox": [
+            11,
+            851,
+            842,
+            889
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "7.6.2 计算下列各式：(1) $Y = \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 0 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 0 } ; ( 2 ) Y = \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } ; ( 3 ) Y = \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 } \\oplus \\mathbf { 1 }$",
+        "bbox": [
+            48,
+            894,
+            779,
+            910
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "7.6.3 某机床电动机由电源开关 ${ \\mathsf S } _ { 1 }$ 过载保护开关 ${ \\mathsf S } _ { 2 }$ 和安全开关 ${ \\mathsf S } _ { 3 }$ 控制。三个开关同时闭合时，电动机转",
+        "bbox": [
+            48,
+            914,
+            840,
+            932
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "7.6组合逻辑电路的分析和设计",
+        "bbox": [
+            467,
+            64,
+            747,
+            82
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": ")",
+        "bbox": [
+            764,
+            29,
+            840,
+            87
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "231",
+        "bbox": [
+            850,
+            65,
+            887,
+            80
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "动；任一开关断开时，电动机停转。试用逻辑门实现，画出控制电路。",
+        "bbox": [
+            174,
+            105,
+            687,
+            123
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "7.6.4 试证明 $: A B + A B = A B + A B .$",
+        "bbox": [
+            117,
+            133,
+            374,
+            149
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "7.7 加法器",
+        "text_level": 2,
+        "bbox": [
+            411,
+            171,
+            630,
+            195
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "在数字系统，尤其是在计算机的数字系统中，二进制加法器是它的基本部件之一。",
+        "bbox": [
+            159,
+            216,
+            867,
+            235
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "还有一点要加以区别的是，二进制加法运算同逻辑加法运算(或运算)的含义是不同的。前者是数的运算，而后者表示逻辑关系。二进制加法为1+1=10,而逻辑加则为1+1=1。",
+        "bbox": [
+            121,
+            237,
+            919,
+            279
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "7.7.1 半加器",
+        "text_level": 2,
+        "bbox": [
+            161,
+            291,
+            315,
+            311
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "所谓“半加”，就是只求本位加数与被加数的和，不考虑低位送来的进位数，即",
+        "bbox": [
+            161,
+            323,
+            831,
+            342
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6fefc406840e9cbdce7f2435bdc1800970e14d7ad62487442f8beeb591d16e76.jpg",
+        "text": "$$\n\\begin{array} { l } { { A { + } B  \\ddag \\vphantom { A ^ { + } B  \\hat { A } ^ { + } \\hat { A } ^ { + } \\hat { A } } S } } \\\\ { { 0 { + } 0 = 0 } } \\\\ { { 0 { + } 1 = 1 } } \\\\ { { 1 { + } 0 = 1 } } \\\\ { { 1 { + } 1 = [ 1 ] 0 } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            440,
+            344,
+            600,
+            455
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "由此得出半加器的逻辑状态表(表7.7.1)。",
+        "bbox": [
+            122,
+            460,
+            495,
+            478
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "table",
+        "img_path": "images/f92a974c2af652e1ee0283ce63fe5bb54961910432200560303bd14c04d050fc.jpg",
+        "table_caption": [
+            "表7.7.1 半加器逻辑状态表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>S</td><td rowspan=1 colspan=1>C</td></tr><tr><td rowspan=1 colspan=1>0011</td><td rowspan=1 colspan=1>0101</td><td rowspan=1 colspan=1>0110</td><td rowspan=1 colspan=1>0001</td></tr></table>",
+        "bbox": [
+            122,
+            506,
+            919,
+            617
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "其中，A和B是相加的两个数，S是半加和数，C是进位数。",
+        "bbox": [
+            121,
+            633,
+            626,
+            652
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "由逻辑状态表可写出逻辑式",
+        "bbox": [
+            163,
+            655,
+            416,
+            674
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2c6a58528aed013043c05daaa872a92330ba743b2ead26cf2ee7acad3ae28863.jpg",
+        "text": "$$\nS = A \\overline { { B } } + B \\overline { { A } } = A \\textcircled { + } B\\tag{7.7.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            442,
+            678,
+            601,
+            700
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/07b427221792a927b78ea6e64d446dbd0917df887dfdc07f18108e03d1d6b06e.jpg",
+        "text": "$$\nC = A B\\tag{7.7.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            443,
+            703,
+            507,
+            720
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "由逻辑式就可画出逻辑图，如图7.7.1(a)所示，由一个异或门和一个与门组成。半加器是一种组合逻辑电路,其逻辑符号如图7.7.1(b)所示。",
+        "bbox": [
+            121,
+            725,
+            922,
+            765
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/c7ca440bbb066a1631c5eb8abd3d57e9282ab45ad6253c48520785c9108797fe.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            332,
+            770,
+            529,
+            870
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/833853c70e0dc48b824e01f4d5e4b7a1a357ebfa08a26623d8c1d92e78579b1b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            568,
+            785,
+            710,
+            851
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(b)",
+        "bbox": [
+            628,
+            885,
+            653,
+            900
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "图7.7.1 半加器逻辑图及其逻辑符号",
+        "bbox": [
+            374,
+            912,
+            667,
+            928
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "232",
+        "bbox": [
+            73,
+            66,
+            112,
+            83
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            119,
+            30,
+            200,
+            89
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "第7章门电路和组合逻辑电路",
+        "bbox": [
+            216,
+            64,
+            494,
+            82
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "7.7.2 全加器",
+        "text_level": 2,
+        "bbox": [
+            90,
+            116,
+            243,
+            136
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "当多位数相加时，半加器可用于最低位求和，并给出进位数。第二位的相加有两个待加数A和B,还有一个来自前面低位送来的进位数C-1。这三个数相加，得出本位和数(全加 $A _ { i }$ $B _ { i }$ $C _ { i - 1 }$ 和数)S和进位数Ci。这种就是“全加”，表7.7.2是1位全加器的逻辑状态表。 $S _ { i }$ $C _ { i \\circ }$",
+        "bbox": [
+            50,
+            146,
+            843,
+            210
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "table",
+        "img_path": "images/26d82f02889015912ccaba01a71be38907dcd0612eb74e3e8f75e3956b1ee5c7.jpg",
+        "table_caption": [
+            "表7.7.21 位全加器逻辑状态表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td> $A _ { i }$ </td><td> $B _ { i }$ </td><td> $C _ { i - 1 }$ </td><td> $S _ { i }$ </td><td> $C _ { i }$ </td></tr><tr><td>0 0</td><td>0 0</td><td>0 1</td><td>0 1</td><td>0 0</td></tr><tr><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr></table>",
+        "bbox": [
+            53,
+            235,
+            840,
+            432
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "由表7.7.2可写出全加和数S和进位数C的逻辑式 $S _ { i }$ $C _ { i }$",
+        "bbox": [
+            92,
+            449,
+            539,
+            469
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/dc61c5edeb5ac3d048c1f7cdff0028fb5f32df494fbd25628aef71ca4eb428ba.jpg",
+        "text": "$$\n\\begin{array} { r l } & { S _ { i } = \\overline { { A } } _ { i } \\overline { { B } } _ { i } C _ { i - 1 } + \\overline { { A } } _ { i } B _ { i } \\overline { { C } } _ { i - 1 } + A _ { i } \\overline { { B } } _ { i } \\overline { { C } } _ { i - 1 } + A _ { i } B _ { i } C _ { i - 1 } } \\\\ & { \\quad = \\overline { { A } } _ { i } ( B _ { i } \\bigoplus C _ { i - 1 } ) + A _ { i } ( \\overline { { B _ { i } \\bigoplus C _ { i - 1 } } } ) ^ { \\textcircleddash } } \\\\ & { \\quad = A _ { i } \\bigoplus B _ { i } \\bigoplus C _ { i - 1 } } \\\\ & { C _ { i } = \\overline { { A } } _ { i } B _ { i } C _ { i - 1 } + A _ { i } \\overline { { B } } _ { i } C _ { i - 1 } + A _ { i } B _ { i } \\overline { { C } } _ { i - 1 } + A _ { i } B _ { i } C _ { i - 1 } } \\\\ & { \\quad = A _ { i } B _ { i } + A _ { i } C _ { i - 1 } + B _ { i } C _ { i - 1 } } \\end{array}\\tag{7.7.3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            278,
+            472,
+            618,
+            589
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "提示：",
+        "bbox": [
+            845,
+            500,
+            905,
+            516
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "(7.7.4)",
+        "bbox": [
+            776,
+            568,
+            836,
+            586
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "①见练习与思考7.6.4和习题7.5.13(3)。",
+        "bbox": [
+            845,
+            519,
+            931,
+            588
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "由上两式可画出1位全加器的逻辑图，如图7.7.2(a)所示。",
+        "bbox": [
+            94,
+            592,
+            603,
+            612
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/03f7f9ff309eccb1933277a13aa4f5a4c70f0e6875f75ad7dd9a22fd5fed6dfb.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            193,
+            624,
+            499,
+            739
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/f057a0bd8ab7197bb8613f40f644293e6ce2b54d6980db2ad721b883c76d84ae.jpg",
+        "image_caption": [
+            "(b)",
+            "图7.7.21 位全加器逻辑图及其逻辑符号"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            556,
+            661,
+            707,
+            722
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "全加器电路的结构形式有多种，但都应合乎表7.7.2的逻辑要求。图7.7.2(b)所示是1位全加器的逻辑符号。",
+        "bbox": [
+            53,
+            802,
+            845,
+            846
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【例7.7.1】用四个1位全加器组成一个逻辑电路以实现两个4位二进制数A——1101(十进制为13)和B—1011(十进制为11)的加法运算。",
+        "bbox": [
+            53,
+            846,
+            845,
+            889
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【解】逻辑电路如图7.7.3所示，和数是S——11000(十进制为24)。根据全加器的逻辑状态表自行分析。",
+        "bbox": [
+            53,
+            889,
+            847,
+            934
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "7.7 加法器",
+        "bbox": [
+            636,
+            60,
+            746,
+            78
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            764,
+            27,
+            842,
+            83
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "233",
+        "bbox": [
+            850,
+            60,
+            889,
+            77
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/53d4b34042f7221368e08973a499e6c46582b6df13dc86066915be9ec5cfc5c9.jpg",
+        "image_caption": [
+            "图 7.7.3 例 7.7.1 的逻辑图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            312,
+            117,
+            808,
+            280
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "这种全加器的任意1位加法运算，都必须等到低位加法完成送来进位时才能进行。这种进位方式称为串行进位，但和数是并行相加的。这种串行加法器的缺点是运算速度慢，但其电路比较简单，因此在对运算速度要求不高的设备中，",
+        "bbox": [
+            124,
+            317,
+            926,
+            375
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "仍不失为一种可取的全加器。",
+        "bbox": [
+            124,
+            380,
+            386,
+            398
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "在进行多位二进制数的加法运算时，如果从低位到高位逐级进行加法运算，进位逐级传递，位数多会使电路运算时间较长。为解决这一问题，设计出一种产生超前进位的加法器，在进行本位运算时，无须等待由低位加法器逐级计算产生的进位信号，可根据低位输入的加法数据，通过逻辑电路直接产生本位的进位输入信号，从而有效地提高运算速度。74LS283就是一种具有超前进位功能的集成四位二进制加法器，可以实现两个4位二进制",
+        "bbox": [
+            121,
+            401,
+            625,
+            569
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/3bc6157a357df7e99de70c6d3ecd64ec73bf166f24ab5db4afcf0a733ea8fab2.jpg",
+        "image_caption": [
+            "图 7.7.4 集成4 位二进制数超前进位加法器741S283引脚图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            645,
+            372,
+            900,
+            502
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "数的加法运算。它的每一位进位输入信号在进行相加运算前已经由逻辑电路得出，图7.7.4所示是它的引脚图。",
+        "bbox": [
+            119,
+            573,
+            924,
+            612
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "text_level": 2,
+        "bbox": [
+            119,
+            636,
+            252,
+            653
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "7.7.1 二进制加法运算和逻辑加法运算的含义有何不同？",
+        "bbox": [
+            117,
+            658,
+            559,
+            676
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "7.7.2将十进制数13,43,121转换为二进制数;将二进制数10101,11111,000011转换为十进制数。",
+        "bbox": [
+            117,
+            678,
+            863,
+            699
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "7.7.3 什么是半加器？什么是全加器？",
+        "bbox": [
+            117,
+            699,
+            420,
+            715
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "7.7.4试说明1+1=2,1+1=10,1+1=1各式的含义。",
+        "bbox": [
+            117,
+            719,
+            519,
+            737
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "7.7.5 试利用两片4位集成二进制超前进位加法器74LS283的进位端进行级联，构成8位二进制数加法运算电路。",
+        "bbox": [
+            117,
+            740,
+            917,
+            777
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "7.8 数值比较器",
+        "text_level": 2,
+        "bbox": [
+            410,
+            803,
+            623,
+            826
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "数字系统中常常需要对两个数值进行比较，以判断相对大小。数值比较器是一种对两个n位二进制数码A和B进行比较的多输入、多输出组合逻辑电路。比较的结果可以通过三个输出端 $Y _ { _ { A < B } } , Y _ { _ { A = B } } , Y _ { _ { A > B } }$ 来输出。常用的有1位、2位、4位二进制数值比较电路。将多个数值比较电路级联，可以将被比较数值的位数进行扩展。",
+        "bbox": [
+            114,
+            846,
+            917,
+            932
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "234",
+        "bbox": [
+            82,
+            65,
+            121,
+            82
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            129,
+            32,
+            208,
+            89
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "第7章门电路和组合逻辑电路",
+        "bbox": [
+            226,
+            65,
+            502,
+            83
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "7.8.11 位数值比较器",
+        "text_level": 2,
+        "bbox": [
+            89,
+            116,
+            327,
+            136
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "设被比较的两个1位二进制数为A和B，比较结果有三种可能： $\\cdot A > B , A = B , A < B ,$ 其逻辑状态表如表7.8.1所示。",
+        "bbox": [
+            48,
+            147,
+            838,
+            190
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "table",
+        "img_path": "images/93d5dab86d9dc07eccf1fa84d4764440839362bda1cdf1f7343e64c83dc46b41.jpg",
+        "table_caption": [
+            "表7.8.1 1 位数值比较器逻辑状态表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=2>输人</td><td rowspan=1 colspan=3>输出</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1> $Y _ { A < B }$ </td><td rowspan=1 colspan=1> $Y _ { A = B }$ </td><td rowspan=1 colspan=1> $Y _ { _ { A > B } }$ </td></tr><tr><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>0</td></tr><tr><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>0</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>0</td></tr></table>",
+        "bbox": [
+            50,
+            216,
+            836,
+            381
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "由逻辑状态表可得逻辑表达式",
+        "bbox": [
+            89,
+            398,
+            357,
+            417
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "img_path": "images/8b8908e13ad79f57a3f457e49512a279ea7f5793d620ae499270bd1600f972f5.jpg",
+        "text": "$$\n\\begin{array} { l } { { Y _ { A > B } = A \\overline { { { B } } } } } \\\\ { { { } } } \\\\ { { Y _ { A = B } = \\overline { { { A } } } \\overline { { { B } } } + A B = \\overline { { { A \\overline { { { B } } } + \\overline { { { A } } } B } } } = \\overline { { { A \\bigoplus B } } } } } \\\\ { { { } } } \\\\ { { Y _ { A < B } = \\overline { { { A } } } B } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            110,
+            420,
+            436,
+            506
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/b4a29924617481656ffde58fb10d809f00529634c045a7bfd3f24f12dba23728.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            473,
+            406,
+            813,
+            501
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "由逻辑表达式可以画出相应的逻辑图，如图7.8.1所示。",
+        "bbox": [
+            48,
+            508,
+            457,
+            549
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "图7.8.1 1 位数值比较器逻辑图",
+        "bbox": [
+            517,
+            511,
+            768,
+            527
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "7.8.2 2 位数值比较器",
+        "text_level": 2,
+        "bbox": [
+            87,
+            561,
+            326,
+            581
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "两个多位数进行比较时，是从高位到低位逐位进行比较的。当高位不等时，可直接得到比较结果：当高位相等时，还需要进行低一位的比较。更多位数的数值比较可以此类推。",
+        "bbox": [
+            48,
+            592,
+            836,
+            632
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "表7.8.2是2位数值比较的逻辑状态表。其中 $A _ { 1 } \\setminus B _ { 1 }$ 和 $A _ { 0 } , B _ { 0 }$ 分别为2位数值的高位和低位 $Y _ { A < B } , Y _ { A = B } , Y _ { A > B }$ 分别表示比较结果。",
+        "bbox": [
+            47,
+            634,
+            836,
+            677
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "table",
+        "img_path": "images/45f4a5d2631ec094bf92bc5a1851b50b2ad3eb19e433da1a0885ee783c0e7c30.jpg",
+        "table_caption": [
+            "表7.8.22 位数值比较器逻辑状态表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=2>输人</td><td rowspan=1 colspan=3>输出</td></tr><tr><td rowspan=1 colspan=1> $A _ { 1 } \\ B _ { 1 }$ </td><td rowspan=1 colspan=1> $A _ { 0 } ~ B _ { 0 }$ </td><td rowspan=1 colspan=1> $Y _ { _ { A > B } }$ </td><td rowspan=1 colspan=1> $Y _ { A = B }$ </td><td rowspan=1 colspan=1> $Y _ { _ { A C B } }$ </td></tr><tr><td rowspan=1 colspan=1> $A _ { 1 } > B _ { 1 }$ </td><td rowspan=1 colspan=1> $\\times ~ \\times$ </td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>0</td></tr><tr><td rowspan=1 colspan=1> $A _ { 1 } < B _ { 1 }$ </td><td rowspan=1 colspan=1> $\\times \\quad \\times$ </td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1</td></tr><tr><td rowspan=1 colspan=1> ${ A _ { 1 } } = { B _ { 1 } }$ </td><td rowspan=1 colspan=1> $A _ { 0 } > B _ { 0 }$ </td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>0</td></tr><tr><td rowspan=1 colspan=1> $A _ { 1 } = B _ { 1 }$ </td><td rowspan=1 colspan=1> $A _ { 0 } = B _ { 0 }$ </td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>0</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>中</td><td rowspan=1 colspan=1>1</td></tr></table>",
+        "bbox": [
+            48,
+            702,
+            836,
+            897
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "由逻辑状态表可得逻辑表达式",
+        "bbox": [
+            87,
+            915,
+            357,
+            934
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "7.8数值比较器",
+        "bbox": [
+            594,
+            63,
+            742,
+            80
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            761,
+            28,
+            838,
+            86
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "235",
+        "bbox": [
+            847,
+            61,
+            885,
+            78
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "img_path": "images/fe972bcd7140b78b5b8237587c31d6925a4b6672e427cd3286a171b90ebeb3e6.jpg",
+        "text": "$$\n\\begin{array} { r l } & { Y _ { _ { A > B } } = Y _ { _ { A _ { 1 } > B _ { 1 } } } + Y _ { _ { A _ { 1 } = B _ { 1 } } } \\cdot Y _ { _ { A _ { 0 } > B _ { 0 } } } } \\\\ & { Y _ { _ { A = B } } = Y _ { _ { A _ { 1 } = B _ { 1 } } } \\cdot Y _ { _ { A _ { 0 } = B _ { 0 } } } } \\\\ & { Y _ { _ { A < B } } = Y _ { _ { A _ { 1 } < B _ { 1 } } } + Y _ { _ { A _ { 1 } = B _ { 1 } } } \\cdot Y _ { _ { A _ { 0 } < B _ { 0 } } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            410,
+            108,
+            678,
+            180
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "由逻辑表达式可以画出相应的逻辑图，如图7.8.2所示。",
+        "bbox": [
+            169,
+            181,
+            653,
+            199
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/a4bbb37b165ca6be0fe314416dd42d37b82b4d2eb924bf30d2fe417bc44af87b.jpg",
+        "image_caption": [
+            "图 7.8.2 2 位数值比较器逻辑图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            317,
+            210,
+            739,
+            369
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "7.8.3集成数值比较器",
+        "text_level": 2,
+        "bbox": [
+            168,
+            418,
+            411,
+            438
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "常用的数值比较器有4位、8位、16位的。74LS85、74HC85分别是4位TTL和4位CMOS中规模集成数值比较器，除了有4×2个数据输入端、3个输出端外，还有3个扩展输人端 $I _ { A > B } , I _ { A = B }$ 和IA<b，可以与低位片的输出连接，构成位数更多的数值比较电路。对两组4位 $I _ { A < B }$ 二进制数 $A _ { 3 } A _ { 2 } A _ { 1 } A _ { 0 }$ 与 $B _ { 3 } B _ { 2 } B _ { 1 } B _ { 0 }$ 进行比较时，若被比较的4位数不等，输出端直接给出比较结果;若4位数相等，则输出的比较结果由扩展端的输入决定。集成4位数值比较器74LS85逻辑图如图7.8.3所示，逻辑功能表如表7.8.3所示。",
+        "bbox": [
+            121,
+            451,
+            924,
+            577
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/883f4135a95faba5cf47e1ef80c815184edb25a16ac0de50d4ac95089d5808df.jpg",
+        "image_caption": [
+            "图7.8.3集成4位数值比较器74LS85逻辑图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            396,
+            587,
+            643,
+            759
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "若仅对4位数进行比较，应使级联扩展输入端的 $I _ { _ { A > B } } = 0 , I _ { _ { A < B } } = 0$ 和 $I _ { A = B } = \\mathbf { 1 }$ 。此时各输出逻辑表达式为",
+        "bbox": [
+            119,
+            801,
+            917,
+            839
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a92ad519a8f66c05046b9b941f03cc5a8b313a0678f211ed6717f08eeb63cc3a.jpg",
+        "text": "$$\nY _ { A > B } = Y _ { A _ { 3 } > B _ { 3 } } + Y _ { A _ { 3 } = B _ { 3 } } \\cdot Y _ { A _ { 2 } > B _ { 2 } } + Y _ { A _ { 3 } = B _ { 3 } } \\cdot Y _ { A _ { 2 } = B _ { 2 } } \\cdot Y _ { A _ { 1 } > B _ { 1 } } + Y _ { A _ { 3 } = B _ { 3 } } \\cdot Y _ { A _ { 2 } = B _ { 2 } } \\cdot Y _ { A _ { 1 } = B _ { 1 } } \\cdot Y _ { A _ { 0 } > B _ { 0 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            193,
+            843,
+            882,
+            868
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "img_path": "images/810b5b4cb852fb9f7fa235e1b03b0049e11b1b2cfbb47392df75c0727d5b8113.jpg",
+        "text": "$$\nY _ { _ { A = B } } = Y _ { _ { A _ { 3 } = B _ { 3 } } } \\cdot Y _ { _ { A _ { 2 } = B _ { 2 } } } \\cdot Y _ { _ { A _ { 1 } = B _ { 1 } } } \\cdot Y _ { _ { A _ { 0 } = B _ { 0 } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            194,
+            868,
+            502,
+            891
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2a649a27ec80ecb599ee1457565cc34f0db470714e4d54a36a4fcac047393127.jpg",
+        "text": "$$\nY _ { A < B } = Y _ { A _ { 3 } < B _ { 3 } } + Y _ { A _ { 3 } = B _ { 3 } } \\cdot Y _ { A _ { 2 } < B _ { 2 } } + Y _ { A _ { 3 } = B _ { 2 } } \\cdot Y _ { A _ { 2 } = B _ { 2 } } \\cdot Y _ { A _ { 1 } < B _ { 1 } } + Y _ { A _ { 3 } = B _ { 3 } } \\cdot Y _ { A _ { 2 } = B _ { 2 } } \\cdot Y _ { A _ { 1 } = B _ { 1 } } \\cdot Y _ { A _ { 0 } < B _ { 0 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            193,
+            894,
+            882,
+            920
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "page_number",
+        "text": "236",
+        "bbox": [
+            84,
+            67,
+            122,
+            83
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            129,
+            33,
+            208,
+            89
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "第7章 门电路和组合逻辑电路",
+        "bbox": [
+            226,
+            66,
+            504,
+            83
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "table",
+        "img_path": "images/3a92245c69af3e5bb36de88b63e1d609e3c67bffda8148a107995c0bc3fe3278.jpg",
+        "table_caption": [
+            "表7.8.34 位集成数值比较器74LS85 逻辑功能表"
+        ],
+        "table_footnote": [
+            "数值比较器广泛应用于数字控制系统中的检测与控制。"
+        ],
+        "table_body": "<table><tr><td>比较数据输入</td><td>级联扩展输入</td><td></td><td>比较结果输出</td></tr><tr><td> $A _ { 3 }$   $B _ { 3 }$   $A _ { 2 }$   $B _ { 2 }$   $A _ { 1 }$   $B _ { 1 }$   $A _ { 0 }$   $B _ { \\circ }$ </td><td> $I _ { A > B }$   ${ \\cal I } _ { A = B }$   $I _ { A < B }$ </td><td> $Y _ { _ { A > B } }$ </td><td> $Y _ { A = E }$   $Y _ { A < B }$ </td></tr><tr><td> $A _ { 3 } > B _ { 3 }$  x x  $\\times$ </td><td>x × ×</td><td>1</td><td>0 0</td></tr><tr><td> $A _ { 3 } < B _ { 3 }$  × ×  $\\times$ </td><td>× × ×</td><td>0 0</td><td>1</td></tr><tr><td> $A _ { 3 } = B _ { 3 }$   $A _ { 2 } > B _ { 2 }$   $\\times$  ×</td><td>× × ×</td><td>1</td><td>0 0</td></tr><tr><td> $A _ { 3 } = B _ { 3 }$   $A _ { 2 } < B _ { 2 }$  × ×</td><td>× × ×</td><td>0</td><td>0 1</td></tr><tr><td> $A _ { 3 } = B _ { 3 }$   $A _ { 2 } = B _ { 2 }$   $A _ { 1 } > B _ { 1 }$  ×</td><td>× × ×</td><td>1 0</td><td>0</td></tr><tr><td> $A _ { 3 } = B _ { 3 }$   $A _ { 2 } = B _ { 2 }$   $A _ { 1 } < B _ { 1 }$  ×</td><td>× × ×</td><td>0 0</td><td>1</td></tr><tr><td> $A _ { 3 } = B _ { 3 }$   $A _ { 2 } = B _ { 2 }$   $A _ { 1 } = B _ { 1 }$   $A _ { 0 } > B _ { 0 }$ </td><td>x × ×</td><td>1 0</td><td>0</td></tr><tr><td> $A _ { 3 } = B _ { 3 }$   $A _ { 2 } = B _ { 2 }$   $A _ { 1 } = B _ { 1 }$   $A _ { 0 } < B _ { 0 }$ </td><td>x × ×</td><td>0 0</td><td>1</td></tr><tr><td> ${ \\bf \\nabla } , { \\bf A } _ { 3 } = { \\bf B } _ { 3 }$   $A _ { 2 } = B _ { 2 }$   $A _ { 1 } = B _ { 1 }$   $A _ { 0 } = B _ { 0 }$ </td><td>0 1 0</td><td>0 1</td><td>0</td></tr><tr><td> $A _ { 3 } = B _ { 3 }$   $A _ { 2 } = B _ { 2 }$   $A _ { 1 } = B _ { 1 }$   $A _ { 0 } = B _ { \\circ }$ </td><td>1 0 0</td><td>1 0</td><td>0</td></tr><tr><td> $A _ { 3 } = B _ { 3 }$   $A _ { 2 } = B _ { 2 }$   $A _ { 1 } = B _ { 1 }$   $A _ { 0 } = B _ { 0 }$ </td><td>0 0 1</td><td>0 0</td><td>1</td></tr></table>",
+        "bbox": [
+            50,
+            123,
+            836,
+            483
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "【例7.8.1】用74LS85构成8位二进制数码比较电路。",
+        "bbox": [
+            89,
+            524,
+            568,
+            542
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "【解】图7.8.4是用两片74LS85采取串联扩展方式构成的8位二进制数码比较电路。低位片对低4位进行比较时因没有更低位比较结果输入，其级联扩展输入端 $I _ { A > B } , I _ { A = B }$ 和 $I _ { A  B }$ 应接0、1、0:高位片对高4位进行比较，级联扩展输入端接低4位的比较结果输出端。如果高4位数不相等，则电路输出取决于高位片的比较结果，否则输出由低位片的比较结果决定。",
+        "bbox": [
+            45,
+            544,
+            836,
+            649
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "chart",
+        "img_path": "images/5c49e0367f1d92b9ea3e67238d0d1334876d124cea77adb1e485232918657db7.jpg",
+        "content": "",
+        "chart_caption": [
+            "图7.8.4用74LS85构成8位二进制数码比较电路"
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            223,
+            659,
+            660,
+            838
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "当比较的数值位数较多且要满足一定的速度要求时，可以考虑采取并联方式。",
+        "bbox": [
+            85,
+            878,
+            749,
+            897
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "header",
+        "text": "7.8 数值比较器",
+        "bbox": [
+            594,
+            61,
+            742,
+            79
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            759,
+            27,
+            836,
+            86
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "page_number",
+        "text": "237",
+        "bbox": [
+            847,
+            63,
+            884,
+            78
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "text_level": 2,
+        "bbox": [
+            122,
+            108,
+            252,
+            127
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "7.8.1 两个位数相同的多位数进行的数值比较是怎样进行的？",
+        "bbox": [
+            119,
+            130,
+            593,
+            148
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "7.8.2 当比较的数值位数为16位时，如何采取并联方式以提高比较速度？",
+        "bbox": [
+            119,
+            152,
+            678,
+            170
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "7.9 编码器",
+        "text_level": 2,
+        "bbox": [
+            411,
+            193,
+            626,
+            217
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "什么是编码？一般来讲，用数字或某种文字和符号来表示某一对象或信号的过程，称为编码。能实现某种编码功能的电路称为编码器。例如装电话要给电话赋予一个号码，寄信地址要有邮政编码等，都是编码。",
+        "bbox": [
+            119,
+            239,
+            915,
+            302
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "十进制编码或某种文字和符号的编码难于用电路来实现。在数字电路中，一般用的是二进制编码。二进制只有0和1两个数码，可以把若干个0和1按一定规律编排起来组成不同的代码(二进制数)来表示某一对象或信号。1位二进制代码有0和1两种，可以表示两个信号;2位二进制代码有00,01,10,11四种,可以表示四个信号。n位二进制代码有 $2 ^ { n }$ 种，可以表示 $2 ^ { n }$ 个信号。这种二进制编码在电路上容易实现。下面讨论两种编码器。",
+        "bbox": [
+            117,
+            304,
+            915,
+            434
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "7.9.1二进制编码器",
+        "text_level": 2,
+        "bbox": [
+            159,
+            445,
+            381,
+            466
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "二进制编码器是将某种信号编成二进制代码的电路。例如，要把 $I _ { 0 } , I _ { 1 } , I _ { 2 } , I _ { 3 } , I _ { 4 } , I _ { 5 } , I _ { 6 } , I _ { 7 }$ 八个输入信号编成对应的一组二进制代码而输出，其编码过程如下。",
+        "bbox": [
+            117,
+            479,
+            914,
+            521
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "1.确定二进制代码的位数",
+        "text_level": 2,
+        "bbox": [
+            159,
+            526,
+            391,
+            543
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "因为输入有八个信号，所以输出的是3位 $( 2 ^ { n } = 8 , n = 3 )$ 二进制代码。这种编码器通常称为8线-3线编码器。",
+        "bbox": [
+            117,
+            549,
+            914,
+            589
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "2.列编码表",
+        "text_level": 2,
+        "bbox": [
+            157,
+            593,
+            272,
+            611
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "编码表是把待编码的八个信号和对应的二进制代码列成的表格。这种对应关系是人为的。用3位二进制代码表示八个信号的方案很多，每种方案都有一定的规律性，便于记忆。表7.9.1所列的是其中一种。",
+        "bbox": [
+            117,
+            614,
+            914,
+            677
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "table",
+        "img_path": "images/1e62f9c48f60f01ec7575af5f9ab40d8e8190bedab5d3facf41a6783d36753b1.jpg",
+        "table_caption": [
+            "表7.9.1 3 位二进制编码器的编码表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=\"2\">输人</td><td colspan=\"2\">输 出</td></tr><tr><td> $Y _ { z }$   $Y _ { 1 }$ </td><td> $Y _ { \\circ }$ </td></tr><tr><td> $I _ { \\mathfrak { o } }$ </td><td>0 0</td><td>0</td></tr><tr><td> $I _ { \\mathrm { 1 } }$ </td><td>0 0</td><td>1</td></tr><tr><td> $I _ { z }$ </td><td>0 1</td><td>0</td></tr><tr><td> $I _ { 3 }$ </td><td>0 1</td><td>1</td></tr><tr><td> $I _ { \\epsilon }$ </td><td>1 0</td><td>0</td></tr><tr><td> $I _ { s }$ </td><td>1 0</td><td>1</td></tr></table>",
+        "bbox": [
+            119,
+            708,
+            909,
+            932
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "page_number",
+        "text": "238",
+        "bbox": [
+            78,
+            67,
+            115,
+            82
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            124,
+            32,
+            201,
+            90
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "第7章门电路和组合逻辑电路",
+        "bbox": [
+            220,
+            66,
+            494,
+            84
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "table",
+        "img_path": "images/bc832c3782b7558aab1eff8f4066ffe3baf38e12691b12a6c9f84d15798bdf1f.jpg",
+        "table_caption": [
+            "续表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=2 colspan=1>输人</td><td rowspan=1 colspan=1>输         出</td></tr><tr><td rowspan=1 colspan=1> $Y _ { z }$                              $Y _ { 1 }$                              $Y _ { \\mathfrak { o } }$ </td></tr><tr><td rowspan=1 colspan=1> $I _ { 6 }$ </td><td rowspan=1 colspan=1>1                             1                             0</td></tr><tr><td rowspan=2 colspan=1> $I _ { 7 }$ </td><td></td></tr><tr><td rowspan=1 colspan=1>1                             1                             1</td></tr></table>",
+        "bbox": [
+            48,
+            120,
+            830,
+            235
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "3. 由编码表写出逻辑式",
+        "bbox": [
+            85,
+            254,
+            297,
+            272
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "img_path": "images/818ea589fc52aecc8b4e9df566384ccdfa931377ae6f455a839c973fd1cce00f.jpg",
+        "text": "$$\nY _ { 2 } = I _ { 4 } + I _ { 5 } + I _ { 6 } + I _ { 7 } = \\overline { { { I _ { 4 } + I _ { 5 } + I _ { 6 } + I _ { 7 } } } } ~ = ~ \\overline { { { I } } } _ { 4 } \\cdot \\overline { { { I } } } _ { 5 } \\cdot \\overline { { { I } } } _ { 6 } \\cdot \\overline { { { I } } } _ { 7 } \n$$",
+        "text_format": "latex",
+        "bbox": [
+            233,
+            274,
+            645,
+            302
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f7eadb1b1dbd778899804f20d1d5d7f53b2f1ea74e7d39f2d147dda575a18015.jpg",
+        "text": "$$\nY _ { 1 } = I _ { 2 } + I _ { 3 } + I _ { 6 } + I _ { 7 } = { \\overline { { \\overline { { I _ { 2 } + I _ { 3 } + I _ { 6 } + I _ { 7 } } } } } } = { \\overline { { { \\bar { I } } _ { 2 } \\cdot { \\bar { I } } _ { 3 } \\cdot { \\bar { I } } _ { 6 } \\cdot { \\bar { I } } _ { 7 } } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            235,
+            306,
+            645,
+            334
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "img_path": "images/84f30f1bd9ee894a273ba518fb817019fae1585c732d9fdfd13dadb34f147159.jpg",
+        "text": "$$\nY _ { 0 } = I _ { 1 } + I _ { 3 } + I _ { 5 } + I _ { 7 } = \\overline { { { \\overline { { I _ { 1 } + I _ { 3 } + I _ { 5 } + I _ { 7 } } } } } } = \\overline { { { \\bar { I } } _ { 1 } \\cdot \\bar { I } _ { 3 } \\cdot \\bar { I } _ { 5 } \\cdot \\bar { I } _ { 7 } } } .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            235,
+            337,
+            650,
+            362
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "4. 由逻辑式画出逻辑图",
+        "text_level": 2,
+        "bbox": [
+            87,
+            366,
+            297,
+            384
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "逻辑图如图7.9.1所示。这种编码器的输入信号一般不允许出现两个或两个以上同时输入。例如，当I1=1,其余为0时，则输出为001；当 $I _ { 1 } = \\mathbf { 1 }$ $I _ { 6 } = \\mathbf { 1 }$ ,其余为0时，则输出为 $\\mathbf { 1 1 0 _ { \\circ } }$ 二进制代码001和110分别表示输入信号I1和I6。当 $I _ { 1 }$ $I _ { 6 } 。$ $I _ { 1 } \\sim I _ { 7 }$ 均为0时，输出为000，即表示 $I _ { \\circ }$ o",
+        "bbox": [
+            47,
+            381,
+            835,
+            449
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/831611b9e7a9ba8f1bd9c3063a608b46fdc77cb35af86c385f342ad53f502aa2.jpg",
+        "image_caption": [
+            "图 7.9.1 3 位二进制编码器的逻辑图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            235,
+            463,
+            655,
+            694
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "7.9.2二-十进制编码器",
+        "text_level": 2,
+        "bbox": [
+            92,
+            751,
+            347,
+            772
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "1.8421 编码",
+        "text_level": 2,
+        "bbox": [
+            94,
+            787,
+            208,
+            803
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "二-十进制编码器是将十进制的十个数码0,1,2,3,4,5,6,7,8,9编成二进制代码的电 提示：①BCD 是  \n路。输入的是0\\~9十个数码，输出的是对应的二进制代码。这种用二进制代码表示的十进英文  \n制数又称二-十进制代码，简称BCD码①。 binary-",
+        "bbox": [
+            52,
+            800,
+            910,
+            868
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "因为输入有十个数码，而3位二进制代码只有八种组合，所以输出的应是4位 $( 2 ^ { n } > 1 0$ coded-取n=4)二进制代码。 decimal",
+        "bbox": [
+            53,
+            866,
+            899,
+            912
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "4位二进制代码共有十六种状态，其中任何十种状态都可表示0\\~9十个数码，方案很多。最常用的是8421编码方式，就是在4位二进制代码的十六种状态中取出前面十种状态，表示0\\~9十个数码，后面六种状态去掉，见表7.9.2。二进制代码各位的1所代表的十进制数从高位到低位依次为8,4,2,1,称之为“权”，而后把每个数码乘以各位的“权”，相加，即得出该二进制代码所表示的1位十进制数。例如“1001”，这个二进制代码就是表示",
+        "bbox": [
+            90,
+            909,
+            840,
+            932
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "header",
+        "text": "7.9编码器",
+        "bbox": [
+            628,
+            58,
+            736,
+            76
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            754,
+            23,
+            831,
+            82
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "page_number",
+        "text": "239",
+        "bbox": [
+            840,
+            58,
+            877,
+            74
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            127,
+            109,
+            922,
+            214
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "img_path": "images/af2f91bbb7e4045bf9f641c34f9d7e7942d53e42b0cba635b5d4249721c45302.jpg",
+        "text": "$$\n{ \\bf 1 } \\times 8 + { \\bf 0 } \\times 4 + { \\bf 0 } \\times 2 + { \\bf 1 } \\times 1 = 8 + 0 + 0 + 1 = 9\n$$",
+        "text_format": "latex",
+        "bbox": [
+            374,
+            218,
+            677,
+            235
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "table",
+        "img_path": "images/02f06f06d7fe492a674694cd107586ff7fddb59220bac49ccab6628399cb3cca.jpg",
+        "table_caption": [
+            "表 7.9.2 8421 编码表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>输人</td><td colspan=\"3\">输 出</td></tr><tr><td>十进制数</td><td> $Y _ { 3 }$   $Y _ { z }$ </td><td> $Y _ { 1 }$ </td><td> $Y _ { \\circ }$ </td></tr><tr><td> $0 ( I _ { 0 } )$ </td><td>0 0</td><td>0</td><td>0</td></tr><tr><td> $1 ( I _ { \\mathrm { 1 } } )$ </td><td>0 0</td><td>0</td><td>1</td></tr><tr><td>2(12)</td><td>0 0</td><td>1</td><td>0</td></tr><tr><td>3(13)</td><td>0 0</td><td>1</td><td>1</td></tr><tr><td>4(14)</td><td>0 1</td><td>0</td><td>0</td></tr><tr><td>5(15)</td><td>0 1</td><td>0</td><td>1</td></tr><tr><td>6(16)</td><td>0 1</td><td>1</td><td>0</td></tr><tr><td>7(1)</td><td>0 1</td><td>1</td><td>1</td></tr><tr><td> $8 ( I _ { 8 } )$ </td><td>1 0</td><td>0</td><td>0</td></tr><tr><td> $9 ( I _ { 9 } )$ </td><td>1 0</td><td>0</td><td>1</td></tr></table>",
+        "bbox": [
+            131,
+            267,
+            915,
+            630
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "2. 二-十进制优先编码器",
+        "text_level": 2,
+        "bbox": [
+            163,
+            648,
+            386,
+            665
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "上述编码器每次只允许一个输入端上有信号，而实际上还常常出现多个输人端上同时有信号的情况。例如计算机有许多输入设备，可能多台设备同时向主机发出中断请求，希望输入数据。这就要求主机能自动识别这些请求信号的优先级别，按次序进行编码。这里就需要优先编码器。74LS147型10线-4线优先编码器是常用的，表7.9.3是其功能表。由表可见，有九个输入变量 $\\bar { I } _ { \\mathrm { 1 } } \\sim \\bar { I } _ { \\mathrm { 9 } }$ ,四个输出变量 $\\overline { { Y } } _ { 0 } \\sim \\overline { { Y } } _ { 3 }$ ，它们都是反变量(低电平有效)。输入的反变量对低电平有效，即有信号时，输入为0。输出的反变量组成反码，对应 $\\mathbf { 0 } _ { \\circ }$ 于0\\~9十个十进制数码。例如表中第一行，所有输入端无信号，输出的不是与十进制数码0对应的二进制数0000，而是其反码1111。输入信号的优先次序为 $\\overline { { I } } _ { 9 } \\sim \\overline { { I } } _ { 1 }$ 。当 $\\bar { \\boldsymbol { I } } _ { 9 } = \\mathbf { 0 }$ 时,无论其他输入端是0或1(表中×表示任意态)，输出端只对I。编码，输出为0110(原码 $\\bar { I } _ { \\mathfrak { s } }$ 为1001)。当 $\\bar { I } _ { 9 } = 1 , \\bar { I } _ { 8 } = \\mathbf { 0 }$ 时，无论其他输入端为何值，输出端只对I8编码，输出为0111 $\\bar { I } _ { 8 }$ (原码为1000)。以此类推。",
+        "bbox": [
+            119,
+            670,
+            914,
+            931
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "page_number",
+        "text": "240",
+        "bbox": [
+            85,
+            67,
+            124,
+            83
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            134,
+            33,
+            208,
+            91
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "header",
+        "text": "第7章 门电路和组合逻辑电路",
+        "bbox": [
+            225,
+            66,
+            499,
+            85
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "table",
+        "img_path": "images/f76052cdc4e770e66e64290ca64f0a319db442e8bd21e6d622b096f9d34c07b7.jpg",
+        "table_caption": [
+            "表7.9.374LS147型10 线-4 线优先编码器的功能表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td colspan=\"3\"></td><td colspan=\"6\">输</td><td colspan=\"4\">输 出</td></tr><tr><td> $\\bar { I } _ { 9 }$ </td><td> $\\tilde { I } _ { s }$ </td><td> ${ \\bar { I } } _ { 7 }$ </td><td> ${ \\bar { I } } _ { \\epsilon }$ </td><td> $\\overline { { I } } _ { s }$ </td><td> $\\bar { I } _ { 4 }$ </td><td> $\\bar { I } _ { 3 }$ </td><td> $\\bar { I } _ { z }$ </td><td> $\\bar { I } _ { 1 }$ </td><td> $\\overline { { Y } } _ { 3 }$ </td><td> $\\overline { { Y } } _ { 2 }$ </td><td> $\\overline { { Y } } _ { 1 }$ </td><td> $\\overline { { Y } } _ { 0 }$ </td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>0</td><td>×</td><td>×</td><td>×</td><td>x</td><td>×</td><td>x</td><td>×</td><td>×</td><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>x</td><td>x</td><td>x</td><td>×</td><td>×</td><td>×</td><td>×</td><td></td><td>1</td><td>1</td><td>1</td></tr><tr><td>1</td><td>1</td><td>0</td><td>×</td><td>×</td><td>×</td><td>x</td><td>×</td><td>×</td><td>1</td><td></td><td></td><td>0</td></tr><tr><td>1</td><td>1</td><td>1</td><td>0</td><td>×</td><td>x</td><td>×</td><td>×</td><td>×</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>×</td><td>×</td><td>×</td><td>×</td><td>1</td><td>0</td><td></td><td></td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>×</td><td>×</td><td>×</td><td>1</td><td>0</td><td></td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>×</td><td>×</td><td>1</td><td>1</td><td>0</td><td></td></tr><tr><td></td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>×</td><td>1</td><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td></td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td></td></tr></table>",
+        "bbox": [
+            45,
+            122,
+            826,
+            403
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "图7.9.2所示是十键8421编码器的逻辑图，按下某个按键，相当于输入对应的一个十进制数码，由电路产生相应的四位8421码。例如，按下 $\\mathsf { S } _ { s }$ 键，输入5，即 $\\bar { I } _ { s } = \\mathbf { 0 }$ ,输出为0101。按下 $\\mathsf { S } _ { 0 }$ 键，则输出为0000。",
+        "bbox": [
+            40,
+            419,
+            826,
+            488
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "chart",
+        "img_path": "images/bc8d13d7ad96d07c269eb59d64ce4f0515dcf91a911b9b33ad4a50feb35390d3.jpg",
+        "content": "",
+        "chart_caption": [
+            "图7.9.2十键8421 编码器的逻辑图"
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            124,
+            500,
+            744,
+            777
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "7.10译码器和数字显示",
+        "text_level": 2,
+        "bbox": [
+            280,
+            845,
+            584,
+            869
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "译码和编码的过程相反。编码是将某种信号或十进制的十个数码(输入)编成二进制代码(输出)。译码是将二进制代码(输入)按其编码时的原意译成对应的信号或十进制数码",
+        "bbox": [
+            36,
+            890,
+            825,
+            933
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "header",
+        "text": "7.10译码器和数字显示",
+        "bbox": [
+            522,
+            61,
+            736,
+            80
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            752,
+            28,
+            828,
+            87
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "page_number",
+        "text": "241",
+        "bbox": [
+            838,
+            64,
+            873,
+            79
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "(输出)。能实现某种译码功能的电路称为译码器。",
+        "bbox": [
+            137,
+            109,
+            576,
+            128
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "7.10.1 二进制译码器",
+        "text_level": 2,
+        "bbox": [
+            174,
+            140,
+            408,
+            161
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "例如，要把输入的一组3位二进制代码译成对应的八个输出信号，其译码过程如下。",
+        "bbox": [
+            176,
+            171,
+            894,
+            191
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "1. 列出译码器的状态表",
+        "bbox": [
+            176,
+            195,
+            388,
+            212
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "设输入3位二进制代码为ABC,输出八个信号低电平有效，设为 ${ \\overline { { Y } } } _ { 0 } \\sim { \\overline { { Y } } } _ { 7 }$ 。每个输出代表输入的一种组合，并设 $\\boldsymbol { A B C } = \\mathbf { 0 0 0 }$ 时， $\\overline { { Y } } _ { 0 } = \\mathbf { 0 }$ ,其余输出为 $\\mathbf { 1 } ; A B C = \\mathbf { 0 0 1 }$ 时， $\\overline { { Y } } _ { 1 } = 0$ ,其余输出为$\\mathbf { 1 } ; \\cdots ; A B C = \\mathbf { 1 1 1 }$ 时 $\\stackrel { \\_ } { Y } _ { \\tau } = \\mathbf { 0 }$ ,其余输出为1,则列出的状态表，见表7.10.1。",
+        "bbox": [
+            136,
+            217,
+            929,
+            294
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "table",
+        "img_path": "images/2337f8b69f02c8d115a610e4b80a2a9f0d6ae3dcda74470260b631f8981e3b94.jpg",
+        "table_caption": [
+            "表7.10.1 74LS138型3位二进制译码器的功能表"
+        ],
+        "table_footnote": [
+            "注：×表示任意态。"
+        ],
+        "table_body": "<table><tr><td>使能</td><td colspan=\"2\">控制</td><td colspan=\"2\">输 人</td><td colspan=\"9\">输 出</td></tr><tr><td> $S _ { \\nu }$ </td><td> $\\overline { { S } } _ { z }$ </td><td> $\\overline { { S } } _ { 3 }$ </td><td>A B</td><td>C</td><td> $\\overline { { Y } } _ { \\circ }$ </td><td> $\\overline { { Y } } _ { 1 }$ </td><td> $\\overline { { Y } } _ { 2 }$ </td><td> $\\overline { { Y } } _ { 3 }$ </td><td></td><td> $\\overline { { Y } } _ { \\epsilon }$ </td><td> $\\overline { { Y } } _ { s }$   $\\overline { { Y } } _ { \\epsilon }$ </td><td></td><td> $\\overline { { Y } } _ { \\gamma }$ </td></tr><tr><td>0</td><td>x</td><td>×</td><td>x</td><td>×</td><td>×</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>× x</td><td>1 ×</td><td>× 1</td><td>× ×</td><td>x ×</td><td>× ×</td><td>1 1</td><td>1 1</td><td>1 1</td><td>1 1</td><td>1 1</td><td>1 1</td><td>1 1</td><td>1 1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td></td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>1</td><td></td><td></td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td></td><td>1</td><td>1</td><td></td><td></td><td>1</td></tr><tr><td>1</td><td></td><td></td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td></td><td></td><td>1</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td></td><td>1</td><td></td><td></td><td></td><td></td><td></td><td>0</td><td>1</td><td>1</td><td>1</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr></table>",
+        "bbox": [
+            141,
+            319,
+            926,
+            670
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "2. 由状态表写出逻辑式(当 $S _ { 1 } = 1 , \\overline { S } _ { 2 } = \\overline { S } _ { 3 } = 0$ 时)",
+        "bbox": [
+            174,
+            696,
+            589,
+            715
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d4024afdedc9e262bda9415cd7f921720c7049718e8daa016534b45a19dd2535.jpg",
+        "text": "$$\n\\begin{array} { l l } { { \\overline { { { Y } } } _ { 0 } { = } \\overline { { { A \\overline { { B } } } \\overline { { C } } } } \\qquad } } & { { \\overline { { { Y } } } _ { 1 } { = } \\overline { { { A \\overline { { B } } C } } } } } \\\\ { { \\overline { { { Y } } } _ { 2 } { = } \\overline { { { A B \\overline { { C } } } } } \\qquad } } & { { \\overline { { { Y } } } _ { 3 } { = } \\overline { { { A B C } } } } } \\\\ { { \\overline { { { Y } } } _ { 4 } { = } \\overline { { { A \\overline { { B } } \\overline { { C } } } } } \\qquad } } & { { \\overline { { { Y } } } _ { 5 } { = } \\overline { { { A \\overline { { B } } C } } } } } \\\\ { { \\overline { { { Y } } } _ { 6 } { = } \\overline { { { A B \\overline { { C } } } } } \\qquad } } & { { \\overline { { { Y } } } _ { 7 } { = } \\overline { { { A B C } } } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            715,
+            655,
+            832
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "3. 由逻辑式画出逻辑图(图7.10.1)",
+        "bbox": [
+            174,
+            835,
+            472,
+            853
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "这种3位二进制译码器也称为3线-8线译码器，最常用的是74LS138型译码器，表7.10.1就是它的功能表。它还有一个使能端 $S _ { 1 }$ 和两个控制端 $\\overline { { S } } _ { 2 } , \\overline { { S } } _ { 3 0 } \\ S _ { 1 }$ 高电平有效， $S _ { 1 } = \\mathbf { 1 }$ 时，可以译码； $S _ { 1 } = \\mathbf { 0 }$ 时，禁止译码，输出全为1。 $\\overline { { S } } _ { 2 }$ 和 $\\overline { { S } } _ { 3 }$ 低电平有效，若均为0，可以译码;若",
+        "bbox": [
+            136,
+            857,
+            927,
+            928
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "page_number",
+        "text": "242",
+        "bbox": [
+            90,
+            70,
+            129,
+            86
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            137,
+            35,
+            211,
+            92
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "header",
+        "text": "第7章门电路和组合逻辑电路",
+        "bbox": [
+            230,
+            66,
+            504,
+            85
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/529be7f53d4edec4ae79c876f53e5bb49ed22faea0d2a088579843cdabe7973e.jpg",
+        "image_caption": [
+            "图 7.10.1 3位二进制译码器"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            176,
+            102,
+            707,
+            341
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "其中有1或全1，则禁止译码，输出也全为 $\\mathbf { 1 } _ { \\circ }$",
+        "bbox": [
+            48,
+            380,
+            436,
+            398
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "二进制译码器除3线-8线译码器外，还有2线-4线译码器和4线-16线译码器。",
+        "bbox": [
+            87,
+            400,
+            784,
+            418
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【例7.10.1】图7.10.2所示是74LS139型双2线-4线译码器的逻辑图和逻辑符号。该译码器内部含有两个独立的2线-4线译码器，图中所示的是其中一个译码器的逻辑图。$A _ { 0 } , A _ { 1 }$ 是输入端， $\\overline { { Y } } _ { 0 } \\sim \\overline { { Y } } _ { 3 }$ 是输出端。 $\\mathit { \\Pi } _ { \\overline { { S } } } ^ { - }$ 是使能端，低电平有效(用对应的非门输入端的小圆圈来表示），当 $\\stackrel { - } { S } = \\bf 0$ 时，可以译码： $\\stackrel { - } { S } = { \\bf 1 }$ 时，无论 $A _ { 0 }$ 和 $A _ { 1 }$ 是0或1,禁止译码，输出全为 $\\mathbf { 1 } _ { \\circ }$ 试写出逻辑式和逻辑功能表。",
+        "bbox": [
+            48,
+            420,
+            836,
+            538
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/43170a9a78e030451806dd2cb636a8ccf39605110fb2afbf07a6b5f294cea680.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            154,
+            552,
+            478,
+            730
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/14f069d90fe4c983f510822ed72fc8e95c8374a8d24f832990fee87d76c544ac.jpg",
+        "image_caption": [
+            "(b)",
+            "图7.10.2 74LS139 型双 2线-4线译码器"
+        ],
+        "image_footnote": [
+            "(a) 逻辑图；(b) 逻辑符号"
+        ],
+        "bbox": [
+            546,
+            549,
+            727,
+            727
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【解】由逻辑图可写出逻辑式",
+        "bbox": [
+            89,
+            807,
+            359,
+            826
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3542b6bf4937e653782c0287dae156701db978a72db341f3ec13b637559e0537.jpg",
+        "text": "$$\n\\begin{array} { r } { \\overline { { Y } } _ { 0 } = \\overline { { \\overline { { S } } } } \\overline { { \\overline { { A } } _ { 1 } \\overline { { A } } _ { 0 } } } \\qquad \\overline { { Y } } _ { 1 } = \\overline { { \\overline { { S } } } } \\overline { { \\overline { { A } } _ { 1 } A _ { 0 } } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            307,
+            831,
+            574,
+            859
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6a5c63456a704771a1a9f05b2f8a5e537d5c4b2750f869e217117aa0198c513b.jpg",
+        "text": "$$\n\\begin{array} { r } { \\overline { { Y } } _ { 2 } = \\overline { { \\overline { { S } } } } \\overline { { A _ { 1 } \\overline { { A } } _ { 0 } } } \\qquad \\overline { { Y } } _ { 3 } = \\overline { { \\overline { { S } } } } \\overline { { A _ { 1 } A _ { 0 } } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            307,
+            864,
+            574,
+            890
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "表7.10.2是它的功能表，可由上列逻辑式列出。对应于每一组输入二进制代码，四个输出信号只有一个为0,其余为1。",
+        "bbox": [
+            47,
+            892,
+            835,
+            934
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "header",
+        "text": "7.10 译码器和数字显示",
+        "bbox": [
+            531,
+            63,
+            744,
+            80
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            761,
+            29,
+            838,
+            87
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "page_number",
+        "text": "243",
+        "bbox": [
+            848,
+            63,
+            887,
+            79
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "table",
+        "img_path": "images/523a244a2332b3f27a92e90efb93322f704830ea997eb5f51eeed2fbe5a76cdb.jpg",
+        "table_caption": [
+            "表7.10.2 74LS139 型译码器的功能表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td colspan=\"2\">输人</td><td colspan=\"3\">输出</td></tr><tr><td>1S</td><td> $A _ { 1 }$   $A _ { 0 }$ </td><td> $\\overline { { Y } } _ { 3 }$   $\\overline { { Y } } _ { 2 }$ </td><td> $\\overline { { Y } } _ { 1 }$ </td><td> $\\overline { { Y } } _ { \\circ }$ </td></tr><tr><td>1</td><td>× ×</td><td>1 1</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0 0</td><td>1 1</td><td>1</td><td>0</td></tr><tr><td>0</td><td>0 1</td><td>1 1</td><td>0</td><td>1</td></tr><tr><td>0</td><td>1 0</td><td>1 0</td><td>1</td><td>1</td></tr><tr><td>0</td><td>1 1</td><td>0 1</td><td>1</td><td>1</td></tr></table>",
+        "bbox": [
+            132,
+            127,
+            924,
+            299
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "【例7.10.2】如7.5节中所述，逻辑式可用门电路(构成逻辑图)来实现。此外，也可用译码器来实现。试用译码器实现逻辑式 $Y = A B + B C + C A$ 0",
+        "bbox": [
+            131,
+            316,
+            927,
+            355
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "【解】由于是三变量函数，故选用74LS138型3线-8线译码器。",
+        "bbox": [
+            171,
+            359,
+            734,
+            376
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "将逻辑式用最小项表示(见例7.6.3)",
+        "bbox": [
+            171,
+            380,
+            490,
+            398
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "img_path": "images/27bae035253dddb067a53699a50fd5f01101e188b0634c405c73e928cca5d936.jpg",
+        "text": "$$\n\\begin{array} { l } { Y = A B + B C + C A } \\\\ { = \\overline { { A } } B C + A \\overline { { B } } C + A B \\overline { { C } } + A B C } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            416,
+            401,
+            642,
+            444
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "将输入变量A,B，C分别对应地接到译码器的输入端 $A _ { 2 } , A _ { 1 } , A _ { 0 } ; S _ { 1 }$ 接高电平 $\\overline { { S } } _ { 2 }$ 和 $\\overline { { S } } _ { 3 }$ 接低电平。则由表7.10.1的功能表或逻辑式可得出",
+        "bbox": [
+            131,
+            453,
+            927,
+            493
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5d726a4737eb750327f464cf12b44368f30ce2164a16effd5d9294a2a77abe03.jpg",
+        "text": "$$\n\\begin{array} { l l } { { \\overline { { { Y } } } _ { 3 } = \\overline { { { A B C } } } \\qquad } } & { { \\overline { { { Y } } } _ { 5 } = \\overline { { { A \\overline { { { B } } } C } } } } } \\\\ { { \\overline { { { Y } } } _ { 6 } = \\overline { { { A B \\overline { { { C } } } } } } \\qquad } } & { { \\overline { { { Y } } } _ { 7 } = \\overline { { { A B C } } } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            410,
+            498,
+            650,
+            552
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "因此得出",
+        "bbox": [
+            171,
+            554,
+            262,
+            571
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "img_path": "images/671600e46e902b1ec52ea548f9464e277b5a5ad9b029226e5eaacf73286c045a.jpg",
+        "text": "$$\nY = Y _ { 3 } + Y _ { 5 } + Y _ { 6 } + Y _ { 7 } = \\overline { { \\overline { { Y } } } } _ { 3 } \\cdot \\overline { { Y } } _ { 5 } \\cdot \\overline { { Y } } _ { 6 } \\cdot \\overline { { Y } } _ { 7 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            376,
+            580,
+            682,
+            602
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "用74LS138型译码器实现上式的逻辑图如图7.10.3所示。",
+        "bbox": [
+            169,
+            605,
+            675,
+            623
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "image",
+        "img_path": "images/2355514ac8615634cd28b7b69c64fbc489058b80a9057f3fe958acb2255ad80a.jpg",
+        "image_caption": [
+            "图7.10.3例7.10.2 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            378,
+            640,
+            678,
+            826
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "7.10.2二-十进制显示译码器",
+        "text_level": 2,
+        "bbox": [
+            169,
+            881,
+            485,
+            902
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "在数字仪表、计算机和其他数字系统中，常常要把测量数据和运算结果用十进制数显示",
+        "bbox": [
+            169,
+            914,
+            926,
+            933
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "page_number",
+        "text": "244",
+        "bbox": [
+            84,
+            70,
+            122,
+            85
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            129,
+            36,
+            208,
+            92
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "header",
+        "text": "第7章 门电路和组合逻辑电路",
+        "bbox": [
+            225,
+            67,
+            500,
+            85
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "出来。这就要用到显示译码器，它能够把“8421”二-十进制代码(即8421BCD码)译成能驱动显示器件显示出十进制数的显示驱动代码。",
+        "bbox": [
+            53,
+            104,
+            842,
+            147
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "常用的显示器件有半导体数码管、液晶数码管和荧光数码管等。下面只介绍半导体数码管一种。",
+        "bbox": [
+            52,
+            147,
+            842,
+            190
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "1. 半导体数码管",
+        "text_level": 2,
+        "bbox": [
+            92,
+            192,
+            243,
+            210
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "半导体数码管(或称LED数码管)的基本单元是发光二极管LED(见1.7节)，它将十进制数码分成七个字段，每段为一发光二极管，其字形结构如图7.10.4(b)所示。选择不同字段发光,可显示出不同的字形。例如，当a,b,c,d,e,f,g七个字段全亮时，显示出“8”;b,c段亮时，显示出“1”。",
+        "bbox": [
+            48,
+            210,
+            842,
+            298
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/f7eb5b4cbdd761a7226d8dd6dde5cb6757d4c4a1db029277accaedd977f6edb4.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            300,
+            342,
+            435,
+            461
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/986a0603fccd3baa21d46124c49932e771ba56b06d9f3d4596df3295201a3a5f.jpg",
+        "image_caption": [
+            "(b)",
+            "图 7.10.4 半导体数码管",
+            "(a) 发光二极管；(b) 字形结构"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            468,
+            306,
+            593,
+            493
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "半导体数码管中七个发光二极管有共阴极和共阳极两种接法，如图7.10.5所示。前者，某一字段接高电平时发光;后者，接低电平时发光。使用时每个管要串联限流电阻。",
+        "bbox": [
+            52,
+            569,
+            840,
+            612
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/18fecc6f54cc1bfb72aa0669c953c63dfc6514b53425d5bd5c818456d55b93df.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            189,
+            645,
+            443,
+            747
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/7ebe93a78b574c48464819d4e74da3e139a8159d8356a22375aea186c84672d3.jpg",
+        "image_caption": [
+            "(b)",
+            "图7.10.5半导体数码管两种接法"
+        ],
+        "image_footnote": [
+            "(a)共阴极；（b)共阳极"
+        ],
+        "bbox": [
+            455,
+            624,
+            705,
+            745
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "2. 七段显示译码器",
+        "text_level": 2,
+        "bbox": [
+            92,
+            827,
+            265,
+            846
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "七段显示译码器的功能是把“8421”二-十进制代码译成对应于数码管的七个字段信号，驱动数码管，显示出相应的十进制数码。图7.10.6是七段显示译码器示意图。如果是74LS247型译码器，输出低电平有效，应配合共阳极数码管使用，则七段显示译码器的功能表见表7.10.3;如果是74LS248型译码器，输出高电平有效，应配合共阴极数码管使用，则输出状态应和表7.10.3所示的相反，即1和0对换。",
+        "bbox": [
+            52,
+            847,
+            845,
+            934
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "header",
+        "text": "7.10译码器和数字显示",
+        "bbox": [
+            531,
+            61,
+            746,
+            79
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            764,
+            27,
+            840,
+            85
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "page_number",
+        "text": "245",
+        "bbox": [
+            850,
+            61,
+            887,
+            78
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            121,
+            110,
+            551,
+            129
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/409875257fbb0969d4da41d437ba16c956ab1165246c5caefd10e82352c8008d.jpg",
+        "image_caption": [
+            "图7.10.6 七段显示译码器示意图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            252,
+            146,
+            783,
+            215
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "table",
+        "img_path": "images/d09047bc8aeff230501dcc5535ecd4295a59b950b26c6a770cca1965a3ce7060.jpg",
+        "table_caption": [
+            "表7.10.3 74LS247型七段译码器的功能表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=\"2\">功能和 十进制数</td><td colspan=\"4\">输 人</td><td rowspan=\"2\">BI/RBO</td><td rowspan=\"2\"></td><td colspan=\"6\">输 出</td><td rowspan=\"2\">显示</td></tr><tr><td>LT</td><td>RBI</td><td> $A _ { 3 } A _ { 2 } \\cdot A _ { 1 } A _ { 0 }$ </td><td></td><td></td><td>ā</td><td>6</td><td>c</td><td>Pd è</td></tr><tr><td>试灯</td><td>0</td><td>×</td><td>×</td><td>x</td><td>× ×</td><td>1/</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0 0</td><td>8</td></tr><tr><td>灭灯</td><td>×</td><td>×</td><td>x</td><td>x</td><td>x ×</td><td>0/</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1 1</td><td>1</td><td>全灭</td></tr><tr><td>灭0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0 0</td><td>/0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1 1</td><td>1</td><td>灭0</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0 0</td><td>1/</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0 1</td><td>0</td></tr><tr><td>1</td><td>1</td><td>×</td><td>0</td><td></td><td>0 1</td><td>1/</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1 1</td><td>1</td></tr><tr><td>2</td><td>1</td><td>×</td><td>0</td><td>0</td><td>1 0</td><td>1/</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1 0</td><td>ru</td></tr><tr><td>3</td><td>1</td><td>×</td><td>0</td><td>0</td><td>1 1</td><td>1/</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1 0</td><td>3</td></tr><tr><td>4</td><td>1</td><td>×</td><td>0</td><td>1</td><td>0 0</td><td>1/</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0 0</td><td>4</td></tr><tr><td>5</td><td>1</td><td>×</td><td>0</td><td>1</td><td>0 1</td><td>1/</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0 0</td><td>5</td></tr><tr><td>6</td><td>1</td><td>×</td><td>0</td><td>1</td><td>1 0</td><td>1/</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0 0</td><td>6</td></tr><tr><td>7</td><td>1</td><td>×</td><td>0</td><td>1</td><td>1 1</td><td>1/</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1 1</td><td>7</td></tr><tr><td>8</td><td>1</td><td>×</td><td>1 0</td><td>0</td><td>0</td><td>1/</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0 0</td><td>0</td><td>8</td></tr><tr><td>9</td><td>1</td><td>×</td><td>1 0</td><td></td><td>1 0</td><td>1/</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0 0</td><td>9</td></tr><tr><td>10</td><td>1</td><td>×</td><td>1</td><td>0</td><td>1 0</td><td>1/</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0 C</td></tr><tr><td>11</td><td>1</td><td>x</td><td>1</td><td>0</td><td>1 1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0 コ</td></tr><tr><td>12</td><td>1</td><td>×</td><td>1</td><td>1</td><td>0 0</td><td>1/</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0 U</td></tr><tr><td>13</td><td>1</td><td>×</td><td>1 1</td><td></td><td>0 1</td><td>1/</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>C 0</td></tr><tr><td>14</td><td>1</td><td>×</td><td>1 1</td><td>1</td><td>0</td><td>1/</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>と 0</td></tr><tr><td>15</td><td>1</td><td>×</td><td>1 1</td><td>1</td><td>1</td><td>1/</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr></table>",
+        "bbox": [
+            119,
+            274,
+            910,
+            907
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "page_number",
+        "text": "246",
+        "bbox": [
+            75,
+            71,
+            114,
+            86
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            121,
+            35,
+            200,
+            92
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "header",
+        "text": "第7章门电路和组合逻辑电路",
+        "bbox": [
+            216,
+            67,
+            492,
+            86
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "表7.10.3所列举的是74LS247型译码器的功能表，图7.10.7所示是它的引脚排列图。它有四个输入端 $A _ { 0 } , A _ { 1 } , A _ { 2 } , A _ { 3 }$ 和七个输出端 $\\overline { { a } } \\sim \\overline { { g } } ($ (低电平有效)，后者接数码管七段。此外，还有三个输入控制端(其中 $\\overline { { B I / R B O } }$ 是输入/输出复用端)，其功能分述如下。",
+        "bbox": [
+            57,
+            104,
+            847,
+            173
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "(1)灭灯输人端 $\\overline { { B I } } \\overline { { B I } }$ 与 $\\overline { { R B O } }$ 共用一个端子。作为输人端使用时，当 $\\overline { { B I } } = \\pmb { 0 }$ ,无论其他输入信号为何状态，输出 $\\overline { { \\alpha } } \\sim \\overline { { g } }$ 均为1.七段全灭，无显示。 $\\overline { { B I } }$ 端具有最高的优先级。",
+        "bbox": [
+            57,
+            177,
+            847,
+            227
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "(2) 试灯输入端 $\\overline { { L T } }$ 用来检验数码管的七段是否能正常工作。当 $\\overline { { B I } } = { \\bf 1 } , \\overline { { L T } } = { \\bf 0 }$ 时，无论 $A _ { 0 } , A _ { 1 } , A _ { 2 } , A _ { 3 }$ 为何状态，输出 $\\overline { { a } } \\sim \\overline { { g } }$ 均为0，数码管的七段全亮，显示 $\" 8 \"$ 字。",
+        "bbox": [
+            55,
+            229,
+            847,
+            275
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "(3)灭0输入端 $R B I$ 当 $\\overline { { L T } } = 1 , \\overline { { B I } } = 1 , \\overline { { R B I } } = 0$ ,只有当 $A _ { 3 } A _ { 2 } A _ { 1 } A _ { 0 } = \\mathbf { 0 0 0 0 }$ 时,输出 $\\overline { { a } } \\sim \\overline { { g } }$ 均为1,不显示 $\" 0 ^ { \\prime \\prime }$ 字;这时，如果 $\\overline { { R B I } } = { \\bf 1 }$ ,则译码器正常输出，显示 $\" 0 ^ { \\prime \\prime }$ 。当 $A _ { 3 } A _ { 2 } A _ { 1 } A _ { 0 }$ 为其他组合时，不论 $\\overline { { R B I } }$ 为0或1,译码器均可正常输出。此输入控制信号常用来消除无效 $0 _ { \\circ }$ 例如，可消除000.001整数位的前两个0,则显示出 $\" 0 . 0 0 1 \"$ 0",
+        "bbox": [
+            55,
+            278,
+            847,
+            374
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "上述三个输入控制端均为低电平有效，在进行正常译码工作时均接高电平。",
+        "bbox": [
+            95,
+            374,
+            742,
+            393
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "图7.10.8所示是74LS247型译码器和共阳极BS204型半导体数码管的连接图。",
+        "bbox": [
+            95,
+            395,
+            776,
+            417
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/f17a65b9615065f8dff00e1d631c94f2701db855c1e5f6995859346b93a27145.jpg",
+        "image_caption": [
+            "图 7.10.7 74LS247 型译码器的引脚排列图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            139,
+            449,
+            363,
+            648
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/8999c436954f98e67dc71a97b275f668248f1a749965b533058ee78994d22b3c.jpg",
+        "image_caption": [
+            "图7.10.8 七段译码器和数码管的连接图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            438,
+            425,
+            771,
+            668
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "(4) 灭 0输出端 $\\overline { { R B O } } \\overline { { R B O } }$ 与 $\\overline { { B I } }$ 共用一个端子， $\\overline { { R B O } }$ 作为输出端使用时，当 $\\overline { { L T } } = 1$ $\\overline { { R B I } } = \\mathbf { 0 }$ ,并且 $A _ { 3 } A _ { 2 } A _ { 1 } A _ { 0 } = 0 0 0 0$ 时，灭0条件满足，此时 $\\ \" { } \\boldsymbol { 0 } \\ \"$ 将不被显示，同时 $\\overline { { R B O } }$ 端输出低电平，即 $\\overline { { R B O } } = \\mathbf { 0 } _ { \\circ }$ 在多位数码显示时，如果想让整数部分高位的0或小数部分低位的0不显示，可将前一级显示译码器的RBO接到下一级显示译码器的灭0输入端 $\\overline { { R B O } }$ $\\overline { { R B I } } _ { \\circ }$ 图7.10.9所示是含有整数和小数的多位数码显示级联示意图。从图中可以看到，显示的数据只有个位和小数点后第1位不受其他显示译码器的控制，可以显示所有数据(包括“0”);整数部分的 $\" 0 \" )$ 最高位不能显示“0”，其余整数位的 $\" 0 \"$ 是否显示，由前一级(高一位)显示译码器输出的RBO信号控制；小数部分最低位的“0”也不显示，其余小数位的“0” $\" 0 \"$ 是否显示，同样也受后一级(低一位)显示译码器输出的 $\\overline { { R B O } }$ 信号控制。",
+        "bbox": [
+            57,
+            709,
+            850,
+            934
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "7.10 译码器和数字显示",
+        "bbox": [
+            537,
+            61,
+            751,
+            78
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            769,
+            27,
+            836,
+            84
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "page_number",
+        "text": "247",
+        "bbox": [
+            855,
+            60,
+            894,
+            77
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "第7章 门电路和组合逻辑电路",
+        "bbox": [
+            915,
+            356,
+            937,
+            495
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/66a5927e66866c5958f99b1b6a40778b3eccdac86125a3048773465fd2fe0bb5.jpg",
+        "image_caption": [
+            "图7.10.9 含有整数和小数的多位数码显示级联示意图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            107,
+            422,
+            855,
+            570
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "page_number",
+        "text": "",
+        "bbox": [
+            914,
+            285,
+            934,
+            306
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "text_level": 2,
+        "bbox": [
+            62,
+            107,
+            189,
+            124
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "7.10.1 优先编码器与普通编码器有什么不同之处？",
+        "bbox": [
+            60,
+            127,
+            450,
+            143
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "7.10.2 什么是译码？什么是编码？",
+        "bbox": [
+            60,
+            147,
+            331,
+            162
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "7.10.3二进制译码(编码)和二-十进制译码(编码)有何不同？",
+        "bbox": [
+            60,
+            165,
+            534,
+            181
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "7.10.4 在图7.10.10中.74LS248型译码器输出高电平有效，当输入 $A _ { 3 } A _ { 2 } A _ { 1 } A _ { 0 } = 0 1 0 1$ 时，则输出 abcdefg为多少？显示何十进制数码？",
+        "bbox": [
+            60,
+            181,
+            845,
+            219
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "7.10.5 图7.10.11所示是2线-4线译码器的逻辑电路，它将2位二进制数的四个代码分别译成四个输出端上的高电平信号，试写出输出 $Y _ { 0 } , Y _ { 1 } , Y _ { 2 } , Y _ { 3 }$ 的逻辑式，并列出逻辑状态表(功能表)。",
+        "bbox": [
+            58,
+            219,
+            845,
+            258
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/9979b8a3196dff7a46260b7330e88a5e8ada7af59255e5cd6e092f7b9de2eedc.jpg",
+        "image_caption": [
+            "图7.10.10练习与思考7.10.4的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            134,
+            299,
+            435,
+            535
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/053f22ac00da3b0bebb97e2d8aac4888b18be91b516d5cb866e7217091cf7bab.jpg",
+        "image_caption": [
+            "图 7.10.11练习与思考7.10.5的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            546,
+            265,
+            776,
+            532
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "7.10.6 查阅有关集成电路手册，说明74LS47、74LS48、74LS49内部电路输出结构上的不同，以及它们与显示器件电路连接方法的不同。",
+        "bbox": [
+            60,
+            579,
+            847,
+            617
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "7.10.7 查阅有关集成电路手册,说明74LS47、74LS48、74LS49和74LS247、74LS248、74LS249在字形显示上的不同。",
+        "bbox": [
+            60,
+            617,
+            848,
+            653
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "7.11 数据选择器和数据分配器",
+        "text_level": 2,
+        "bbox": [
+            258,
+            674,
+            652,
+            697
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "数据选择器和数据分配器是数字电路中两种重要的部件，在数据传输中发挥着关键作用。数据选择器是从多路输入数据中选择一路输出，数据分配器是将一路输入数据分配到多路中的某一路输出。",
+        "bbox": [
+            62,
+            718,
+            850,
+            783
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "7.11.1 数据选择器",
+        "text_level": 2,
+        "bbox": [
+            102,
+            794,
+            310,
+            814
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "数据选择器(MUX，也被称为多路选择器)是一种通过由地址码(也称为选择信号或控制信号)控制的多路开关从多路输入数据中选择相应的一路送到输出端的组合逻辑电路。选择哪一路输入数据由选择信号决定。其功能示意图如图7.11.1所示。",
+        "bbox": [
+            62,
+            824,
+            850,
+            888
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "图7.11.2所示是74LS153型双4选1数据选择器的一个逻辑图。图中， $D _ { 3 } \\sim D _ { 0 }$ 是四个数据输入端；A和A0是地址输入端；S是使能端，低电平有效(用非门的小圆圈画在输入端来 $A _ { 1 }$ $A _ { 0 }$ $\\overline { { s } }$",
+        "bbox": [
+            63,
+            889,
+            850,
+            932
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "header",
+        "text": "7.11数据选择器和数据分配器",
+        "bbox": [
+            468,
+            60,
+            749,
+            78
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            768,
+            27,
+            836,
+            84
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "page_number",
+        "text": "249",
+        "bbox": [
+            853,
+            60,
+            892,
+            76
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "表示);Y是输出端。",
+        "bbox": [
+            114,
+            108,
+            292,
+            126
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/1e5ad5f61e9c0152f663083eac31b5ab7a9408318cfb038517e8407e4c36abff.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            151,
+            293,
+            448,
+            448
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/f70b495d4f709ec42adae1d534d323d1ed623720ae0f6b86b0d69bb55f8427c5.jpg",
+        "image_caption": [
+            "图7.11.1 数据选择器功能示意图",
+            "图7.11.274LS153型双4选1数据选择器"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            519,
+            137,
+            867,
+            449
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "由逻辑图可写出逻辑式",
+        "bbox": [
+            152,
+            493,
+            363,
+            511
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b20854d291a80efea6646750b1bbb46d09a5211e8c7cfccba0bd311e72c94f84.jpg",
+        "text": "$$\nY = D _ { 0 } \\overline { { { A } } } _ { 1 } \\overline { { { A } } } _ { 0 } S + D _ { 1 } \\overline { { { A } } } _ { 1 } A _ { 0 } S + D _ { 2 } A _ { 1 } \\overline { { { A } } } _ { 0 } S + D _ { 3 } A _ { 1 } A _ { 0 } S\n$$",
+        "text_format": "latex",
+        "bbox": [
+            332,
+            512,
+            684,
+            536
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "由逻辑式列出选择器的功能表，见表7.11.1。",
+        "bbox": [
+            151,
+            541,
+            536,
+            560
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "table",
+        "img_path": "images/68f0879e532efb10f7d011081a32aedb9f606ec9c0aa6309a6b8d043166f6dfd.jpg",
+        "table_caption": [
+            "表7.11.1 74LS153 型数据选择器的功能表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td colspan=\"3\">输入</td><td>输出</td></tr><tr><td> $\\bar { s }$ </td><td> $A _ { 1 }$ </td><td> $A _ { 0 }$ </td><td>Y</td></tr><tr><td>1</td><td> $\\times$ </td><td>×</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td> $D _ { \\circ }$ </td></tr><tr><td>0</td><td>0</td><td>1</td><td> $D _ { i }$ </td></tr><tr><td>0</td><td>1</td><td>0</td><td> $D _ { z }$ </td></tr><tr><td>0</td><td>1</td><td>1</td><td> $D _ { 3 }$ </td></tr></table>",
+        "bbox": [
+            110,
+            585,
+            897,
+            747
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "当 $\\stackrel { - } { S } = \\mathbf { 1 }$ 时， $Y = \\mathbf { 0 }$ ,禁止选择； $\\stackrel { - } { S } = \\bf 0$ 时，正常工作。",
+        "bbox": [
+            147,
+            762,
+            554,
+            783
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "有四个输入端，就需要两个地址输入端，因为它们有四种组合；如果有八个输入端，就需要三个地址输入端；如果有十六个输入端，就需要四个地址输入端。",
+        "bbox": [
+            105,
+            785,
+            897,
+            825
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "74LS151和74LS150分别是常用的8选1和16选1数据选择器。",
+        "bbox": [
+            144,
+            826,
+            707,
+            846
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "图7.11.3所示是用两块74LS151型8选1数据选择器构成的具有16选1功能的数据选择器。当 $\\stackrel { - } { S } = 0$ 时，第一块工作； ${ \\overline { { S } } } = \\mathbf { 1 }$ 时，第二块工作。其他请读者自行分析。表7.11.2是74LS151型数据选择器的功能表。",
+        "bbox": [
+            102,
+            847,
+            897,
+            907
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "page_number",
+        "text": "250",
+        "bbox": [
+            72,
+            66,
+            110,
+            82
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            115,
+            32,
+            196,
+            89
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "header",
+        "text": "第7章 门电路和组合逻辑电路",
+        "bbox": [
+            213,
+            65,
+            487,
+            83
+        ],
+        "page_idx": 31
+    }
+]

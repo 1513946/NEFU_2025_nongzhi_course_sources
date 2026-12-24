@@ -1,0 +1,6566 @@
+[
+    {
+        "type": "text",
+        "text": "【解】（1)在图4.2.6(a)中，从运算放大器A2输出端引至A1同相输入端的是串联电 $\\mathbf { A } _ { 2 }$ $\\mathbf { A } _ { 1 }$ 压负反馈电路：",
+        "bbox": [
+            45,
+            103,
+            833,
+            147
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "①反馈电路从A2的输出端引出，故为电压反馈； $\\mathbf { A } _ { 2 }$",
+        "bbox": [
+            82,
+            149,
+            504,
+            168
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "②反馈电压uf和输入电压u1分别加在A1的同相和反相两个输入端，故为串联反馈； $u _ { \\mathtt { F } }$ $u _ { 1 }$ $\\mathbf { A } _ { 1 }$",
+        "bbox": [
+            82,
+            170,
+            811,
+            191
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "③设u1为正，则u01为负，u0为正。反馈电压u使静输入电压 $u _ { 1 }$ $\\boldsymbol { u } _ { 0 1 }$ $u _ { 0 }$ $\\boldsymbol { u } _ { \\mathrm { f } }$",
+        "bbox": [
+            84,
+            193,
+            615,
+            215
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2bc4d3d1b0cb94762021c82905436b9c80b882a3d8cd8d6a54fc3dae689ac74b.jpg",
+        "text": "$$\n\\boldsymbol { u } _ { \\mathrm { D } } = \\boldsymbol { u } _ { 1 } - \\boldsymbol { u } _ { \\mathrm { F } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            394,
+            219,
+            485,
+            236
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "减小，故为负反馈。",
+        "bbox": [
+            45,
+            242,
+            211,
+            260
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(2) 在图4.2.6(b)中，从负载电阻 R1的靠近“地”端引至A1同相输入端的是并联电流 $R _ { \\mathrm { L } }$ $\\mathbf { A } _ { 1 }$ 负反馈电路：",
+        "bbox": [
+            43,
+            259,
+            835,
+            304
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "①反馈电路从R的靠近“地”端引出，故为电流反馈； $R _ { \\mathrm { L } }$",
+        "bbox": [
+            82,
+            305,
+            547,
+            325
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "②反馈电流i和输入电流i加在A₁的同一个输入端，故为并联反馈； $i _ { \\bar { \\kappa } }$ $i _ { \\mathrm { I } }$ $\\mathbf { A } _ { 1 }$",
+        "bbox": [
+            84,
+            326,
+            685,
+            348
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "③设u1为正，则uo1为正,u0为负。A1同相输入端的电位高于a点，反馈电流i的实际 $u _ { 1 }$ $u _ { 0 1 }$ $\\scriptstyle { u _ { 0 } }$ $\\mathbf { A } _ { 1 }$ $i _ { \\xi }$ 方向即如图中所示，它使净输入电流",
+        "bbox": [
+            45,
+            348,
+            835,
+            393
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5efe80f18eb6b2bdf399c80dfb25f0a8475fa11352df0c9992481af153ce793f.jpg",
+        "text": "$$\ni _ { \\mathrm { D } } = i _ { 1 } - i _ { \\mathrm { F } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            401,
+            394,
+            480,
+            414
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "减小，故为负反馈。",
+        "bbox": [
+            45,
+            419,
+            213,
+            438
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4.2.2负反馈对放大电路工作性能的影响",
+        "text_level": 2,
+        "bbox": [
+            84,
+            449,
+            509,
+            470
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. 降低放大倍数",
+        "text_level": 2,
+        "bbox": [
+            85,
+            486,
+            236,
+            504
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "由图4.1.1所示的带有负反馈的放大电路方框图可知，基本放大电路的放大倍数，即未引人负反馈时的放大倍数(也称开环放大倍数)为",
+        "bbox": [
+            47,
+            501,
+            836,
+            548
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/fde7f07e7416f255176da22b0c7edefe250276abba8408d2e73d6afe37352c91.jpg",
+        "text": "$$\nA = \\frac { \\dot { X } _ { 0 } } { \\dot { X } _ { \\mathfrak { d } } }\\tag{4.2.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            411,
+            552,
+            472,
+            600
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "反馈信号与输出信号之比称为反馈系数，即",
+        "bbox": [
+            47,
+            605,
+            425,
+            625
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b7bd12d8a117b0df0808e7cb7fbdd02548e8e541d9c0bca6b933f94385d9306d.jpg",
+        "text": "$$\nF = \\frac { \\dot { X } _ { \\mathtt { F } } } { \\dot { X } _ { 0 } }\\tag{4.2.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            413,
+            629,
+            473,
+            677
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "引入负反馈后的净输入信号为",
+        "bbox": [
+            48,
+            683,
+            319,
+            702
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3c59a41326251213f06c6e313fb5e07ab6203e9a649d8282cd7fea7f0035683d.jpg",
+        "text": "$$\n{ \\dot { X } } _ { \\mathrm { p } } = { \\dot { X } } _ { \\mathrm { I } } - { \\dot { X } } _ { \\mathrm { F } }\\tag{4.2.3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            394,
+            707,
+            494,
+            730
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "故",
+        "bbox": [
+            48,
+            737,
+            78,
+            755
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/8cb018d154e435cf9c6b810cd2de158069fb566131fef0c3b1f20491f3882318.jpg",
+        "text": "$$\nA = \\frac { \\dot { X } _ { 0 } } { \\dot { X } _ { 1 } - \\dot { X } _ { \\mathrm { F } } }\\tag{4.2.4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            400,
+            757,
+            489,
+            807
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "包括反馈电路在内的整个放大电路的放大倍数，即引入负反馈时的放大倍数(也称闭环放大倍数)为A，由上列各式推导可得 $A _ { t }$",
+        "bbox": [
+            47,
+            809,
+            840,
+            856
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/caddc8383d3936269b25e08e115c3a94d2f9cea0e1a04e2021a358517cb31391.jpg",
+        "text": "$$\nA _ { \\ell } = \\frac { \\dot { X } _ { 0 } } { \\dot { X } _ { \\ell } } = \\frac { A } { 1 + A F }\\tag{4.2.5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            383,
+            859,
+            509,
+            909
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "由式(4.2.1)和式(4.2.2)可得",
+        "bbox": [
+            90,
+            915,
+            351,
+            934
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "4.2放大电路中的负反馈",
+        "bbox": [
+            514,
+            60,
+            737,
+            78
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            756,
+            26,
+            831,
+            83
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "123",
+        "bbox": [
+            843,
+            60,
+            880,
+            76
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/530f7dd335879623e12d37c8febde7328b2d166e81a08427a3c961ffeedb7f66.jpg",
+        "text": "$$\nA F = \\frac { \\dot { X } _ { \\mathrm { F } } } { \\dot { X } _ { \\mathrm { D } } }\\tag{4.2.6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            485,
+            109,
+            557,
+            158
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "由本节4.2.1可知， $\\dot { X } _ { \\mathtt { F } }$ 与 $\\dot { X } _ { \\mathrm { ~ p ~ } }$ 同是电压或电流，且为正值，故AF为正实数。因此，由式(4.2.5)可知， $ { \\left| A _ { i } \\right| } <  { \\left| A \\right| }$ ,引入负反馈后放大倍数降低了。这在第2章例2.4.1和例2.4.2中，以及例2.6.1和例2.6.2中都已用具体数据说明。",
+        "bbox": [
+            121,
+            166,
+            922,
+            229
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(1+AF)称为反馈深度，其值愈大，负反馈作用愈强， $\\textstyle \\left| A _ { t } \\right|$ 也就愈小。射极跟随器(图2.5.1)和同相比例运算跟随器的输出信号全部反馈到输入端，反馈系数为1,反馈极深，故$A _ { \\mu \\mathrm { f } } \\approx 1$ ,无电压放大作用。",
+        "bbox": [
+            119,
+            231,
+            922,
+            294
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "引入负反馈后，虽然放大倍数降低了，但在很多方面改善了放大电路的工作性能。",
+        "bbox": [
+            161,
+            297,
+            867,
+            316
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2. 提高放大倍数的稳定性",
+        "text_level": 2,
+        "bbox": [
+            159,
+            317,
+            396,
+            335
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "当外界条件变化时(例如环境温度变化、管子老化、元器件参数变化、电源电压波动等)，即使输入信号一定，仍将引起输出信号的变化，也就是引起放大倍数的变化。如果这种相对变化较小，则说明其稳定性较高。",
+        "bbox": [
+            119,
+            340,
+            921,
+            401
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "在式(4.2.5)中，开环放大倍数A为正实数；一般反馈电路是电阻性的，故反馈系数F也是正实数。因而对式(4.2.5)求导数,得",
+        "bbox": [
+            117,
+            404,
+            919,
+            444
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d90031cd7a74d80993eb034b6cee28c30fc6722547b733c0388c97a8054fc845.jpg",
+        "text": "$$\n\\frac { \\mathrm { d } A _ { t } } { A _ { t } } { = } \\frac { 1 } { 1 + A F } \\cdot \\frac { \\mathrm { d } A } { A }\\tag{4.2.7}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            448,
+            447,
+            591,
+            485
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "即从数量上表示放大倍数的稳定程度。上式中，是开环放大倍数的相对变化，是闭环 $\\frac { \\mathrm { d } A } { A }$ $\\frac { \\mathrm { d } A _ { \\mathrm { f } } } { A _ { \\mathrm { f } } }$ 放大倍数的相对变化，它只是前者的 $\\frac { 1 } { 1 + A F } { \\circ }$ 可见引入负反馈后，放大倍数降低了，而放大倍数的稳定性却提高了。",
+        "bbox": [
+            115,
+            488,
+            919,
+            589
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【例4.2.2】图4.2.1(a)是同相比例运算电路， $R _ { 1 } = 1 0$ kΩ, $R _ { \\mathrm { F } } = 3 0 0 ~ \\mathrm { k } \\Omega$ ,开环电压放大倍数 $A _ { u 0 } = 1 0 ^ { 4 }$ 。(1)求闭环电压放大倍数 $A _ { \\mathfrak { a } \\mathfrak { c } } ; ( 2 )$ 如 $\\frac { \\mathrm { d } A } { A } = 1 0 \\%$ ,求 $\\frac { \\mathrm { d } A _ { t } } { A _ { t } }$ 9",
+        "bbox": [
+            115,
+            592,
+            919,
+            655
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【解】（1）",
+        "bbox": [
+            156,
+            667,
+            262,
+            688
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "img_path": "images/53c6b24fef034221cac8cd0ecdc5eb2f2cb7fb23921bbbcf27298e146592d086.jpg",
+        "text": "$$\nF = { \\frac { u _ { \\mathrm { F } } } { u _ { 0 } } } = { \\frac { R _ { 1 } } { { \\frac { D } { { R _ { 1 } } + R _ { \\mathrm { F } } } } } } = { \\frac { 1 0 } { 1 0 + 3 0 0 } } = 0 . 0 3\n$$",
+        "text_format": "latex",
+        "bbox": [
+            386,
+            659,
+            648,
+            700
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "img_path": "images/99c7da26998059579af10fb700f8a3111325f9987a6a13e4256f2011b165bc6a.jpg",
+        "text": "$$\nA _ { u t } = \\frac { A } { 1 + A F } = \\frac { 1 0 0 0 0 } { 1 + 1 0 0 0 0 \\times 0 . 0 3 } = 3 3 . 2\\tag{2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            384,
+            702,
+            678,
+            739
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "img_path": "images/60b27342b254bc26f92d0733328e68370c5b399bf7a1a0814cf226e0b49da653.jpg",
+        "text": "$$\n\\frac { \\mathrm { d } A _ { i } } { A _ { f } } = \\frac { 1 } { 1 + A F } \\cdot \\frac { \\mathrm { d } A } { A } = \\frac { 1 } { 3 0 1 } \\times 1 0 \\% = 0 . 0 3 3 \\%\n$$",
+        "text_format": "latex",
+        "bbox": [
+            356,
+            744,
+            675,
+            783
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "负反馈深度愈深，放大电路愈稳定。如果 $A F { \\gg } 1$ ,则根据式(4.2.5)得",
+        "bbox": [
+            154,
+            787,
+            756,
+            804
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f6c9b8df82fdfc808a61738bd943224bafa3f19088cce3cc38bca9b2446a21c3.jpg",
+        "text": "$$\nA _ { t } \\approx \\frac { 1 } { F }\\tag{4.2.8}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            480,
+            808,
+            549,
+            841
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "此式说明，在深度负反馈的情况下，闭环放大倍数仅与反馈电路的参数(如电阻和电容)有关，它们基本上不受外界因素变化的影响。这时放大电路的工作非常稳定。",
+        "bbox": [
+            114,
+            844,
+            912,
+            885
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "3. 改善波形失真",
+        "text_level": 2,
+        "bbox": [
+            152,
+            888,
+            307,
+            906
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "前面说过，由于工作点选择不合适，或者输入信号过大，都将引起信号波形的失真[图",
+        "bbox": [
+            152,
+            909,
+            914,
+            929
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "124",
+        "bbox": [
+            77,
+            65,
+            114,
+            80
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            121,
+            29,
+            201,
+            87
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "第4章 电子电路中的反馈",
+        "bbox": [
+            220,
+            64,
+            457,
+            80
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "4.2.7(a)]。但引人负反馈之后，可将输出端的失真信号反送到输入端，使净输入信号发生某种程度的失真，经过放大之后，即可使输出信号的失真得到一定程度的补偿。从本质上说，负反馈是利用失真了的波形来改善波形的失真，因此只能减小失真，不能完全消除失真[图4.2.7(b)]。",
+        "bbox": [
+            45,
+            102,
+            835,
+            190
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "由于反馈电路通常由电阻组成，故u和u是一样的失真波形。 $\\boldsymbol { u } _ { \\mathtt { F } }$ $\\scriptstyle { u _ { 0 } }$",
+        "bbox": [
+            87,
+            189,
+            621,
+            210
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/0168bb63184841de0ad565672299cdb0e5d43534064493c448cb57a52d1247e4.jpg",
+        "image_caption": [
+            "图4.2.7 利用负反馈改善波形失真"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            181,
+            223,
+            702,
+            464
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4. 展宽通频带",
+        "text_level": 2,
+        "bbox": [
+            90,
+            531,
+            223,
+            549
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "集成运算放大器电路都采用直接耦合，无耦合电容，故其低频特性良好；引入负反馈后，在高频段通频带又得到展宽，如图4.2.8所示。为什么负反馈能展宽通频带，可以这样来理解：在中频段，开环放大倍数|A较高，反馈信号也较高，因而使闭环放大倍数|A降低得较 $\\left| A _ { t } \\right|$ 多；而在高频段，A较低，反馈信号也较低，因而使|A降低得较少。这样，就将放大电路的 $\\left| A _ { t } \\right|$ 通频带展宽了。",
+        "bbox": [
+            52,
+            546,
+            842,
+            656
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "chart",
+        "img_path": "images/c99ce2058b70d1b693e8228dee0d6131aa6005741e0fcf8c93b2a389aaa4dd47.jpg",
+        "content": "",
+        "chart_caption": [
+            "图4.2.8 负反馈展宽通频带"
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            273,
+            665,
+            625,
+            845
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "5. 对放大电路输入电阻的影响",
+        "text_level": 2,
+        "bbox": [
+            95,
+            890,
+            366,
+            909
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "放大电路中引入负反馈后能使输入电阻增大还是减小，与串联反馈还是并联反馈 $r _ { \\mathrm { i } \\mathrm { f } }$",
+        "bbox": [
+            95,
+            904,
+            845,
+            931
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "4.2 放大电路中的负反馈",
+        "bbox": [
+            514,
+            59,
+            737,
+            77
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            754,
+            23,
+            831,
+            82
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "125",
+        "bbox": [
+            842,
+            57,
+            878,
+            74
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "有关。",
+        "bbox": [
+            121,
+            109,
+            179,
+            127
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "在图4.2.1和图4.2.3的串联反馈运算放大电路中，由于 $u _ { \\mathrm { r } }$ 与 $\\bar { u } _ { 1 }$ 反相串联，使输入信号电压的一部分被反馈电压抵消，所以信号源 $u _ { 1 }$ 供给的输入电流 $i _ { \\mathrm { I } }$ 减小了，这意味着输入电阻 $r _ { \\mathrm { i f } }$ 的增高。而在图4.2.2和图4.2.4的并联反馈运算放大电路中，信号源除供给 $i _ { \\mathrm { p } }$ 外，还要增加一个分量 $i _ { \\mathrm { F } }$ ,因此 $i _ { \\mathrm { I } }$ 增大了，这意味着输入电阻的减低。",
+        "bbox": [
+            121,
+            129,
+            915,
+            211
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "6. 对放大电路输出电阻的影响",
+        "text_level": 2,
+        "bbox": [
+            161,
+            215,
+            433,
+            231
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "放大电路中引入负反馈后能使输出电阻 $\\boldsymbol { r } _ { \\mathrm { o f } }$ 减低还是增高，与电压反馈还是电流反馈有关。",
+        "bbox": [
+            121,
+            236,
+            914,
+            277
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "电压反馈的放大电路具有稳定输出电压 $\\scriptstyle { u _ { 0 } }$ 的作用，即有恒压输出的特性。如以图4.2.1的电压反馈运算放大电路为例。当输入电压 $u _ { 1 }$ 为一定值，如果输出电压 $\\scriptstyle { u _ { 0 } }$ 由于负载电阻 $R _ { \\mathrm { 1 } }$ 的减小而减小时，则反馈电压 $u _ { \\mathrm { F } }$ 也随之减小，其结果使净输入电压 $\\boldsymbol { u } _ { \\mathrm { D } }$ 增大,于是输出电压就回升到接近原值。上述过程可表示如下：",
+        "bbox": [
+            119,
+            280,
+            915,
+            361
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ffaf22a3de07ca6926588fceb625af8ee2ea6e0efc750a10fa8f06558c8368d3.jpg",
+        "text": "$$\n\\begin{array} { r } { R _ { \\mathrm { 1 } } \\downarrow \\longrightarrow u _ { 0 } \\downarrow \\longrightarrow u _ { \\mathrm { f } } \\downarrow \\longrightarrow u _ { \\mathrm { D } } \\uparrow \\longrightarrow } \\\\ { u _ { 0 } \\uparrow \\longleftrightarrow } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            337,
+            363,
+            697,
+            410
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "具有恒压输出特性的放大电路的内阻很低，即其输出电阻很低。",
+        "bbox": [
+            159,
+            416,
+            712,
+            434
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "电流反馈的放大电路具有稳定输出电流 $i _ { 0 }$ 的作用，即有恒流输出的特性。如以图4.2.3的电流反馈电路为例。当输入电压u为一定值，如果输出电流i由于温度升高而增大时，则 $u _ { 1 }$ $i _ { 0 }$ 反馈电压u也随之增大，其结果使净输入电压u减小，于是输出电流就回落到接近原值。 $u _ { \\mathtt { F } }$ $\\boldsymbol { u } _ { \\mathrm { D } }$ 上述过程可表示如下：",
+        "bbox": [
+            119,
+            437,
+            914,
+            517
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0fddb00310de17e4abe33dab5083527d5ac7728df2170e85595ba500067eba67.jpg",
+        "text": "$$\n\\begin{array} { r } { \\frac { \\sqrt { \\hbar } } { 4 } \\mathbb { E }  \\{ \\begin{array} { l l } { \\longrightarrow i _ { 0 } \\uparrow \\longrightarrow u _ { \\mathrm { r } } \\uparrow \\longrightarrow u _ { \\mathrm { D } } \\downarrow \\longrightarrow } \\\\ { \\qquad i _ { 0 } \\downarrow \\longleftarrow } \\end{array}  } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            327,
+            520,
+            704,
+            567
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "具有恒流输出特性的放大电路的内阻很高，即其输出电阻较高。",
+        "bbox": [
+            159,
+            573,
+            707,
+            590
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "放大电路中引入负反馈后，输入电阻和输出电阻将发生变化。根据反馈类型的不同，对它们的影响也不同。上述四种负反馈类型对输入电阻r和输出电阻r。的影响见表4.2.1。 $r _ { \\mathrm { i } }$ $r _ { \\circ }$",
+        "bbox": [
+            119,
+            594,
+            910,
+            634
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/d62e1a978d05cda40b5b9e66489a7100aeebe25c87a1e4634cc6b609d9e4c564.jpg",
+        "table_caption": [
+            "表4.2.1四种负反馈类型对输入电阻 $r _ { i }$ 和输出电阻 $r _ { \\circ }$ 的影响"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td></td><td>串联电压</td><td>串联电流</td><td>并联电压</td><td>并联电流</td></tr><tr><td> $r _ { \\mathrm { j } }$ </td><td>增高</td><td>增高</td><td>减低</td><td>减低</td></tr><tr><td> $\\boldsymbol { r } _ { \\mathrm { { o } } }$ </td><td>减低</td><td>增高</td><td>减低</td><td>增高</td></tr></table>",
+        "bbox": [
+            121,
+            663,
+            907,
+            727
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "4.2.3 分立元器件放大电路中的负反馈",
+        "text_level": 2,
+        "bbox": [
+            159,
+            753,
+            573,
+            774
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "在分立元器件放大电路中也常引入负反馈，正、负反馈也是用瞬时极性法来判别的。图4.2.9(a)所示是分压式偏置放大电路,其发射极电阻 $R _ { \\tt E }$ 上无交流旁路电容;图4.2.9(b)所示是其交流通路，图中 $R _ { \\mathrm { L } } ^ { \\prime } = R _ { \\mathrm { C } } / / R _ { \\mathrm { L } } , R _ { \\mathrm { B } } = R _ { \\mathrm { B 1 } } / / R _ { \\mathrm { B 2 } \\circ } R _ { \\mathrm { E } }$ 是反馈电阻，它联系输出电路和输入电路。设在正弦输入电压 $u _ { \\mathrm { i } }$ 的正半周，基极交流电位的瞬时极性为 $\" \\textcircled { + } \"$ (这时 $\\boldsymbol { u } _ { \\mathrm { b e } }$ 也在正半周)，则集电极交流电位的瞬时极性为 $\" \\Theta \"$ (两者反相);因此输出电压 $\\boldsymbol { u } _ { \\boldsymbol { \\circ } }$ 的参考方向与其实际方向相反，它在负半周。此时电流 $i _ { \\mathrm { c } } ( \\approx i _ { \\mathrm { c } } )$ 的实际方向与图中的参考方向相同，流过 $R _ { \\tt E }$ 时， $R _ { \\tt E }$ 上端(发射极)交流电位的瞬时极性为 ${ } ^ { \\ddot { } } \\textcircled { + } { } ^ { \\ddot { } } , u _ { \\mathrm { e } } = R _ { \\Sigma } i _ { \\mathrm { e } }$ ,即为反馈电压 $\\scriptstyle { u _ { \\mathrm { f } } }$ ,也在正半周。根据图",
+        "bbox": [
+            115,
+            785,
+            910,
+            931
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "126",
+        "bbox": [
+            78,
+            68,
+            115,
+            83
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            129,
+            33,
+            200,
+            91
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "第4章 电子电路中的反馈",
+        "bbox": [
+            218,
+            67,
+            453,
+            84
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "上的参考方向可列出",
+        "bbox": [
+            48,
+            104,
+            231,
+            123
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/03458e83266f1a54ff12011d834c54205438bc9b7176bda1c5b2196c06ebd685.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            87,
+            155,
+            339,
+            313
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3eb34dcc871e6fa38fe20991e7406b8fa8220f7ddb599d5a5f0632a539f9aaf0.jpg",
+        "text": "$$\nu _ { \\mathrm { b e } } = u _ { \\mathrm { i } } - u _ { \\mathrm { f } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            394,
+            127,
+            485,
+            142
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/515515943c0d623508376248dea0ec0027620175e41490e9dcf6c623f660c43d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            359,
+            160,
+            556,
+            326
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/b8e2ea026b097eea138846a25f013b192a3db8ca5b2021237c99bd7d578afc4b.jpg",
+        "image_caption": [
+            "图4.2.9 发射极电阻无交流旁路电容的分压式偏置放大电路(a) 电路图;(b) 交流通路;(c) 直流通路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            584,
+            158,
+            791,
+            324
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "由于三者同相，可见净输入电压u减小了，即其有效值 $u _ { \\mathrm { b e } }$ $\\vec { \\boldsymbol { \\jmath } }$ $U _ { \\mathrm { b e } } < U _ { \\mathrm { i } }$ ，故为负反馈。或者说，反馈提高了发射极的交流电位，使净输入电压 $U _ { \\mathrm { b e } }$ 减小 ${ \\overline { { \\mathbf { J } } } } ^ { \\mathbb { O } }$ o",
+        "bbox": [
+            47,
+            387,
+            833,
+            432
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "因反馈电压uf与电流i成正比，故为电流反馈。u与u在输入端比较，两者串联，故为串 $u _ { \\ell }$ $i _ { e }$ $u _ { i }$ $u _ { i }$ 联反馈。",
+        "bbox": [
+            47,
+            431,
+            833,
+            475
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "因此，图4.2.9(a)所示是引入串联电流负反馈的电路。",
+        "bbox": [
+            87,
+            476,
+            554,
+            494
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "上述的是发射极电流的交流分量i流过电阻RE而产生的负反馈，称为交流负反馈。其 $i _ { e }$ $R _ { \\tt E }$ 实，直流分量IE流过RE也要产生负反馈，则称为直流负反馈。图4.2.9(c)所示是直流通路。 $I _ { \\tt E }$ $R _ { \\tt E }$ 在静态时，相应的直流分量为 $I _ { \\mathrm { E } } , I _ { \\mathrm { C } }$ 和 $U _ { \\mathtt { B E } }$ ,负反馈过程可表示如下：",
+        "bbox": [
+            47,
+            494,
+            835,
+            558
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ad47bfb502f86e25f692b74aea2fc9a25fa89b72e7b062380b9e2c1a070b8f21.jpg",
+        "text": "$$\n\\begin{array} { r }  \\begin{array} { r }  \\underline { { \\texttt { * } \\texttt { * } } } \\texttt { f l } _ { \\texttt { r a d } } ^ { \\texttt { * } } \\longrightarrow I _ { \\texttt { c } } \\uparrow \\longrightarrow R _ { \\texttt { c } } I _ { \\texttt { E } }  \\{ \\begin{array} { r l } & { \\longrightarrow I _ { \\texttt { B E } } \\texttt { * } \\longrightarrow I _ { \\texttt { B E } } \\texttt { * }  } \\\\ & { ~  I _ { \\texttt { c } } \\} \\longleftarrow I _ { \\texttt { B } } \\texttt { * } \\longleftrightarrow  \\begin{array} { r l } & { } \\end{array}  } \\end{array} \\end{array} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            243,
+            558,
+            645,
+            606
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "即当温度升高使 $I _ { \\mathsf { c } }$ 和 $I _ { \\mathrm { E } }$ 增大时，反映为 $R _ { \\tt E } I _ { \\tt E }$ 的增大，而后反馈到输入电路与基极电位 $V _ { \\mathrm { ~ B ~ } }$ (为RB1和RB2的分压电路所固定)比较，使净输入电压UBE减小，从而IB和IC随着减小，并趋 $R _ { \\mathrm { B l } }$ $R _ { \\mathrm { B } 2 }$ $U _ { \\mathtt { B E } }$ $I _ { \\mathrm { B } }$ $I _ { \\mathrm { c } }$ 于基本不变。这种直流负反馈的作用是稳定静态工作点。至于交流负反馈的作用，与4.2.2节所说的基本相同，即改善了放大电路的工作性能。",
+        "bbox": [
+            48,
+            608,
+            836,
+            694
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "如果发射极电阻RE上接有交流旁路电容，如图2.4.1(a)所示，由于旁路电容CE的电容 $R _ { \\tt E }$ $C _ { \\mathtt { E } }$ 量较大，对交流信号频率的容抗很小，对交流分量可视为短路，因此就不存在交流负反馈，只有上述的直流负反馈。通常在放大电路中，直流反馈和交流反馈往往同时存在。",
+        "bbox": [
+            48,
+            693,
+            836,
+            757
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【例4.2.3】在图4.2.10所示的两级分立元器件放大电路中，(1)哪些是直流负反馈？(2)哪些是交流负反馈？并说明其类型；(3)如果R不是接在T2的集电极，而是接在C2与 $R _ { \\mathtt { F } }$ $\\mathrm { T } _ { 2 }$ $C _ { 2 }$ $R _ { \\mathrm { L } }$ 之间，两者有何不同？（4)如果R的另一端不是接在T的发射极，而是接在它的基极，有 $R _ { \\mathtt { F } }$ $\\mathrm { T } _ { 1 }$ 何不同，是否会变为正反馈？",
+        "bbox": [
+            48,
+            757,
+            838,
+            844
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【解】（1）在图4.2.10中，RE1上有两种直流负反馈：一是由本级电流IE1产生的；二是 $R _ { \\tt E 1 }$ $I _ { \\tt E 1 }$ 由后级集电极直流电压U经R{和RF分压而产生的。此外，RF上有本级电流I产生的直 $U _ { \\alpha }$ $R _ { \\bar { \\varepsilon } }$ $\\underline { { R _ { \\mathtt { E } \\mathtt { i } } } }$ $R _ { \\mathbb { E } }$ $I _ { \\approx }$ 流负反馈；因R被CE2旁路，故无交流负反馈。 $R _ { ☉ }$ $C _ { \\mathrm { E } }$",
+        "bbox": [
+            52,
+            843,
+            840,
+            908
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(2) $R _ { \\mathrm { E 1 } }$ 上有两种交流负反馈：一是由本级交流分量 $i _ { \\mathrm { e l } }$ 产生的串联电流负反馈(与图",
+        "bbox": [
+            92,
+            906,
+            838,
+            929
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "提示：  \n①对NPN型管而言：设基极交流电位的瞬时极性为正，若反馈降低了基极或提高了发射极的交流电位(即减小 $U _ { \\bf k } )$ ，则为负反馈；反之，若反馈提高了基极或降低了发射极的交流电位(即增大$v _ { \\mathrm { { b e } } } )$ ,则为正反馈。",
+        "bbox": [
+            838,
+            398,
+            924,
+            738
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "4.2放大电路中的负反馈",
+        "bbox": [
+            515,
+            59,
+            737,
+            76
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            756,
+            24,
+            828,
+            82
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "127",
+        "bbox": [
+            843,
+            58,
+            878,
+            73
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/afe44ecf5195245809f12280bcb3a61908ee9222a92c14fa778bea150baa8816.jpg",
+        "image_caption": [
+            "图 4.2.10例4.2.3 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            304,
+            114,
+            746,
+            263
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4.2.9相同)；二是由后级集电极交流电压(即输出电压 $u _ { \\circ } )$ 经 $R _ { F }$ 和 $R _ { \\mathtt { E } 1 }$ 分压而产生的串联电压负反馈。关于第二种负反馈，今分析如下。",
+        "bbox": [
+            124,
+            304,
+            922,
+            343
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "设在输入电压 $u _ { \\mathrm { i } }$ 的正半周，晶体管 $\\mathrm { { T } } _ { 1 }$ 和 $\\mathrm { T } _ { 2 }$ 各极交流电位的瞬时极性如图中所示，即",
+        "bbox": [
+            164,
+            347,
+            897,
+            365
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7cd0e1f0f8a8a0689f2da89866735420799c774474b44ac82c7cc3256c9fb932.jpg",
+        "text": "$$\n\\mathbf { B } _ { 1 } ( \\oplus ) { \\longrightarrow } \\mathbf { C } _ { 1 } ( \\oplus ) { \\longrightarrow } \\mathbf { B } _ { 2 } ( \\ominus ) { \\longrightarrow } \\mathbf { C } _ { 2 } ( \\oplus ) { \\longrightarrow } \\mathbf { E } _ { 1 } ( \\oplus )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            275,
+            367,
+            768,
+            386
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "可见反馈提高了 $\\mathbf { E } _ { 1 }$ 的电位，使 $\\boldsymbol { u } _ { \\mathrm { b e l } }$ 减小，故为负反馈。",
+        "bbox": [
+            124,
+            388,
+            591,
+            407
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "反馈电压 $u _ { t } = { \\frac { R _ { \\mathrm { E 1 } } } { R _ { \\mathrm { F } } + R _ { \\mathrm { E 1 } } } } u _ { \\circ }$ ,取自输出电压，故为电压反馈； $\\scriptstyle { u _ { t } }$ 与 $u _ { i }$ 在输入端以电压的形式作比较， $u _ { \\mathrm { b e l } } = u _ { \\mathrm { i } } - u _ { \\mathrm { i } }$ ,故为串联反馈。",
+        "bbox": [
+            126,
+            412,
+            921,
+            472
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(3) 如果将 $R _ { F }$ 的一端改接在电容器 $C _ { z }$ 与负载电阻 $R _ { \\mathrm { t } }$ 之间，则因 $\\boldsymbol { u } _ { \\flat }$ 中无直流分量， $R _ { \\tt E 1 }$ 上就不存在由 $R _ { \\mathtt { F } } , R _ { \\mathtt { E } 1 }$ 反馈电路产生的直流负反馈。",
+        "bbox": [
+            127,
+            474,
+            919,
+            514
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(4) 如果将 $R _ { \\mathtt { F } }$ 的另一端改接在 $\\mathrm { T } _ { 1 }$ 的基极 $\\mathtt { B } _ { 1 }$ ,则反馈提高了 $\\mathrm { B } _ { 1 }$ 的电位，使 $\\boldsymbol { u } _ { \\mathrm { b e l } }$ 增大，变成正反馈了①。",
+        "bbox": [
+            126,
+            517,
+            922,
+            557
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "text_level": 2,
+        "bbox": [
+            126,
+            581,
+            255,
+            599
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4.2.1如果需要实现下列要求，在交流放大电路中应引人哪种类型的负反馈？",
+        "bbox": [
+            124,
+            602,
+            709,
+            618
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(1) 要求输出电压 $\\scriptstyle { u _ { 0 } }$ 基本稳定，并能提高输入电阻。",
+        "bbox": [
+            179,
+            621,
+            574,
+            638
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(2) 要求输出电流 $i _ { \\circ }$ 基本稳定，并能减小输入电阻。",
+        "bbox": [
+            181,
+            642,
+            571,
+            657
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(3) 要求输出电流 $i _ { 0 }$ 基本稳定，并能提高输入电阻。",
+        "bbox": [
+            181,
+            659,
+            569,
+            676
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4.2.2在上题(1)中，是否能同时提高输出电阻？",
+        "bbox": [
+            124,
+            680,
+            497,
+            695
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4.2.3如果输入信号本身已是一个失真的正弦量，试问引入负反馈后能否改善失真，为什么？",
+        "bbox": [
+            124,
+            699,
+            788,
+            714
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4.2.4 什么是深度反馈？怎样理解“负反馈愈深,放大倍数降低得愈多，但电路工作愈稳定”？",
+        "bbox": [
+            124,
+            718,
+            823,
+            734
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4.2.5 在负反馈放大电路中，如果反馈系数|F|发生变化，闭环电压放大倍数能否保持稳定?",
+        "bbox": [
+            124,
+            738,
+            816,
+            753
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4.2.6对分压式偏置放大电路(图2.4.1)做实验时，在接人旁路电容 $C _ { \\ E }$ 和除去 $C _ { \\mathrm { { E } } }$ 的两种情况下，用示波器观察输出电压波形在失真和幅度上有何不同，为什么？",
+        "bbox": [
+            124,
+            756,
+            919,
+            791
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "128",
+        "bbox": [
+            80,
+            65,
+            115,
+            80
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            124,
+            30,
+            203,
+            87
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "第4章 电子电路中的反馈",
+        "bbox": [
+            221,
+            63,
+            458,
+            79
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【第4章新形态资源二维码及Abook数字资源访问地址】",
+        "text_level": 1,
+        "bbox": [
+            89,
+            120,
+            794,
+            146
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "一、数字资源二维码",
+        "text_level": 2,
+        "bbox": [
+            87,
+            179,
+            270,
+            196
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/ea300cb03b1e16ece6a32cf72b4342cb1a3f3c35e3a51285c5c1f668feb1b6d2.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第4章思维导图"
+        ],
+        "bbox": [
+            92,
+            212,
+            223,
+            316
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/7eb0c66a28a3418c8949386ac31037fe512bd500ee6eb460daf200e7fa8b7893.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第4章教学建议"
+        ],
+        "bbox": [
+            278,
+            212,
+            410,
+            315
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/b4ecde362d70101121969a30b2e900f119ae45696cb145bf50f837fcd5d9e08f.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第4章本章总结"
+        ],
+        "bbox": [
+            467,
+            204,
+            600,
+            313
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/6d81121bd9940062c26f5249b9bfda7f17f5bde7e199c86ee81cb07f96f144c7.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第4章典型例题解析"
+        ],
+        "bbox": [
+            655,
+            209,
+            786,
+            310
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/9d92424b5db7b0f17c1a5676a04b693733c962028d67e75d3191e0abb7095710.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第4章重点难点视频"
+        ],
+        "bbox": [
+            184,
+            357,
+            317,
+            460
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/a9f874da3b45ecabf1cc3dbd8682e876ab42342c05a75b5df22f568526025bcf.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第4童拓展阅读1"
+        ],
+        "bbox": [
+            374,
+            356,
+            507,
+            460
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/c825b28fc0e5dba1ebe8fe2c95659a88f9888583699d9793fed526698b8be473.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第4章拓展阅读2"
+        ],
+        "bbox": [
+            563,
+            356,
+            692,
+            457
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "二、Abook数字资源访问地址及资源列表",
+        "text_level": 2,
+        "bbox": [
+            89,
+            531,
+            452,
+            549
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "地址:https:/abooks.hep.com.cn/61931",
+        "bbox": [
+            89,
+            563,
+            423,
+            581
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "1. 第4章 思维导图  \n2. 第4章 教学建议  \n3. 第4章 电子课件(PPT)  \n4.第4章 本章总结  \n5.第4章 典型例题解析  \n6.第4章 重点难点视频  \n7.第4章 拓展阅读1  \n8.第4章 拓展阅读2",
+        "bbox": [
+            87,
+            589,
+            332,
+            759
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "【第4章新形态资源二维码及Abook数字资源访问地址】",
+        "bbox": [
+            250,
+            59,
+            737,
+            78
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            756,
+            24,
+            835,
+            83
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "129",
+        "bbox": [
+            845,
+            59,
+            882,
+            74
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "习是 题",
+        "text_level": 2,
+        "bbox": [
+            472,
+            121,
+            588,
+            142
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "A选择题",
+        "text_level": 2,
+        "bbox": [
+            458,
+            174,
+            601,
+            193
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "4.1.1 在图 4.01 所示电路中,引人了何种反馈？（）(1)正反馈 (2)负反馈 (3) 无反馈",
+        "bbox": [
+            131,
+            206,
+            729,
+            243
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "4.1.2在图4.02所示电路中，设 $u _ { 1 }$ 和 $u _ { 0 }$ 均为直流电压,试问引人了何种直流反馈?()(1) 正反馈 (2) 负反馈 (3) 无反馈",
+        "bbox": [
+            131,
+            246,
+            815,
+            281
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "4.1.3在图4.02所示电路中，设输入电压和输出电压为正弦交流分量，且 $R _ { 1 } > > X _ { c }$ ，试问引入了何种交流反馈？（）(1)正反馈 (2)负反馈 (3) 无反馈",
+        "bbox": [
+            131,
+            284,
+            931,
+            341
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/520026ece1a0007106923b68e532fbd28a9fa7351d694fcce3b644b48e6c8872.jpg",
+        "image_caption": [
+            "图 4.01 习题4.1.1 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            260,
+            369,
+            507,
+            481
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/d95f5adedd293c387ecf46fa6cdfb0dc361c579ce084177c6426dc9847fef2ef.jpg",
+        "image_caption": [
+            "图 4.02 习题4.1.2 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            586,
+            355,
+            801,
+            482
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "4.2.1在图 4.03 所示电路中，反馈电阻 $R _ { \\bar { r } }$ 引人的是()。(1) 并联电流负反馈 (2) 串联电压负反馈 (3) 并联电压负反馈",
+        "bbox": [
+            129,
+            529,
+            794,
+            565
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "4.2.2 在图 4.04 所示电路中：当 $u _ { 1 } { > } 0$ 时，对运算放大器电路， $R _ { \\xi }$ 引入的是();对晶体管电路， $R _ { \\mathrm { E } }$ 引人的是()。$R _ { \\bar { \\varepsilon } } \\colon ( 1 )$ 串联电压负反馈 (2) 串联电流负反馈 (3) 并联电压负反馈$R _ { \\mathrm { E } } \\colon ( 1 )$ 串联电压负反馈 (2) 串联电流负反馈 (3) 并联电流负反馈",
+        "bbox": [
+            129,
+            568,
+            929,
+            644
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/9ecc38aefe010780aea444ac6749f77a441a0a7395a8d933483a55a81b7b0b26.jpg",
+        "image_caption": [
+            "图 4.03 习题 4.2.1 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            198,
+            695,
+            557,
+            813
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/10bdcc2537f2a46426ac08659203808ed4b882f783d0ee1fcf94ca087688f0a9.jpg",
+        "image_caption": [
+            "图 4.04 习题 4.2.2 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            636,
+            645,
+            858,
+            815
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "4.2.3某测量放大电路，要求输入电阻高，输出电流稳定，应引入()。(1) 并联电流负反馈 (2) 串联电流负反馈 (3) 串联电压负反馈",
+        "bbox": [
+            127,
+            847,
+            791,
+            884
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "4.2.4希望提高放大器的输入电阻和带负载能力,应引入()。(1) 并联电压负反馈 (2) 串联电压负反馈 (3) 串联电流负反馈",
+        "bbox": [
+            127,
+            887,
+            791,
+            925
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "130",
+        "bbox": [
+            87,
+            61,
+            124,
+            77
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            131,
+            27,
+            211,
+            84
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "第4章 电子电路中的反馈",
+        "bbox": [
+            228,
+            59,
+            465,
+            77
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "4.2.5 某反馈放大器的方框图如图4.05所示，其总放大倍数为((1) 10 (2) 20 (3) 100",
+        "bbox": [
+            40,
+            108,
+            600,
+            142
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/6d92ef26c078940912dcd1b9a8d134e0f7a2b9b4501513587c1320ea84b03698.jpg",
+        "image_caption": [
+            "图 4.05习题4.2.5的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            208,
+            159,
+            658,
+            222
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "B基本题",
+        "text_level": 2,
+        "bbox": [
+            363,
+            269,
+            504,
+            287
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "4.2.6试判别图4.06(a)和(b)两个两级放大电路中引人了何种类型的交流反馈。",
+        "bbox": [
+            38,
+            303,
+            645,
+            319
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/40906de94580c15e2300d93edc018d82b1645f3534e812fbab7469a3717012cc.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            45,
+            367,
+            401,
+            491
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/0ba53420a9edaabe91563d75ca6dc0c28b0f264a26461e247163ebf81f72c947.jpg",
+        "image_caption": [
+            "(b)",
+            "图4.06习题4.2.6的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            463,
+            336,
+            813,
+            504
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "4.2.7有一负反馈放大电路，已知 $A = 3 0 0 , F = 0 . 0 1 { \\mathrm { ~ } } _ { \\circ }$ 试问：(1) 闭环电压放大倍数 $A _ { t }$ 为多少?(2)如果A发生±20%的变化，则 $A _ { i }$ 的相对变化为多少？",
+        "bbox": [
+            38,
+            563,
+            825,
+            599
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "4.2.8有一同相比例运算电路，如图4.2.1所示。已知 $A _ { u \\circ } = 1 ~ 0 0 0 , F = + 0 . 0 4 9 ,$ 如果输出电压 $u _ { 0 } = 2 ~ \\mathrm { V }$ ,试计算输人电压 $u _ { 1 }$ 、反馈电压 $u _ { \\tilde { r } }$ 和净输入电压 $\\boldsymbol { u } _ { \\mathrm { D } }$",
+        "bbox": [
+            38,
+            601,
+            823,
+            637
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "4.2.9在图 4.2.1 的同相比例运算放大电路中， $R _ { \\mathrm { r } } = 1 0 0 ~ \\mathrm { k } \\Omega , R _ { \\mathrm { 1 } } = 1 0 ~ \\mathrm { k } \\Omega$ ,开环差模电压放大倍数 $A _ { \\mathfrak { u o } }$ 和差模输入电阻均近于无穷大，输出最大电压为 $r _ { \\mathrm { i d } }$ $\\pm 1 3 \\mathrm { ~ V ~ } _ { \\circ }$ 试问：(1)电压放大倍数 $A _ { u \\ell }$ 和反馈系数F各为多少？(2)当 $u _ { 1 } = 1 \\mathrm { ~ V ~ }$ 时，u₀为多少伏？（3）若在 ${ \\boldsymbol { \\mu } } _ { 0 }$ $R _ { 1 }$ 开路 ${ \\bf \\nabla } \\cdot { \\cal R } _ { 1 }$ 短路 ${ \\mathcal { R } } _ { \\mathtt { F } }$ 开路和 $R _ { \\mathrm { F } }$ 短路这四种情况下，输出电压分别变为多少？",
+        "bbox": [
+            38,
+            639,
+            825,
+            714
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "4.2.10已知一个串联电压负反馈放大电路的电压放大倍数 $A _ { u } = 2 0$ ，当其基本放大电路的电压放大倍数$A _ { \\mathfrak { u o } }$ 相对变化 $\\overline { { \\boldsymbol { \\jmath } } } + 1 0 \\% , \\boldsymbol { A } _ { u \\mathrm { f } }$ 的相对变化应小于+0.1%，试问F和 $A _ { u 0 }$ 各为多少?",
+        "bbox": [
+            38,
+            717,
+            825,
+            753
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "4.2.11 试分析射极输出器（图2.6.1)中引人了何种类型的负反馈。为什么说它负反馈很深？",
+        "bbox": [
+            38,
+            756,
+            732,
+            771
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "4.2.12 为了实现下述要求，在图4.07中应引入何种类型的负反馈？反馈电阻R应从何处引至何处？ $R _ { \\mathrm { F } }$ (1)减小输入电阻，增大输出电阻；(2)稳定输出电压，此时输入电阻是否增大？(3)稳定输出电流，并减小输入电阻。",
+        "bbox": [
+            38,
+            775,
+            825,
+            831
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "4.2.13 试画出一种引入并联电压负反馈的单级晶体管放大电路。",
+        "bbox": [
+            36,
+            834,
+            531,
+            850
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "4.2.14 当保持收音机收听的音量不变，能否在收音机的放大电路中引入负反馈来减小外部干扰信号的影响？负反馈能不能抑制放大电路内部出现的干扰信号？",
+        "bbox": [
+            35,
+            852,
+            825,
+            889
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "习题",
+        "bbox": [
+            692,
+            64,
+            731,
+            79
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            749,
+            29,
+            826,
+            86
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "131",
+        "bbox": [
+            836,
+            64,
+            872,
+            79
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/cfe8d46ba99adfd25b6e0622e1cce58e9592c58670f21a11e90c2bc016bfc5ee.jpg",
+        "image_caption": [
+            "图 4.07 习题4.2.12 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            284,
+            114,
+            773,
+            303
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "132",
+        "bbox": [
+            89,
+            64,
+            126,
+            80
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            132,
+            29,
+            211,
+            87
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "第4章电子电路中的反馈",
+        "bbox": [
+            228,
+            61,
+            465,
+            80
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/dec92c4112aeb331160fe969d01ba8e89f41903b9d49112d647bb093fda932bb.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            52,
+            7,
+            389,
+            181
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "在工农业生产和科学实验中，主要采用交流电，但是在某些场合，例如电解、电镀、蓄电池的充电、直流电动机等，都需要用直流电源供电。此外，在电子线路和自动控制装置中还需要用电压非常稳定的直流电源。为了得到直流电，除了用直流发电机外，目前广泛采用各种半导体直流电源。",
+        "bbox": [
+            62,
+            265,
+            816,
+            351
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "图5.1所示是半导体直流电源的原理方框图，它表示把交流电变换为直流电的过程。图中各环节的功能如下。",
+        "bbox": [
+            62,
+            349,
+            816,
+            394
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/e258bb707812856c3475f9612c201f7628c284b1e78757e14f902874184f576c.jpg",
+        "image_caption": [
+            "图 5.1 半导体直流电源的原理方框图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            164,
+            403,
+            717,
+            551
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(1)整流变压器：将交流电源电压变换为符合整流需要的电压。",
+        "bbox": [
+            105,
+            589,
+            650,
+            609
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(2)整流电路：将交流电压变换为单向脉动电压。其中的整流元件(二极管或晶闸管)所以能整流，是因为它们都具有单向导电的共同特性。",
+        "bbox": [
+            65,
+            607,
+            818,
+            652
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(3)滤波器：减小整流电压的脉动程度，以适合负载的需要。",
+        "bbox": [
+            105,
+            652,
+            620,
+            671
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(4)稳压环节：在交流电源电压波动或负载变动时，使直流输出电压稳定。在对直流电压的稳定程度要求较低的电路中，稳压环节也可以不要。",
+        "bbox": [
+            63,
+            671,
+            830,
+            714
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "在这一章里，先讨论整流电路，再介绍滤波电路，最后再分析直流稳压电路。",
+        "bbox": [
+            105,
+            714,
+            749,
+            737
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "5.1整流电路",
+        "text_level": 2,
+        "bbox": [
+            332,
+            777,
+            554,
+            801
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "5.1.1 单相半波整流电路",
+        "text_level": 2,
+        "bbox": [
+            90,
+            834,
+            354,
+            856
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "图5.1.1所示是单相半波整流电路。它是最简单的整流电路，由整流变压器 $\\mathrm { T r } ,$ 整流元件D(二极管)及负载电阻R组成。设整流变压器二次侧的电压为 $R _ { \\mathrm { L } }$",
+        "bbox": [
+            52,
+            863,
+            840,
+            910
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/9c679a5007bbb5dc749c2a9040ab7e77ef0adb98ea45babce54f5d4c60c61965.jpg",
+        "text": "$$\nu = \\sqrt { 2 } \\ : U \\sin \\ : \\omega t\n$$",
+        "text_format": "latex",
+        "bbox": [
+            384,
+            910,
+            509,
+            931
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "第5章 直流稳压电源",
+        "bbox": [
+            519,
+            135,
+            831,
+            162
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "其波形如图 5.1.2(a)所示。",
+        "bbox": [
+            127,
+            105,
+            366,
+            123
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/a0874a188e2516f42b35005c0ef4aa443d068cb0b1813a24ac1e44eaf384176d.jpg",
+        "image_caption": [
+            "图 5.1.1 单相半波整流电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            159,
+            237,
+            468,
+            363
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/06797f904cfd28e5bf588bf577ff6b48c578e3ef60383eb5ec04e3c3f0910dd4.jpg",
+        "image_caption": [
+            "图5.1.2 单相半波整流电路的电压与电流的波形"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            521,
+            133,
+            887,
+            367
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "由于二极管D具有单向导电性，只当它的阳极电位高于阴极电位时才能导通。在变压器二次电压u的正半周时，其极性为上正下负(图5.1.1)，即a点的电位高于b点，二极管因承受正向电压而导通。这时负载电阻R上的电压为u。，通过的电流为io。在电压u的负半 $R _ { \\mathrm { L } }$ $u _ { 0 }$ $i _ { 0 } { \\mathrm { ~ , ~ } }$ 周时，a点的电位低于b点，二极管因承受反向电压而截止，负载电阻R上没有电压。因此， $R _ { \\mathrm { L } }$ 在负载电阻R上得到的是半波整流电压u。。在导通时，二极管的正向压降很小，可以忽略 $R _ { \\mathrm { L } }$ $u _ { 0 }$ 不计。因此，可以认为u的这半个波和u的正半波是相同的(图5.1.2)。 $\\scriptstyle { u _ { 0 } }$",
+        "bbox": [
+            121,
+            411,
+            917,
+            536
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "负载上得到的整流电压虽然是单方向的(极性一定)，但其大小是变化的。这种所谓单向脉动电压，常用一个周期的平均值来说明它的大小。单相半波整流电压的平均值为",
+        "bbox": [
+            119,
+            536,
+            915,
+            579
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/05774b0da48fa0d6d4e2ea0fd2dd0567a49e5e364b0096471f1feaf3431d2107.jpg",
+        "text": "$$\nU _ { 0 } = { \\frac { 1 } { 2 \\pi } } \\int _ { 0 } ^ { \\pi } { \\sqrt { 2 } } U \\mathrm { s i n } \\ \\omega t \\mathrm { d } \\left( \\omega t \\right) = { \\frac { \\sqrt { 2 } } { \\pi } } U = 0 . 4 5 U\\tag{5.1.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            339,
+            580,
+            697,
+            617
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "式(5.1.1)表示单相半波整流电压平均值与交流电压有效值之间的关系。由此得出整流电流的平均值",
+        "bbox": [
+            117,
+            618,
+            912,
+            656
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/bac1e9f3ab4b4a48006f2d46131eb273642bc139d48cf41e2786963f4302350d.jpg",
+        "text": "$$\nI _ { 0 } = \\frac { U _ { 0 } } { R _ { \\mathrm { L } } } = 0 . 4 5 \\frac { U } { R _ { \\mathrm { L } } }\\tag{5.1.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            442,
+            659,
+            586,
+            697
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "除根据负载所需要的直流电压(即整流电压 $U _ { \\circ } )$ 和直流电流(即 $I _ { \\mathrm { o } } )$ 选择整流元件外，还要考虑整流元件截止时所承受的最高反向电压UBM。显然，在单相半波整流电路中，二极 $U _ { \\scriptscriptstyle \\mathrm { R M } }$ 管不导通时承受的最高反向电压就是变压器二次交流电压u的最大值U，即 $U _ { \\infty }$",
+        "bbox": [
+            115,
+            697,
+            910,
+            759
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/02c43b658f43fe7a5772afb9b8097dbe306918c1a1335300f10e12172f5cc55c.jpg",
+        "text": "$$\nU _ { \\mathrm { R M } } = U _ { \\mathrm { \\oplus } } = \\sqrt { 2 } U\\tag{5.1.3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            763,
+            581,
+            782
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "这样，根据 $U _ { 0 } , I _ { 0 }$ 和 $U _ { \\mathrm { R M } }$ 就可以选择合适的整流元件。",
+        "bbox": [
+            156,
+            782,
+            615,
+            802
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【例5.1.1】有一单相半波整流电路，如图5.1.1所示。已知负载电阻 $R _ { \\mathrm { L } } = 7 5 0 \\Omega$ ,变压器二次电压 $U = 2 0 \\mathrm { ~ V ~ }$ ,试求 $U _ { 0 } , I _ { 0 }$ 及 $U _ { \\mathrm { R M } }$ ,并选用二极管。",
+        "bbox": [
+            115,
+            803,
+            907,
+            844
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【解】",
+        "bbox": [
+            154,
+            843,
+            205,
+            860
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/887be7b26b817462556a90b0066444fbdd5fbb12492390de244b547f32326032.jpg",
+        "text": "$$\nU _ { \\mathrm { o } } = { \\displaystyle \\frac { U _ { \\mathrm { o } } } { R _ { \\mathrm { L } } } } = { \\displaystyle \\frac { 9 } { 7 5 0 } } ~ \\mathrm { A } = 0 . 4 5 { \\times } 2 0 ~ \\mathrm { V } = 9 ~ \\mathrm { V } \n$$",
+        "text_format": "latex",
+        "bbox": [
+            366,
+            866,
+            652,
+            928
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "134",
+        "bbox": [
+            84,
+            63,
+            121,
+            78
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            129,
+            28,
+            206,
+            86
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "第5章 直流稳压电源",
+        "bbox": [
+            225,
+            61,
+            423,
+            79
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b2b1ea39a9f25a0d76e5d6f0edac381d0405e056e1976c19e6f656f3a7559704.jpg",
+        "text": "$$\nU _ { \\scriptscriptstyle \\mathrm { R M } } = \\sqrt { 2 } U = \\sqrt { 2 } \\times 2 0 ~ \\mathrm { V } = 2 8 . 2 ~ \\mathrm { V }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            312,
+            109,
+            573,
+            128
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "查附录B,二极管选用2AP4(16mA,50V)。为了使用安全，二极管的反向工作峰值电压要选得比 $U _ { \\mathrm { R M } }$ 大一倍左右。",
+        "bbox": [
+            47,
+            131,
+            835,
+            173
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "5.1.2 单相桥式整流电路",
+        "text_level": 2,
+        "bbox": [
+            85,
+            184,
+            351,
+            205
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "单相半波整流的缺点是只利用了电源的半个周期，同时整流电压的脉动较大。为了克服这些缺点，常采用全波整流电路，其中最常用的是单相桥式整流电路。它是由四个二极管接成电桥的形式构成的，如图5.1.3(a)所示，图5.1.3(b)是其简化画法。下面先来分析它的工作情况。",
+        "bbox": [
+            47,
+            216,
+            835,
+            280
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/3fa4a9a6806bdfbd53962172092724be2d4eace866d51e6b2d546e31c6f02418.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            166,
+            296,
+            435,
+            401
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/0b4e6611eb3b6c015ec202cf003fdce64a279ac4d0b6b567c0bbbc4c11f500fa.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            443,
+            300,
+            507,
+            394
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/a31745b95f57f30bba30d90f3e7f62ac934a08897600778b95589fc46d140b3c.jpg",
+        "image_caption": [
+            "(b)",
+            "图5.1.3 单相桥式整流电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            510,
+            290,
+            714,
+            397
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "在变压器二次电压u的正半周时，其极性为上正下负(图5.1.3)，即a点的电位高于b",
+        "bbox": [
+            85,
+            460,
+            835,
+            479
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "点，二极管 $\\mathrm { D } _ { 1 }$ 和 $\\mathrm { D } _ { 3 }$ 导通， $\\mathrm { D } _ { 2 }$ 和 $\\mathrm { { D _ { 4 } } }$ 截止，电流 $i _ { 1 }$ 的通路是 $\\mathrm { a { \\longrightarrow } D } _ { 1 } { \\longrightarrow } R _ { 1 } { \\longrightarrow } \\mathrm { D } _ { 3 } { \\longrightarrow } \\mathrm { b } _ { \\circ }$ 这时，负载电阻$R _ { \\mathrm { L } }$ 上得到一个半波电压，如图5.1.4(b)中的 $0 \\sim$ π段所示。",
+        "bbox": [
+            48,
+            483,
+            465,
+            565
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/3d6a82ea3f0ad8e9fd8977d487f400ea2c5c5c20842bb4b1d9569079173660af.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            510,
+            491,
+            806,
+            602
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "在电压u的负半周时，变压器二次侧的极性为上负下正，即b点的电位高于a点。因此，$\\mathrm { D } _ { 1 }$ 和 $\\mathrm { D } _ { 3 }$ 截止， $\\mathrm { D } _ { 2 }$ 和 $\\mathrm { { D _ { 4 } } }$ 导通，电流 $i _ { 2 }$ 的通路是$\\mathrm { b {  } D } _ { 2 } {  } R _ { 1 } {  } \\mathrm { D } _ { 4 } {  } a _ { \\circ }$ 同样，在负载电阻上得到一个半波电压，如图5.1.4(b)中的 $\\pi \\sim 2 \\pi$ 段所示。",
+        "bbox": [
+            47,
+            568,
+            465,
+            693
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "显然，全波整流电路的整流电压的平均值 $U _ { 0 }$ 比半波整流时增加了一倍，即",
+        "bbox": [
+            48,
+            695,
+            465,
+            734
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/b5a5e9fbc1afadb855c98480ab4a343f2eaf13994dbf641d58f5495fc7cd51a9.jpg",
+        "image_caption": [
+            "(a)",
+            "图 5.1.4 单相桥式整流电路的电压与电流的波形"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            485,
+            619,
+            808,
+            717
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/454517a775086f7d51324a9839c3e5c263ee1809e97879a16b3e813bacfef3d6.jpg",
+        "text": "$$\nU _ { 0 } = 2 \\times 0 . 4 5 U = 0 . 9 U\\tag{5.1.4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            171,
+            738,
+            347,
+            756
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "负载电阻中的直流电流当然也增加了一倍,即",
+        "bbox": [
+            48,
+            759,
+            465,
+            800
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/50608b96c8f9dc2d0047e8e5ea92fcfe47b7265846a44e375fcf0f8ae18aec4d.jpg",
+        "text": "$$\nI _ { 0 } = { \\frac { U _ { 0 } } { R _ { \\mathrm { L } } } } = 0 . 9 ~ { \\frac { U } { R _ { \\mathrm { L } } } }\\tag{5.1.5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            374,
+            803,
+            509,
+            843
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "每两个二极管串联导电半周，因此，每个二极管中流过的平均电流只有负载电流的一半，即",
+        "bbox": [
+            47,
+            846,
+            821,
+            866
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a87b75425bdcf02e21b99c08208773b29463d96d6a09e5919973be983fb1cee3.jpg",
+        "text": "$$\nT _ { \\mathrm { { D } } } = \\frac { 1 } { 2 } I _ { \\mathrm { { 0 } } } = 0 . 4 5 \\frac { U } { R _ { \\mathrm { { L } } } }\\tag{5.1.6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            364,
+            869,
+            521,
+            907
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "至于二极管截止时所承受的最高反向电压，从图5.1.3可以看出。当 $\\mathrm { D } _ { 1 }$ 和 $\\mathrm { D } _ { 3 }$ 导通时，",
+        "bbox": [
+            87,
+            910,
+            833,
+            931
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "5.1 整流电路",
+        "bbox": [
+            631,
+            61,
+            757,
+            78
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            757,
+            29,
+            825,
+            85
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "135",
+        "bbox": [
+            845,
+            61,
+            882,
+            78
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "如果忽略二极管的正向压降，截止管D₂2和D₄的阴极电位就等于a点的电位，阳极电位就等 $\\mathrm { D } _ { 2 }$ $\\mathrm { { D _ { 4 } } }$ 于b点的电位。所以截止管所承受的最高反向电压就是电源电压的最大值，即",
+        "bbox": [
+            122,
+            98,
+            912,
+            145
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/da0200b88edc6ff3d7c8e4ff2ac269f9f3e18c1ca3d7484b8fe07e64febe9de4.jpg",
+        "text": "$$\nU _ { \\mathrm { R M } } = \\sqrt { 2 } U\\tag{5.1.7}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            472,
+            146,
+            569,
+            167
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "这一点与半波整流电路相同。",
+        "bbox": [
+            122,
+            172,
+            383,
+            190
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【例5.1.2】已知负载电阻 $R _ { \\mathrm { L } } = 8 0 ~ \\Omega$ ,负载电压 $U _ { 0 } = 1 1 0 ~ \\mathrm { V } _ { \\circ }$ 今采用单相桥式整流电路，交流电源电压为380V。(1)如何选用二极管？(2)求整流变压器的电压比及容量。",
+        "bbox": [
+            124,
+            189,
+            915,
+            231
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【解】（1）负载电流",
+        "bbox": [
+            166,
+            235,
+            359,
+            253
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7e60481e348a598c0495ea513c5354f03ceac8d2068e2668c3ef31ca1d347c7b.jpg",
+        "text": "$$\nI _ { 0 } = \\frac { U _ { 0 } } { R _ { \\mathrm { L } } } = \\frac { 1 1 0 } { 8 0 } ~ \\mathrm { A } = 1 . 4 ~ \\mathrm { A }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            423,
+            255,
+            620,
+            294
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "每个二极管通过的平均电流",
+        "bbox": [
+            166,
+            299,
+            416,
+            317
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/298588d6cd98466549cf5496880852367ae0d770e958b20e062755929b5b1a2b.jpg",
+        "text": "$$\nI _ { \\mathrm { D } } = \\frac { 1 } { 2 } I _ { 0 } = 0 . 7 \\mathrm { ~ A ~ }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            450,
+            321,
+            594,
+            354
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "变压器二次电压的有效值为",
+        "bbox": [
+            166,
+            361,
+            416,
+            379
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/1c59475ef6dcb7ed759356b3591d5b7d232c76cc735220802d6ce25fdb68b1b5.jpg",
+        "text": "$$\nU = \\frac { U _ { 0 } } { 0 . 9 } = \\frac { 1 1 0 } { 0 . 9 } ~ \\mathrm { V } = 1 2 2 ~ \\mathrm { V }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            423,
+            381,
+            623,
+            419
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "考虑到变压器二次绕组及管子上的电压降，变压器的二次电压大约要高出10%，即$1 2 2 \\times 1 . 1 = 1 3 4 \\mathrm { ~ V ~ } _ { \\circ }$ 于是",
+        "bbox": [
+            126,
+            423,
+            919,
+            463
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/8ee12815037f66fca3be6c1b1f1d343d774ade9d39f4e30e42a73d6c80f44fcd.jpg",
+        "text": "$$\nU _ { \\scriptscriptstyle { \\mathrm { R M } } } = { \\sqrt { 2 } } \\times 1 3 4 ~ { \\mathrm { V } } = 1 8 9 ~ { \\mathrm { V } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            418,
+            468,
+            630,
+            488
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "因此可选用2CZ55E二极管，其最大整流电流为1A,反向工作峰值电压为300V。",
+        "bbox": [
+            168,
+            491,
+            870,
+            510
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(2) 变压器的电压比",
+        "bbox": [
+            169,
+            513,
+            359,
+            531
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0cfad777760d53faaeb8de22cf4f81841b8810316a2c1224467931be1f306733.jpg",
+        "text": "$$\nK = \\frac { 3 8 0 } { 1 3 4 } = 2 . 8\n$$",
+        "text_format": "latex",
+        "bbox": [
+            467,
+            533,
+            581,
+            569
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "变压器二次电流的有效值为",
+        "bbox": [
+            168,
+            575,
+            418,
+            592
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "提示：",
+        "bbox": [
+            42,
+            599,
+            102,
+            613
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d7c1069f0ca947456cb6a109299337f901d365a0c0ce91b05406892b38652d03.jpg",
+        "text": "$$\nI { = } 1 . 1 1 { I _ { 0 } } ^ { \\Phi } { = } 1 . 1 1 { \\times } 1 . 4 \\mathrm { \\ A } { = } 1 . 5 5 \\mathrm { \\ A }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            381,
+            594,
+            667,
+            613
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "①见表5.1.1",
+        "bbox": [
+            42,
+            617,
+            127,
+            632
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "和例5.1.3。",
+        "bbox": [
+            42,
+            634,
+            119,
+            650
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "变压器的容量为",
+        "bbox": [
+            168,
+            617,
+            319,
+            634
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0bc0b993c9de13c0666080108030acb7cf386148cca8ea03bd9dbbfc50e78b28.jpg",
+        "text": "$$\nS = U I = 1 3 4 \\times 1 . 5 5 \\mathrm { ~ V ~ } \\cdot \\mathrm { ~ A } = 2 0 8 \\mathrm { ~ V ~ } \\cdot \\mathrm { ~ A ~ }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            193,
+            638,
+            500,
+            655
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "可选用BK300(300 V·A),380 V/134 V 的变压器。",
+        "bbox": [
+            129,
+            658,
+            564,
+            699
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/41f6106224d491acbba6121ee5563ba1ea112f8a99018ea4576c40d3b55af2b1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            45,
+            706,
+            126,
+            763
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "由于单相桥式整流电路应用普遍，现在已生产出集成整流桥块，就是用集成技术将四个二极管(PN结)集成在一个硅片上，引出四根线，如图5.1.5所示。",
+        "bbox": [
+            129,
+            701,
+            564,
+            783
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/f61dabcae5caedc812f806001a776abdac7c53779bdf98b142e3ab0901553a98.jpg",
+        "image_caption": [
+            "图 5.1.5 整流桥块"
+        ],
+        "image_footnote": [
+            "集成整流桥块实物图"
+        ],
+        "bbox": [
+            581,
+            630,
+            892,
+            752
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "5.1.3三相桥式整流电路",
+        "text_level": 2,
+        "bbox": [
+            171,
+            795,
+            448,
+            815
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "前面所分析的是单相整流电路，功率一般为几瓦到几百瓦，常用在电子仪器中。然而在某些供电场合要求整流功率高达几千瓦以上，这时就不便于采用单相整流电路了，因为它会造成三相电网负载不平衡，影响供电质量。为此，常采用三相桥式整流电路，如图5.1.6所示。三相桥式整流电路经三相变压器接交流电源。变压器的二次侧为星形联结，其三相电压 $u _ { 1 } , u _ { 2 } , u _ { 3 }$ 的波形如图5.1.7(a)所示。",
+        "bbox": [
+            129,
+            826,
+            922,
+            903
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "图中 $\\mathrm { D } _ { 1 } , \\mathrm { D } _ { 3 } , \\mathrm { D } _ { 5 }$ 组成一组，其阴极连在一起； $\\mathrm { D } _ { 2 } , \\mathrm { D } _ { 4 } , \\mathrm { D } _ { 6 }$ 组成另一组，其阳极连在一起。每一组中三管轮流导通。第一组中阳极电位最高者导通，第二组中阴极电位最低者导通。同一时间有两个管导通。例如在 E $0 \\sim t _ { 1 }$ 期间[图5.1.7(a)],相电压u3为正,相电压u2为负，相电压u₁虽然也为 $u _ { 3 }$ $u _ { 2 }$ $u _ { \\tau }$ 正，但低于相电压u3。因此，在这段时间内，图5.1.6电路中的 $u _ { 3 }$ $\\mathbf { c }$ 点电位最高，b点电位最低。于是二极管D5和D4导通。如果忽 $\\mathbf { D } _ { \\mathsf { s } }$ $\\mathrm { { D } } _ { 4 }$ 略正向管压降，加在负载上的电压u就是线电压u。由于 $\\scriptstyle { \\boldsymbol { u } } _ { 0 }$ $u _ { \\mathfrak { T } }$ $\\boldsymbol { \\mathrm { D } } _ { s }$ 导通，D₁和D₃的阴极电位基本上等于c点的电位，因此两管截 $\\mathbf { D } _ { 1 }$ $\\boldsymbol { \\mathrm { D } } _ { 3 }$ $\\mathbf { c }$ 止。而D4导通，又使D2和D6的阳极电位接近b点的电位，故 $\\mathrm { { D _ { 4 } } }$ $\\mathbb { D } _ { 2 }$ $\\scriptstyle \\mathbf { D } _ { 6 }$ $\\mathrm { D } _ { 2 }$ 和D6也截止。在这段时间内的电流通路为 $\\mathrm { ~ D ~ } _ { 6 }$",
+        "bbox": [
+            164,
+            904,
+            922,
+            922
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "136",
+        "bbox": [
+            80,
+            65,
+            117,
+            80
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            122,
+            29,
+            201,
+            87
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "第5章 直流稳压电源",
+        "bbox": [
+            218,
+            61,
+            416,
+            79
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/2bc650831c04a2988e9da0a5fdd83eb967682315f7efa5169fcec0d17a5cda91.jpg",
+        "image_caption": [
+            "图5.1.6三相桥式整流电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            260,
+            104,
+            645,
+            234
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            60,
+            267,
+            512,
+            439
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7f5888aca2885cbf6ee0f3aecc71bf0801ef6d89b21f124f8392db1409e65fd3.jpg",
+        "text": "$$\n\\bf { c }  \\bf { D } _ { 5 }  \\bf { R } _ { 1 }  \\bf { D } _ { 4 }  \\bf { b }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            213,
+            439,
+            363,
+            454
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "在 $t _ { 1 } - t _ { 2 }$ 期间，从图5.1.7(a)可以看出，a点电位最高，b点 $, \\mathbf { a }$ 电位仍然最低。因此从图5.1.6可见，电流通路为",
+        "bbox": [
+            63,
+            454,
+            510,
+            491
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d0e9c85fe8ae5f85105b9477f236bd1c056d90084ddfd231d96384dbc26bdcc9.jpg",
+        "text": "$$\n\\bf { a } {  } \\bf { D } _ { 1 } {  } \\cal { R } _ { 1 } {  } \\cal { D } _ { 4 } {  } \\bf { b }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            215,
+            491,
+            363,
+            505
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "即D₁和D₄导通，其余四个二极管都截止。负载电压即为线 $\\mathrm { D } _ { 1 }$ $\\mathbb { D } _ { 4 }$ 电压 $u _ { 1 2 }$ 0",
+        "bbox": [
+            65,
+            508,
+            510,
+            546
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "同理,在 $t _ { 2 } \\sim t _ { 3 }$ 期间，a点电位最高，c点电位最低，电流通路为 $^ { , a }$ $\\mathbf { \\nabla } , \\mathbf { c }$",
+        "bbox": [
+            97,
+            546,
+            507,
+            564
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/002ecb8f911a9dba2146cecd3c154fe6da353146a4ba8671c5eb1706010ae2cc.jpg",
+        "text": "$$\n\\mathrm { a {  } D _ { 1 } {  } } R _ { 1 } {  } \\mathrm { D _ { 6 } {  } c }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            216,
+            567,
+            363,
+            582
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "依次类推，就可以列出图5.1.7中所示的二极管的导通次序。共阴极连接的三个管 $( \\mathbf { D } _ { 1 } , \\mathbf { D } _ { 3 } , \\mathbf { D } _ { 5 } )$ 在 $t _ { 1 } , t _ { 3 } , t _ { 5 }$ 等时刻轮流导通;共阳极连接的三个管 $( \\mathbf { D } _ { 2 } , \\mathbf { D } _ { 4 } , \\mathbf { D } _ { 6 } )$ 在 $t _ { 2 } , t _ { 4 } , t _ { 6 }$ 等时刻轮流导通。负载所得整流电压u。的大小等于三相相电压的上下包 $\\scriptstyle { \\boldsymbol { u } } _ { 0 }$ 络线间的垂直距离(也就是每个时刻最大线电压的值)，如图5.1.7(b)所示。它的脉动较小，由图5.1.7(b)可得，并考虑到$u _ { 1 2 }$ 比 $u _ { 1 }$ 超前 $3 0 ^ { \\circ }$",
+        "bbox": [
+            63,
+            585,
+            514,
+            718
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "chart",
+        "img_path": "images/7ba86cf724fbac91e1f40a229e548e2cd391daa3ddfa4b9ceb098c4646928c8d.jpg",
+        "content": "",
+        "chart_caption": [
+            "图 5.1.7 三相桥式整流电压的波形"
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            524,
+            262,
+            848,
+            682
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/c23b75bf79b93f66e84ee7dc738b53552c29725eb38df3aeb75f3dd3502f2d51.jpg",
+        "text": "$$\nU _ { 0 } = \\frac { 1 } { \\frac { \\pi } { 3 } } \\int _ { \\pi ^ { 6 } } ^ { \\pi / 2 } \\sqrt { 2 } U _ { 1 2 } \\mathrm { s i n } ( \\omega t + 3 0 ^ { \\circ } ) \\mathrm { d } ( \\omega t ) = \\frac { 3 } { \\pi } \\int _ { \\pi ^ { 6 } } ^ { \\pi / 2 } \\sqrt { 2 } \\cdot \\sqrt { 3 } U _ { 1 } \\mathrm { s i n } ( \\omega t + 3 0 ^ { \\circ } ) \\mathrm { d } ( \\omega t ) = 2 . 3 4 U _ { 1 } = 2 . 3 4 U _ { 2 } = 2 . 3 4 U _ { 3 } = 0 . 0 4 ( \\omega t + 3 0 ^ { \\circ } )\\tag{5.1.8}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            115,
+            717,
+            773,
+            765
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "式中，U为变压器二次相电压的有效值。",
+        "bbox": [
+            65,
+            766,
+            357,
+            783
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "负载电流 $i _ { 0 }$ 的平均值为",
+        "bbox": [
+            100,
+            787,
+            277,
+            802
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/010a5e9539f388f1c0920f30b8cc4e369bb051591c087281ea69471bc25a0195.jpg",
+        "text": "$$\nI _ { 0 } = \\frac { U _ { 0 } } { R _ { 1 } } = 2 . 3 4 \\frac { U } { R _ { 1 } }\\tag{5.1.9}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            800,
+            522,
+            833
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "由于在一个周期中，每个二极管只有三分之一的时间导通(导通角为120°)，因此流过每个管的平均电流为",
+        "bbox": [
+            102,
+            829,
+            840,
+            851
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b131acb19b89b6b1504b50942223695994593ba23f6714fab3244fea710d8f33.jpg",
+        "text": "$$\nI _ { \\mathrm { D } } = \\frac { 1 } { 3 } I _ { \\mathrm { 0 } } = 0 . 7 8 \\frac { U } { R _ { \\mathrm { L } } }\\tag{5.1.10}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            391,
+            848,
+            531,
+            879
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "每个二极管所承受的最高反向电压为变压器二次线电压的幅值，即",
+        "bbox": [
+            100,
+            881,
+            596,
+            900
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/da65c6a96402f4746f78b67a58e26718b11e725172874a26a59009367c7c8083.jpg",
+        "text": "$$\nU _ { \\scriptscriptstyle \\mathrm { R M } } = \\sqrt { 3 } U _ { \\scriptscriptstyle \\mathrm { R } } = \\sqrt { 3 } \\times \\sqrt { 2 } U = 2 . 4 5 U\n$$",
+        "text_format": "latex",
+        "bbox": [
+            351,
+            898,
+            574,
+            916
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "今将常见的几种整流电路列成表5.1.1，以便比较。",
+        "bbox": [
+            100,
+            917,
+            473,
+            934
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "(5.1.11)",
+        "bbox": [
+            786,
+            896,
+            850,
+            912
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "5.1 整流电路",
+        "bbox": [
+            642,
+            61,
+            768,
+            78
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            769,
+            27,
+            845,
+            84
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "137",
+        "bbox": [
+            857,
+            60,
+            892,
+            76
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "table",
+        "img_path": "images/119ac0f1c59038fba8d12e838611549e248fa214f14bb9cb448abfec4a612644.jpg",
+        "table_caption": [
+            "表5.1.1 常见的几"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>类型</td><td>单相半波</td><td>单相全波</td></tr><tr><td>电路</td><td><img src=\"images/83029383c3fb92ce4f89d011acf6e54781324bea95a56ce14cc885d8fd99c87e.jpg\"/></td><td><img src=\"images/55b2105efd4a83afb947272d5084aa87b5db360893b60247fc574611356caed5.jpg\"/></td></tr><tr><td>整流电压 的波形  $\\scriptstyle { u _ { 0 } }$ </td><td><img src=\"images/500c528100a9d2ea754bfdec2cf21c3335375ec439259fe22376a896021efa90.jpg\"/></td><td><img src=\"images/5670df56056cb85c11904a7e5ea227d36fef29474a17f98449f012fbfd128a95.jpg\"/></td></tr><tr><td>整流电压平均值  $U _ { \\mathrm { o } }$ </td><td>0.45U</td><td>0.9U</td></tr><tr><td>流过每管的电流 平均值  $I _ { \\mathrm { p } }$ </td><td> $I _ { \\circ }$ </td><td> $\\frac { 1 } { 2 } I _ { 0 }$ </td></tr><tr><td>每管承受的最高反 向电压  $U _ { \\scriptscriptstyle { R M } }$ </td><td> $\\sqrt { 2 } \\cdot v = 1 . 4 1 v$ </td><td> $2 \\sqrt { 2 } U = 2 . 8 3 U$ </td></tr><tr><td>变压器二次电流有效值I</td><td> $1 . 5 7 I _ { \\circ }$ </td><td> $0 . 7 9 I _ { \\mathrm { o } }$ </td></tr><tr><td>单相桥式</td><td>三相半波</td><td>三相桥式</td></tr><tr><td><img src=\"images/fbab5385e6ee067a6334a368b1fca2067e772b3ebd26e38c8eb8fe40fc52e089.jpg\"/></td><td><img src=\"images/54b4030a3a4f1d30daf1fb0f1206303fd74ea601ab1c0d597f174439551dd3cc.jpg\"/></td><td><img src=\"images/453e0fafcb2d70acaf598b6863ba5351d053a480b619656f996c76f8ccbdd150.jpg\"/></td></tr><tr><td><img src=\"images/4640a1d85bbee99447fa468e900a8b56397a6432e984f895b7b4563ea70a8743.jpg\"/></td><td><img src=\"images/92f0e264181bff784acc4143b5bc9be1804f5177f3aa5fce04eab6dc6920ae7b.jpg\"/></td><td><img src=\"images/2c099e103d674fb4dd7096aba286adefd7edf04db24347fb57c1e049af170e80.jpg\"/></td></tr><tr><td>0.9U</td><td>1.17U</td><td></td></tr><tr><td> $\\frac { 1 } { 2 } I _ { 0 }$ </td><td> $\\frac { 1 } { 3 } I _ { 0 }$ </td><td></td></tr><tr><td> $\\sqrt { 2 } \\cdot V = 1 . 4 1 U$ </td><td> $\\sqrt { 3 } \\cdot \\sqrt { 2 } = 2 . 4 5 0$ </td><td></td></tr><tr><td> $1 . 1 1 I _ { 0 }$ </td><td> $0 . 5 9 I _ { \\circ }$ </td><td> $0 . 8 2 I _ { \\mathrm { 0 } }$ </td></tr></table>",
+        "bbox": [
+            112,
+            129,
+            912,
+            914
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "138",
+        "bbox": [
+            78,
+            66,
+            115,
+            83
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            124,
+            33,
+            201,
+            90
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "第5章 直流稳压电源",
+        "bbox": [
+            218,
+            66,
+            418,
+            83
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "table",
+        "img_path": "",
+        "table_caption": [],
+        "table_footnote": [],
+        "bbox": [
+            58,
+            122,
+            843,
+            912
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "5.1 整流电路",
+        "bbox": [
+            640,
+            60,
+            768,
+            78
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            768,
+            28,
+            833,
+            85
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "139",
+        "bbox": [
+            855,
+            61,
+            890,
+            77
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "种整流电路",
+        "bbox": [
+            60,
+            104,
+            152,
+            120
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【例5.1.3】试证明单相桥式整流时变压器二次电流的有效值 $I { = } 1 . 1 1 I _ { 0 }$ 0【解】",
+        "bbox": [
+            156,
+            104,
+            694,
+            142
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6fcdc7fadef77a5777f60ca3850f4829da96ab9df88245b35700537d395130c2.jpg",
+        "text": "$$\nI _ { \\mathrm { 0 } } { = } \\frac { 1 } { \\pi } \\int _ { \\mathrm { 0 } } ^ { \\pi } I _ { \\mathrm { m } } \\sin \\omega t \\mathrm { d } \\left( \\omega t \\right) { = } \\frac { 2 I _ { \\mathrm { 0 } } } { \\pi }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            145,
+            633,
+            179
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0a82a3b4b7a4931843523b2344afe8dc9b720700e1e8d67710bfb3844f9c0361.jpg",
+        "text": "$$\nI = \\sqrt { \\frac { 1 } { \\pi } { \\int _ { 0 } ^ { \\infty } ( I _ { \\mathrm { m } } \\sin \\omega t ) ^ { 2 } \\mathrm { d } ( \\omega t ) } } = \\frac { I _ { \\mathrm { m } } } { \\sqrt { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            383,
+            184,
+            652,
+            222
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "或",
+        "bbox": [
+            124,
+            227,
+            151,
+            243
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "img_path": "images/016db9fc0d5e5f5fab3198ad6171a2bc0e3d2e4de453d3a08481fe2736912960.jpg",
+        "text": "$$\nI { = } \\frac { \\pi } { 2 \\sqrt { 2 } } I _ { 0 } { = } 1 . 1 1 I _ { 0 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            448,
+            250,
+            593,
+            282
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "bbox": [
+            124,
+            306,
+            257,
+            324
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "5.1.1在图 5.1.3 所示的单相桥式整流电路中，如果(1) D3接反，(2) 因过电压 D₃被击穿短路，(3) D₃断 $\\mathrm { D } _ { 3 }$ $\\mathrm { D } _ { 3 }$ $\\mathrm { D } _ { 3 }$ 开，试分别说明上述三种情况下其后果如何。(4)若将四个二极管都反接，又将如何？",
+        "bbox": [
+            122,
+            328,
+            917,
+            366
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "5.1.2如果要求某一单相桥式整流电路的输出直流电压 $U _ { \\mathfrak { o } }$ 为36 V,直流电流 $I _ { \\circ }$ 为1.5A,试选用合适的二极管。",
+        "bbox": [
+            122,
+            368,
+            917,
+            404
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "5.2滤波电路",
+        "text_level": 2,
+        "bbox": [
+            408,
+            428,
+            631,
+            451
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "整流电路虽然可以把交流电转换为直流电，但是所得到的输出电压是单向脉动电压。在某些设备(例如电镀、蓄电池充电等设备)中，这种电压的脉动是允许的。但是在大多数电子设备中，整流电路中都要加接滤波电路，以改善输出电压的脉动程度。",
+        "bbox": [
+            122,
+            472,
+            915,
+            535
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "5.2.1 电容滤波电路 $( C$ 滤波电路）",
+        "text_level": 2,
+        "bbox": [
+            163,
+            546,
+            522,
+            567
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "图5.2.1(a)所示的单相桥式整流电路中，与负载并联的一个容量足够大的电容器就是电容滤波电路，利用电容器的充、放电，以改善输出电压 $\\boldsymbol { u } _ { 0 }$ 的脉动程度。",
+        "bbox": [
+            122,
+            580,
+            914,
+            620
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "在u的正半周，且 $u > u _ { c }$ 时， $\\mathbf { D } _ { 1 }$ 和 $\\mathrm { D } _ { 3 }$ 导通，一方面供电给负载，同时对电容器C充电。当充到最大值时，即 $u _ { c } = U _ { \\infty }$ 后， $u _ { c }$ 和u都开始下降,u按正弦规律下降，当 $u < u _ { c }$ 时， $\\mathrm { D } _ { 1 }$ 和 $\\mathrm { D } _ { 3 }$ 承受反向电压而截止，电容器对负载放电， $\\scriptstyle { u _ { c } }$ 按指数规律下降。在u的负半周，情况类似，只是在$\\mid u \\mid > u _ { c }$ 时， $\\mathrm { D } _ { 2 }$ 和 $\\mathrm { { D _ { 4 } } }$ 导通。经滤波后 $u _ { 0 }$ 的波形如图5.2.1(b)所示，脉冲显然减小。放电时间常数 $R _ { \\mathrm { 1 } } C$ 大一些，脉动就小一些。一般要求",
+        "bbox": [
+            122,
+            624,
+            915,
+            730
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cfe9e79f63fbf810bfdfafae009e5cc76e7b9090097052fd34c71feba56b973c.jpg",
+        "text": "$$\nR _ { \\mathrm { L } } C \\geq ( 3 - 5 ) \\frac { T } { 2 }\\tag{5.2.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            734,
+            589,
+            768
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "式中，T是u的周期。这时， $U _ { \\mathrm { o } } { \\approx } 1 . 2 U _ { \\mathrm { o } }$",
+        "bbox": [
+            122,
+            774,
+            458,
+            791
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "对于单相桥式整流电路而言，无论有无电容滤波，二极管所承受的最高反向电压都是 $\\sqrt { 2 } \\sigma _ { \\circ }$ 电容滤波电路一般用于要求输出电压较高，负载电流较小并且变化也较小的场合。",
+        "bbox": [
+            161,
+            800,
+            910,
+            840
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【例5.2.1】有一单相桥式电容滤波整流电路(图5.2.1)，已知交流电源频率 $f { = } 5 0 ~ \\mathrm { H z }$ 负载电阻 $R _ { \\mathrm { L } } = 2 0 0 \\Omega$ ,要求直流输出电压 $U _ { \\mathrm { o } } = 3 0 ~ \\mathrm { V }$ ,选择整流二极管及滤波电容器。",
+        "bbox": [
+            122,
+            843,
+            909,
+            883
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【解】（1）选择整流二极管",
+        "text_level": 2,
+        "bbox": [
+            161,
+            885,
+            415,
+            903
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "流过二极管的电流",
+        "bbox": [
+            161,
+            907,
+            331,
+            925
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "page_number",
+        "text": "140",
+        "bbox": [
+            80,
+            66,
+            117,
+            82
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            124,
+            30,
+            201,
+            87
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "第5章 直流稳压电源",
+        "bbox": [
+            220,
+            64,
+            416,
+            80
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/2fb8218a6211ea131275c3724e7c8c3184045bb1b7f1bd234a173f2367af9057.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            100,
+            246,
+            460,
+            385
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/36766b498f555d8d53e9b55c7fb2be2d4a48412b74e35f5ff2acde6c484b0dd1.jpg",
+        "image_caption": [
+            "图5.2.1 接有电容滤波电路的单相桥式整流电路"
+        ],
+        "image_footnote": [
+            "(a) 电路；(b) $u , u _ { 0 } , u _ { C }$ 的波形"
+        ],
+        "bbox": [
+            510,
+            108,
+            769,
+            403
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "img_path": "images/1a9d90db92df3bcf39b35c6ff11b79310ef93611f0afc90ba623ea23b31c6907.jpg",
+        "text": "$$\nI _ { \\mathrm { D } } = { \\frac { 1 } { 2 } } I _ { \\mathrm { 0 } } = { \\frac { 1 } { 2 } } \\times { \\frac { U _ { \\mathrm { 0 } } } { R _ { \\mathrm { L } } } } = { \\frac { 1 } { 2 } } \\times { \\frac { 3 0 } { 2 0 0 } } { \\mathrm { ~ A } } = 0 . 0 7 5 { \\mathrm { ~ A } } = 7 5 { \\mathrm { ~ m A } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            238,
+            463,
+            636,
+            501
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "取 $U _ { 0 } = 1 . 2 U$ 所以变压器二次电压的有效值",
+        "bbox": [
+            84,
+            506,
+            465,
+            525
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "img_path": "images/db6835d9466ebe05469a9c53f6764db2bf01b55771dcf96dd39420b2577792d6.jpg",
+        "text": "$$\nU = \\frac { U _ { 0 } } { 1 . 2 } = \\frac { 3 0 } { 1 . 2 } V = 2 5 V\n$$",
+        "text_format": "latex",
+        "bbox": [
+            347,
+            529,
+            529,
+            565
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "二极管所承受的最高反向电压",
+        "bbox": [
+            84,
+            571,
+            352,
+            589
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2593002860761772e6ea2581a4ded4e1f20af9c88dec592acdb6229de5e1d1a2.jpg",
+        "text": "$$\nU _ { \\mathrm { R M } } = { \\sqrt { 2 } } U = { \\sqrt { 2 } } \\times 2 5 V = 3 5 V\n$$",
+        "text_format": "latex",
+        "bbox": [
+            317,
+            593,
+            561,
+            613
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "因此可以选用二极管2CZ52B，其最大整流电流为100mA，反向工作峰值电压为 $5 0 ~ \\mathrm { V } _ { \\circ }$",
+        "bbox": [
+            84,
+            614,
+            821,
+            634
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "(2) 选择滤波电容器",
+        "text_level": 2,
+        "bbox": [
+            85,
+            639,
+            272,
+            657
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "根据式(5.2.1),取 $R _ { \\mathrm { L } } C = 5 \\times \\frac { T } { 2 }$ ,所以",
+        "bbox": [
+            84,
+            659,
+            394,
+            695
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "img_path": "images/52b090b82f97c67929846f5fc821729e210aeca7854f7a8b1b74de0bc0450a2d.jpg",
+        "text": "$$\nR _ { \\mathrm { L } } C = 5 \\times \\frac { 1 / 5 0 } { 2 } ~ \\mathrm { s } = 0 . 0 5 ~ \\mathrm { s }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            701,
+            541,
+            736
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "已知 $R _ { \\mathrm { L } } = 2 0 0 \\Omega$ ,所以",
+        "bbox": [
+            85,
+            744,
+            277,
+            763
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "img_path": "images/c91efedf0b406e05abf23488a3f496a1c8069480d5695f5952c6d5f980513a73.jpg",
+        "text": "$$\nC = \\frac { 0 . 0 5 \\mathrm { ~ s } } { R _ { \\mathrm { L } } } = \\frac { 0 . 0 5 } { 2 0 0 } \\mathrm { ~ F } = 2 5 0 { \\times } 1 0 ^ { - 6 } \\mathrm { ~ F } = 2 5 0 \\mathrm { ~ \\textmu F }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            265,
+            765,
+            611,
+            802
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "选用 $C = 2 5 0 ~ \\mu \\mathrm { F }$ ,耐压为50 V的极性电容器。",
+        "bbox": [
+            45,
+            806,
+            435,
+            826
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "5.2.2 电感电容滤波电路(LC滤波电路)",
+        "text_level": 2,
+        "bbox": [
+            82,
+            838,
+            500,
+            859
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "为了减小输出电压的脉动程度，在滤波电容之前串接一个铁心电感线圈L，这样就组成了电感电容滤波电路，如图5.2.2所示。",
+        "bbox": [
+            47,
+            869,
+            833,
+            913
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "由于通过电感线圈的电流发生变化时，线圈中要产生自感电动势阻碍电流的变化，因而",
+        "bbox": [
+            84,
+            912,
+            833,
+            933
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "header",
+        "text": "5.2滤波电路",
+        "bbox": [
+            606,
+            61,
+            734,
+            80
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            752,
+            27,
+            830,
+            86
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "page_number",
+        "text": "141",
+        "bbox": [
+            840,
+            63,
+            873,
+            78
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "使负载电流和负载电压的脉动大为减小。频率愈高，电感愈大，滤波效果愈好。",
+        "bbox": [
+            117,
+            98,
+            798,
+            121
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/96a6e66f5cedc2559fd9665bae88e31893afe96c0e597fd259ebbf0da4b5f82f.jpg",
+        "image_caption": [
+            "图 5.2.2 电感电容滤波电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            337,
+            128,
+            692,
+            244
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "电感线圈之所以能滤波也可以这样来理解：因为电感线圈对整流电流的交流分量具有阻抗，谐波频率愈高，阻抗愈大，所以它可以减弱整流电压中的交流分量，ωL比 $R _ { \\mathrm { L } }$ 大得愈多，则滤波效果愈好，而后又经过电容滤波电路滤波，再一次滤掉交流分量。这样，便可以得到甚为平直的直流输出电压。但是，由于电感线圈的电感较大(一般在几亨到几十亨的范围内)，其匝数较多，电阻也较大，因而其上也有一定的直流电压降，造成输出电压的下降。",
+        "bbox": [
+            119,
+            285,
+            917,
+            388
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "具有LC滤波电路的整流电路适用于电流较大、要求输出电压脉动很小的场合，用于高频时更为适合。在电流较大、负载变动较大、对输出电压的脉动程度要求不太高的场合下(例如晶闸管电源)，也可将电容器除去，而采用电感滤波电路(L滤波电路)。",
+        "bbox": [
+            121,
+            391,
+            917,
+            453
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "5.2.3 π形滤波电路",
+        "text_level": 2,
+        "bbox": [
+            161,
+            464,
+            381,
+            485
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "如果要求输出电压的脉动更小，可以在LC滤波器的前面再并联一个滤波电容 $C _ { 1 }$ (图5.2.3)，这样便构成π形LC滤波电路。它的滤波效果比LC滤波电路更好。",
+        "bbox": [
+            121,
+            495,
+            915,
+            538
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "由于电感线圈的体积大而笨重，成本又高，所以有时候用电阻代替π形滤波电路中的电感线圈，这样便构成了π形RC滤波电路，如图5.2.4所示。电阻对于交、直流电流都具有同样的降压作用，但是当它和电容配合之后，就使脉动电压的交流分量较多地降落在电阻两端(因为电容 $C _ { 2 }$ 的交流阻抗甚小)，而较少地降落在负载上，从而起了滤波作用。R愈大， $C _ { 2 }$ 愈大，滤波效果愈好。但R太大，将使直流电压降增加，功率损耗增加，所以这种滤波电路主要适用于负载电流较小而又要求输出电压脉动很小的场合。",
+        "bbox": [
+            119,
+            541,
+            917,
+            665
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/af0eec82024f6ca4a27e84031ab9af193829ac1efc8b5f4978b35ec52c8b69f2.jpg",
+        "image_caption": [
+            "图 5.2.3 π形 LC 滤波电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            146,
+            673,
+            473,
+            787
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/c5788f847139f8b15025de91852d38dd356b8aba7b3cf16340ae57f03c372ace.jpg",
+        "image_caption": [
+            "图5.2.4 π形RC滤波电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            564,
+            676,
+            890,
+            787
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "5.3 直流稳压电路",
+        "text_level": 2,
+        "bbox": [
+            400,
+            843,
+            640,
+            865
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "经整流和滤波后的电压往往会随交流电源电压的波动和负载的变化而变化。电压的不稳定有时会产生测量和计算的误差，引起控制装置的工作不稳定，甚至根本无法正常工作。",
+        "bbox": [
+            121,
+            885,
+            917,
+            927
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "page_number",
+        "text": "142",
+        "bbox": [
+            73,
+            64,
+            112,
+            80
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            119,
+            28,
+            198,
+            86
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "第5章 直流稳压电源",
+        "bbox": [
+            215,
+            60,
+            413,
+            78
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "特别是精密电子测量仪器、自动控制、计算装置及晶闸管的触发电路等都要求有很稳定的直流电源供电。",
+        "bbox": [
+            40,
+            99,
+            826,
+            143
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "5.3.1 稳压二极管稳压电路",
+        "text_level": 2,
+        "bbox": [
+            78,
+            155,
+            366,
+            175
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "最简单的直流稳压电路是采用稳压二极管来稳定电压的。图5.3.1所示是一种稳压二极管稳压电路，经过桥式整流电路整流和电容滤波电路滤波得到直流电压U1，再经过限流电 $U _ { 1 }$ 阻R和稳压二极管D₂组成的稳压电路接到负载电阻R上。这样，负载上得到的就是一个比 $\\mathrm { D } _ { 2 }$ $R _ { \\mathrm { L } }$ 较稳定的电压。",
+        "bbox": [
+            38,
+            185,
+            828,
+            272
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/58dfc52937b8b99c5fa7c0d23090197f4f86b74f7ecaad1a7a81bbb311431c7b.jpg",
+        "image_caption": [
+            "图 5.3.1 稳压二极管稳压电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            257,
+            284,
+            608,
+            414
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "引起电压不稳定的原因是交流电源电压的波动和负载电流的变化。下面分析在这两种情况下稳压电路的作用。例如，当交流电源电压增加而使整流输出电压U随着增加 $U _ { 1 }$ 时，负载电压U0也要增加。U。即为稳压二极管两端的反向电压。当负载电压U。稍有增 $U _ { 0 }$ $U _ { 0 }$ $U _ { 0 }$ 加时，稳压二极管的电流I₂就显著增加，因此电阻R的电流I增大，电压降增加，以抵偿 $I _ { z }$ $I _ { R }$ $U _ { 1 }$ 的增加，从而使负载电压U。近似不变。相反，如果交流电源电压减小而使U₁减小时， $U _ { 0 }$ $U _ { 1 }$ 负载电压U。也要减小，因而稳压二极管电流I₂显著减小，电阻R的电流IR减小，电压降 $U _ { \\mathfrak { o } }$ $I _ { z }$ $I _ { R }$ 也减小，仍然使负载电压U。近似不变。同理，如果当电源电压保持不变而负载电流变化 $U _ { \\mathbf { o } }$ 引起负载电压U。改变时，上述稳压电路仍能起到稳压的作用。例如，当负载电流增大时， $U _ { \\circ }$ 电阻R的电流和电压降增大，负载电压U。因而下降。只要U。下降一点，稳压二极管电 $U _ { 0 }$ $U _ { 0 }$ 流就显著减小，电阻R的电流和电阻上的电压降随之减小，从而使负载电压U。回升并近 $U _ { \\mathfrak { o } }$ 似稳定不变。当负载电流减小时，稳压过程相反。",
+        "bbox": [
+            40,
+            457,
+            830,
+            687
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "选择稳压二极管时，一般取",
+        "bbox": [
+            82,
+            689,
+            321,
+            707
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2ce25bfc758b759f8603fc844d3cf6244211e61170a2bd23c2e98646a8ae5a8b.jpg",
+        "text": "$$\n\\left. \\begin{array} { l } { { U _ { 2 } = U _ { 0 } } } \\\\ { { \\ } } \\\\ { { I _ { \\mathbb { Z } \\mathbb { M } } = \\left( 1 . 5 \\sim 3 \\right) I _ { \\mathbb { o } \\mathbb { M } } } } \\\\ { { \\ } } \\\\ { { U _ { 1 } = \\left( 2 - 3 \\right) U _ { 0 } } } \\end{array} \\right\\}\\tag{5.3.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            352,
+            708,
+            515,
+            774
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【例5.3.1】有一稳压二极管稳压电路，如图5.3.1所示。负载电阻R1由开路变到 $R _ { \\mathrm { L } }$ 3 kΩ.交流电压经整流滤波后得出 $U _ { 1 } = 4 5 ~ \\mathrm { V } _ { \\circ }$ 今要求输出直流电压 $U _ { 0 } = 1 5 ~ \\mathrm { V }$ ,试选择稳压二极管 $\\mathrm { D } _ { 2 }$ o",
+        "bbox": [
+            42,
+            777,
+            831,
+            843
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【解】根据输出电压 $U _ { \\mathrm { o } } = 1 5 ~ \\mathrm { V }$ 的要求，负载电流最大值",
+        "bbox": [
+            85,
+            841,
+            574,
+            862
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e3f24f3dd917165bc1743e2ff6272ef0ea04ec40280093490eae152b7240bbbc.jpg",
+        "text": "$$\nI _ { \\mathrm { o x } } = { \\frac { U _ { 0 } } { R _ { \\mathrm { L } } } } = { \\frac { 1 5 } { 3 \\times 1 0 ^ { 3 } } } \\mathrm { A } = 5 \\times 1 0 ^ { - 3 } \\mathrm { A } = 5 \\ \\mathrm { m A }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            284,
+            864,
+            591,
+            903
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "查附录B，选择稳压二极管2CW62,其稳定电压 $U _ { 2 } = \\left( 1 3 . 5 \\sim 1 7 \\right) \\mathrm { V }$ ,稳定电流 $I _ { z } = 3 \\mathrm { \\ m A }$ ,最大",
+        "bbox": [
+            45,
+            906,
+            833,
+            928
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "header",
+        "text": "5.3 直流稳压电路",
+        "bbox": [
+            566,
+            57,
+            732,
+            74
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            751,
+            23,
+            813,
+            80
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "page_number",
+        "text": "143",
+        "bbox": [
+            838,
+            57,
+            873,
+            73
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "稳定电流 $I _ { 2 \\mathrm { M } } = 1 4 \\mathrm { \\ m A }$ o",
+        "bbox": [
+            139,
+            105,
+            339,
+            124
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "5.3.2 串联型稳压电路",
+        "text_level": 2,
+        "bbox": [
+            178,
+            137,
+            423,
+            158
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "稳压二极管稳压电路虽然十分简单，但是也有以下不足之处。",
+        "bbox": [
+            178,
+            170,
+            707,
+            190
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "(1)由于受稳压二极管最大稳定电流的限制，负载电流不能太大。",
+        "bbox": [
+            178,
+            191,
+            747,
+            211
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "(2) 负载电压不可调节且其稳定性不够理想。",
+        "bbox": [
+            179,
+            212,
+            578,
+            231
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "串联型稳压电路能解决上述缺点，其电路如图5.3.2所示，它由下述四部分组成。",
+        "bbox": [
+            178,
+            234,
+            870,
+            256
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/5456d864792e2a88307e61a5efb8cd6e81ec8578cf9cf61bdcf8e7a43c327a14.jpg",
+        "image_caption": [
+            "图5.3.2 串联型稳压电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            357,
+            263,
+            705,
+            414
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "1. 采样环节",
+        "text_level": 2,
+        "bbox": [
+            174,
+            449,
+            284,
+            466
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "由电位器R1和电阻R2组成的分压电路，它将输出电压U。分出一部分作为采样电压UF， $R _ { 1 }$ $R _ { 2 }$ $U _ { \\circ }$ $U _ { \\scriptscriptstyle F }$ 送到运算放大器的反相输入端。",
+        "bbox": [
+            131,
+            470,
+            919,
+            513
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "2. 基准电压",
+        "text_level": 2,
+        "bbox": [
+            169,
+            514,
+            282,
+            531
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "由稳压二极管D₂和电阻R3组成的稳压电路，它提供一个稳定的基准电压Uz，送到运算 $\\mathrm { D } _ { z }$ $R _ { 3 }$ $U _ { z }$ 放大器的同相输入端，作为调整和比较的标准。",
+        "bbox": [
+            129,
+            537,
+            922,
+            579
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "3. 比较放大电路",
+        "text_level": 2,
+        "bbox": [
+            168,
+            580,
+            321,
+            598
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "图5.3.2中运算放大器作比较放大之用，它将Uz和U之差放大后去控制调整管 $U _ { z }$ $U _ { \\mathtt { F } }$ $\\mathrm { { T _ { \\circ } } }$",
+        "bbox": [
+            168,
+            600,
+            878,
+            626
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "4. 调整环节",
+        "text_level": 2,
+        "bbox": [
+            168,
+            624,
+            280,
+            640
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "由工作在线性放大区的功率管T组成，T称为调整管，其基极电压UB即为运算放大 $U _ { \\textrm { B } }$ 器的输出电压，由它来改变调整管的集电极电流Ic和管压降UCE，从而达到自动调整稳 $I _ { \\mathsf { c } }$ $U _ { \\mathrm { { c } \\varepsilon } }$ 定输出电压的目的。设由于电源电压或负载电阻的变化而使输出电压U。升高时，由图 $U _ { 0 }$ 5.3.2 可见",
+        "bbox": [
+            124,
+            646,
+            919,
+            728
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "img_path": "images/faefc702dfe1c864eae19c2cc0385a245fe5debf8ce100994fb7b58ae0bb7cd8.jpg",
+        "text": "$$\nU _ { \\mathrm { { F } } } = U _ { - } = { \\frac { R _ { 1 } ^ { \\prime \\prime } + R _ { 2 } } { R _ { 1 } + R _ { 2 } } } U _ { 0 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            438,
+            734,
+            600,
+            775
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "$U _ { \\mathtt { F } }$ 随之升高。而由式(3.1.1)得",
+        "bbox": [
+            126,
+            772,
+            401,
+            791
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a3613ae750404c4454e24d72dc5bb8819df83cf20e5079bd5536b46a8e9f10f7.jpg",
+        "text": "$$\nU _ { \\scriptscriptstyle \\mathrm { B } } = A _ { _ { u 0 } } ( U _ { z } - U _ { _ { F } } )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            445,
+            796,
+            591,
+            815
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "可见UB随着减小，其稳压过程： $U _ { \\mathrm { B } }$",
+        "bbox": [
+            122,
+            813,
+            398,
+            832
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a6072d48ef0d20ac13818694c0f8aecfd15cb219e43aab4af9a0faa40f457c72.jpg",
+        "text": "$$\nU _ { 0 } \\uparrow \\longmapsto U _ { \\mathrm { r } } \\uparrow \\longrightarrow U _ { \\mathrm { s } } \\downarrow \\longrightarrow I _ { \\mathrm { c } } \\downarrow \\longrightarrow U _ { \\mathrm { c r } } \\uparrow \\longrightarrow\n$$",
+        "text_format": "latex",
+        "bbox": [
+            289,
+            835,
+            746,
+            882
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "使U。保持稳定。当输出电压降低时，其稳定过程相反。这个自动调节过程实质上是一负反 $U _ { \\mathfrak { o } }$ 馈过程，UF即为反馈电压。图5.3.2中引入的是串联电压负反馈，故称为串联型稳压电路。 $U _ { \\mathtt { F } }$",
+        "bbox": [
+            121,
+            885,
+            912,
+            932
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "page_number",
+        "text": "144",
+        "bbox": [
+            97,
+            65,
+            134,
+            80
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            142,
+            28,
+            220,
+            87
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "header",
+        "text": "第5章 直流稳压电源",
+        "bbox": [
+            236,
+            64,
+            435,
+            82
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "改变电位器就可调节输出电压。根据同相比例运算电路可知",
+        "bbox": [
+            78,
+            99,
+            605,
+            120
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "equation",
+        "img_path": "images/aaba0d8b11ceaa0549449f076f2167cca713be5b685d3eeccdbea0a2ec267210.jpg",
+        "text": "$$\nU _ { 0 } \\approx U _ { \\mathrm { B } } = \\left( \\begin{array} { c } { { R _ { 1 } ^ { \\prime } } } \\\\ { { 1 + \\displaystyle \\frac { R _ { 1 } ^ { \\prime } } { R _ { 1 } ^ { \\prime \\prime } + R _ { 2 } } } } \\end{array} \\right) U _ { 2 }\\tag{5.3.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            322,
+            121,
+            544,
+            161
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "5.3.3集成稳压电源电路",
+        "text_level": 2,
+        "bbox": [
+            77,
+            175,
+            344,
+            197
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "即使采用运算放大器的串联型稳压电路，仍有不少外接元器件，还要注意共模电压的允许值和输入端的保护，使用复杂。当前已经广泛应用单片集成稳压电源，它具有稳压精度高、体积小、重量轻、工作稳定可靠、内部电路有过载保护和短路保护、外围电路简单、使用灵活、价格低廉等优点。",
+        "bbox": [
+            36,
+            205,
+            825,
+            292
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "本节只介绍W78××系列(输出固定正电压)、W79××系列(输出固定负电压)①、W117/217/317系列(输出正电压可调)②和W137/237/337系列(输出负电压可调)集成稳压器。它们有输入(I)、输出(O)和地(GND)或调整(ADJ)三个端子,故称为三端集成稳压器③。图5.3.3所示是W78××系列集成稳压器的封装外形和接线图，表5.3.1 是W系列集成稳压器的引脚排列。",
+        "bbox": [
+            36,
+            291,
+            826,
+            401
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/66af08cbedb6c7fa1a0b118b538c5edc4740f40ea680b6ccf28d6db7ba38186e.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            189,
+            426,
+            312,
+            519
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/d0613b4e379a3676dfc300b859e8ade78856e2722afa86f3f42ad0de42f9c484.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            319,
+            419,
+            435,
+            535
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/97fde7cdc02b69a5c0abf776951745f251f099b8b68262063a07d81c9d63c854.jpg",
+        "image_caption": [
+            "(b)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            442,
+            410,
+            682,
+            527
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "table",
+        "img_path": "images/20a844e2cf68ad39cb2752b81205f7e3c64b6fa3b1cd78a8fe98774dceb31a7f.jpg",
+        "table_caption": [
+            "图5.3.3W78××系列集成稳压器(a) 封装外形；(b) 接线图",
+            "表 5.3.1 W 系列集成稳压器的引脚排列"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=2 colspan=1>系列</td><td rowspan=1 colspan=1>金属封装</td><td rowspan=1 colspan=1>塑料封装</td></tr><tr><td rowspan=1 colspan=1>1           2           3</td><td rowspan=1 colspan=1>1           2            3</td></tr><tr><td rowspan=1 colspan=1>W78××</td><td rowspan=1 colspan=1>1           0         GND</td><td rowspan=1 colspan=1>I         GND         0</td></tr><tr><td rowspan=1 colspan=1>W79××</td><td rowspan=1 colspan=1>GND         0           1</td><td rowspan=1 colspan=1>GND         一           0</td></tr><tr><td rowspan=1 colspan=1>W117/217/317</td><td rowspan=1 colspan=1>ADJ         1           0</td><td rowspan=1 colspan=1>ADJ         0           1</td></tr><tr><td rowspan=1 colspan=1>W137/237/337</td><td rowspan=1 colspan=1>ADJ         0           一</td><td rowspan=1 colspan=1>ADJ         I           0</td></tr></table>",
+        "bbox": [
+            45,
+            627,
+            825,
+            780
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "图5.3.3(b)所示是W78××系列固定输出三端集成稳压器的接线图，使用时只需在其输入端和输出端与地端之间各并联一个电容即可。C用以抵消输入端较长接线的电感效应，防 $C _ { \\mathrm { i } }$ 止产生自激振荡，接线不长时也可不用。C。是为了瞬时增减负载电流时不致引起输出电压有 $C _ { \\circ }$ 较大的波动。 $C _ { \\mathrm { i } }$ 一般在 $0 . 1 { \\sim } 1 ~ \\mu \\mathrm { F }$ 之间，如 $0 . 3 3 \\ \\mu \\mathrm { F } ; C _ { \\circ }$ 可用 $1 \\mu \\mathrm { F } _ { \\circ }$ W78××/W79××系列输出的固定正、负电压有5 V、6 V、9V、12V、15 V、18V和24V七个等级。输出电流有1.5 A(W78××)、0.5A(W78M××)、0.1A(W78L××)三个等级，输入和输出电压相差不得小于3V，一般在5V",
+        "bbox": [
+            42,
+            795,
+            833,
+            928
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "提示：",
+        "bbox": [
+            828,
+            204,
+            887,
+            219
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "①××为78/79系列三端集成稳压器的输出电压值。",
+        "bbox": [
+            828,
+            222,
+            912,
+            310
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "②三位数字中的第一位表示等级：1为军品级，工作温度在-55℃\\~.+15℃;2为工业级，工作温度在-25℃\\~+150℃;3为民品级，工作温度在0℃\\~+150℃。③I(input)输入端；0(output)输出端;GND(ground)接地端；ADJ(adjust)调整端。",
+        "bbox": [
+            828,
+            311,
+            914,
+            720
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/0565f780093835ce85a348935c3d803c56a981e9209cd85c7526386b84d0cacd.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "集成稳压器实物图"
+        ],
+        "bbox": [
+            836,
+            746,
+            915,
+            803
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "header",
+        "text": "5.3 直流稳压电路",
+        "bbox": [
+            564,
+            55,
+            731,
+            72
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            749,
+            21,
+            825,
+            78
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "page_number",
+        "text": "145",
+        "bbox": [
+            835,
+            54,
+            873,
+            70
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "左右。W117/217/317和W137/237/337可调输出系列输出端与调整端之间的电压分别为+1.25 V和-1.25 V。调压范围在±(1.25\\~37)V,输出电流有0.1 A、0.5 A 和1.5A三个等级。固定输出的公共端(GND)和可调输出的调整端(ADJ)中的电流都很小。下面介绍两种三端集成稳压器的应用电路。",
+        "bbox": [
+            134,
+            103,
+            932,
+            185
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "(1) 正、负电压同时输出的电路(图5.3.4)。",
+        "bbox": [
+            178,
+            187,
+            557,
+            206
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/c8557aca44e5133adfc6f4ea0c709fdcd0eb04c63f2d88e74aeae957f72bfe16.jpg",
+        "image_caption": [
+            "图5.3.4正、负电压同时输出的电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            294,
+            221,
+            774,
+            399
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "(2) 输出电压可调的电路(图 5.3.5)。",
+        "bbox": [
+            174,
+            437,
+            504,
+            456
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "因 $U _ { * } { \\approx } U _ { * }$ ，于是由基尔霍夫电压定律可得",
+        "bbox": [
+            173,
+            457,
+            532,
+            476
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a901cdcacaefcc499fecca20f889d71c6f5228586a4917ef0243a571dea77368.jpg",
+        "text": "$$\nU _ { 0 } = \\left( 1 + \\frac { R _ { 2 } } { R _ { 1 } } \\right) U _ { \\times x }\\tag{5.3.3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            455,
+            481,
+            598,
+            520
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "可见，用电位器Rp来调整上、下两部分电阻R2与R的比值，便可调节输出电压U0的大小 $R _ { p }$ $R _ { 2 }$ $R _ { 1 }$ $U _ { \\mathfrak { o } }$ $\\setminus _ { \\circ }$ 也可直接选用三端可调集成稳压器W117/217/317来调节输出电压，其电路如图5.3.6所示，UR为1.25V的基准电压，R为调节输出电压的电位器，R一般可取240 $U _ { \\mathtt { R } }$ $R _ { \\ P }$ $\\Omega _ { \\circ }$ 由于调整端的电流可忽略不计，输出电压为",
+        "bbox": [
+            127,
+            521,
+            926,
+            601
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "equation",
+        "img_path": "images/79e73fd4df37a12a1db4fad5f3f691a28d834198c6746f0851cb784755ea8f39.jpg",
+        "text": "$$\nU _ { 0 } = \\left( 1 + \\frac { R _ { \\mathrm { P } } } { R } \\right) \\times 1 . 2 5 \\mathrm { ~ V ~ }\\tag{5.3.4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            435,
+            605,
+            613,
+            644
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "如果 $R _ { \\mathrm { p } } = 6 . 8 ~ \\mathrm { k } \\Omega$ ,则 $U _ { \\circ }$ 的可调范围为1.25\\~37 $\\mathrm { v _ { \\circ } }$",
+        "bbox": [
+            126,
+            643,
+            563,
+            664
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/c8603a1200bfa9481ba8c9626e76952fda37d6e5fed8ea2fb1c6d348aede36cf.jpg",
+        "image_caption": [
+            "图 5.3.5 输出电压可调的电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            176,
+            675,
+            544,
+            821
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/d36940ee9b8f8c9b00bf373b644818d8fc5878a39f15df4b869746bde938cdbf.jpg",
+        "image_caption": [
+            "图5.3.6输出电压可调的稳压器"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            611,
+            727,
+            863,
+            828
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "5.3.4 开关型稳压电源电路",
+        "text_level": 2,
+        "bbox": [
+            163,
+            872,
+            463,
+            895
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "在上述的串联型稳压电路中，调整管工作在放大状态，其功耗 $P _ { \\mathrm { c } } { = } U _ { \\mathrm { c } \\varepsilon } I _ { \\mathrm { c } }$ 较大，因而效率较低，为30%\\~40%。如能使调整管工作在饱和导通和截止状态(即开关状态)，因饱和时$U _ { \\mathrm { c } \\varepsilon } { \\approx } 0$ ,截止时 $I _ { \\mathrm { c } } { \\approx } 0$ 则功耗很小，效率可达80%左右。因此，研制出了开关型稳压电源电路。由于调整管(在此也称为开关管)与负载的连接方式有串联和并联两种，所以开关型稳压电源电路也分为串联开关型和并联开关型两种，本书只介绍前一种。",
+        "bbox": [
+            161,
+            907,
+            915,
+            931
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "page_number",
+        "text": "146",
+        "bbox": [
+            94,
+            60,
+            131,
+            76
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            139,
+            26,
+            216,
+            84
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "header",
+        "text": "第5章 直流稳压电源",
+        "bbox": [
+            235,
+            60,
+            433,
+            78
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            40,
+            112,
+            826,
+            197
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "图5.3.7所示是串联开关型稳压电源的原理电路。图中，晶体管T为调整管，电感和电容组成LC滤波电路，D为续流二极管；还有比较放大器C1、电压比较器C2、采样电阻R和 $\\mathsf C _ { 1 }$ $C _ { 2 }$ $R _ { 1 }$ $R _ { 2 }$ 以及三角波发生电路和基准电压电路。其工作原理可分为滤波和稳压两部分。",
+        "bbox": [
+            40,
+            198,
+            826,
+            262
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/125b4896832a892301252e9f1790b43790d87ca70b7c30f3e4592deabb9c0c59.jpg",
+        "image_caption": [
+            "图5.3.7 串联开关型稳压电源的原理电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            154,
+            275,
+            712,
+            460
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "1. 滤波",
+        "text_level": 2,
+        "bbox": [
+            82,
+            504,
+            152,
+            520
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "$U _ { 1 }$ 是经整流后的输入电压，调整管T基极上所加的电压 $\\boldsymbol { u } _ { \\mathtt { B } }$ 如图5.3.8所示。",
+        "bbox": [
+            80,
+            523,
+            724,
+            542
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "当uB为高电平电压时，调整管T饱和导通，此时发射极电压(即为二极管D上电压) $\\boldsymbol { u } _ { \\mathrm { B } }$ $\\boldsymbol { u } _ { \\mathtt { E } }$ 为",
+        "bbox": [
+            40,
+            546,
+            821,
+            589
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b64b0d72f0005c582b323a7081ebd27f9e728e78588bbc2518fb5e8f296a8710.jpg",
+        "text": "$$\nu _ { \\tt E } = U _ { \\tt I } - U _ { \\tt C E S } \\approx U _ { \\tt I }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            590,
+            509,
+            608
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "二极管D因承受反向电压而截止，UCEs为晶体管的饱和压降。U1经LC滤波电路后向负载供 $U _ { \\mathrm { c r s } }$ $U _ { \\imath }$ 电，并向电容C充电，输出电压 $\\scriptstyle { u _ { 0 } }$ 的波形基本平滑。",
+        "bbox": [
+            40,
+            611,
+            825,
+            653
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "当uB为低电平电压时，T截止，电路与电源脱开，电感电流i方向不变，流经负载电阻 $\\boldsymbol { u } _ { \\mathtt { B } }$ $i _ { \\iota }$ $R _ { \\mathrm { L } }$ 和续流二极管D，电容C也同时向负载放电，因此负载两端仍能获得连续的输出电压。此时发射极电压为",
+        "bbox": [
+            40,
+            655,
+            826,
+            719
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "img_path": "images/48a633c5ff0d063a62359c0b7a0aad48624df3a68c83b390105222ef4ef6b588.jpg",
+        "text": "$$\nu _ { \\mathtt { E } } = - U _ { \\mathtt { D } } \\approx 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            379,
+            720,
+            489,
+            739
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "$U _ { \\mathrm { p } }$ 为二极管的正向压降。",
+        "bbox": [
+            42,
+            744,
+            260,
+            762
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "当L和C值取得足够大时，输出电压u0也就基本平滑。uB，uE和u0的波形如图5.3.8 $\\scriptstyle { u _ { 0 } }$ $\\boldsymbol { u } _ { \\mathrm { B } }$ $u _ { \\mathrm { E } }$ $u _ { 0 }$ 所示。",
+        "bbox": [
+            40,
+            764,
+            825,
+            806
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "2. 稳压",
+        "text_level": 2,
+        "bbox": [
+            80,
+            810,
+            151,
+            827
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "采样电压 $U _ { \\mathcal { F } }$ 与基准电压 $U _ { \\mathrm { R } }$ 经比较放大器 $\\mathrm { C } _ { 1 }$ 比较放大后，得出输出电压 $U _ { \\mathfrak { o l } }$ 。若 $U _ { \\mathtt { F } } <$ $U _ { \\Re }$ ,则 $U _ { \\mathfrak { o l } }$ 为正。 $U _ { \\mathfrak { o l } }$ 与三角波电压 $\\boldsymbol { u } _ { \\ u { \\imath } }$ 在比较器 $\\mathrm { C } _ { 2 }$ 比较后，得出T的基极电压 $u _ { B } 。$ 当 $U _ { \\mathrm { o } 1 } > u _ { t }$ 时，u。为高电平电压；反之， $\\pi _ { B }$ $\\overline { { \\boldsymbol { u } _ { \\mathrm { B } } } }$ 为低电平电压 $\\overline { { 0 } } \\overline  { \\} } \\overline { } \\overline { { 0 } } 1 , \\overline { { u } } ,$ 和 $\\mathbf { \\Delta } _ { \\mathbf { u _ { B } } } ^ { }$ 的波形如图5.3.8所示。 $\\pi _ { 8 }$ 加在调整管的基极上，使之饱和导通或截止，如上所述。图中，一称为占空比，用D表示。 $\\frac { t _ { 1 } } { T }$",
+        "bbox": [
+            40,
+            828,
+            826,
+            934
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "header",
+        "text": "5.3 直流稳压电路",
+        "bbox": [
+            568,
+            70,
+            734,
+            86
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            752,
+            38,
+            813,
+            93
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "page_number",
+        "text": "147",
+        "bbox": [
+            838,
+            71,
+            873,
+            86
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/8d01b487e1340b9f124567b17829ee7c39da545b1572de76c8f3611863630823.jpg",
+        "image_caption": [
+            "图 5.3.8 $u _ { \\mathrm { ~ t ~ } } , u _ { \\mathrm { ~ B ~ } } , u _ { \\mathrm { ~ E ~ } }$ 和 $\\scriptstyle { u _ { 0 } }$ 的波形"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            354,
+            112,
+            699,
+            530
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "如果略去电感滤波线圈L上的直流电压降，则输出电压 $u _ { 0 }$ 的平均值 $U _ { 0 }$ 即为 $u _ { \\mathrm { E } }$ 的平均值",
+        "bbox": [
+            171,
+            557,
+            926,
+            575
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0c59ec26272630329da61240ebc59fe7af7f36b677b3d2a4d050407c17c8a468.jpg",
+        "text": "$$\nU _ { 0 } = \\frac { 1 } { T } \\int _ { 0 } ^ { T } u _ { \\mathrm { E } } \\mathrm { d } t = \\frac { 1 } { T } [ \\ \\int _ { 0 } ^ { t _ { 1 } } (  U _ { \\mathrm { r } } - U _ { \\mathrm { c r s } } ) \\mathrm { d } t + \\int _ { t _ { 1 } } ^ { T } ( - U _ { \\mathrm { D } } ) \\mathrm { d } t \\ ]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            297,
+            576,
+            756,
+            613
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "上式可近似为",
+        "bbox": [
+            132,
+            614,
+            260,
+            632
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "img_path": "images/07c34d656c05b1fbd65ef2628e47f2d49d57a85efbbab7436b345d1414528ac6.jpg",
+        "text": "$$\nU _ { 0 } \\approx \\frac { 1 } { T } \\int _ { 0 } ^ { t _ { 1 } } U _ { 1 } \\mathrm { d } t = \\frac { t _ { 1 } } { T } U _ { 1 } = D U _ { 1 }\\tag{5.3.5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            405,
+            636,
+            650,
+            670
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "由图5.3.8可见， $U _ { \\mathfrak { o } ] }$ 小,D也小； $U _ { \\mathfrak { o l } }$ 大，D也大。也就是D与采样电压 $U _ { \\ F }$ ,亦即与 $R _ { \\tau }$ 和 $R _ { 2 }$ 的比值有关。改变占空比D，即可改变输出电压 $U _ { \\mathfrak { o } }$ 的大小。",
+        "bbox": [
+            132,
+            674,
+            924,
+            713
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "当由于输入电压或负载的变化引起输出电压 $U _ { 0 }$ 发生波动时，稳压过程可表示如下：",
+        "bbox": [
+            171,
+            717,
+            889,
+            734
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "img_path": "images/29f74c6fb58767c780450bca4b04622a5bd1e4188ff17cf0e9d3a829c1a8e5b2.jpg",
+        "text": "$$\n\\begin{array} { r l } & { U _ { 0 } \\uparrow  U _ { \\mathrm { F } } \\uparrow  U _ { 0 1 } \\downarrow  D \\downarrow \\longrightarrow } \\\\ & { U _ { 0 } \\downarrow  } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            374,
+            743,
+            682,
+            790
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "提示：①PWM是英文 pulsewidthmodulation的缩写。",
+        "bbox": [
+            43,
+            806,
+            117,
+            910
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "$U _ { \\mathfrak { o } }$ 基本保持不变，达到稳压的目的。反之亦然。",
+        "bbox": [
+            132,
+            803,
+            544,
+            821
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "这种稳压的控制方式是改变占空比，即改变 $\\boldsymbol { u } _ { \\mathrm { B } }$ 脉冲的宽度 $t _ { 1 }$ ,故称为脉冲宽度调制型$( \\mathrm { P W M } ) ^ { \\textcircled { 1 } }$ o",
+        "bbox": [
+            132,
+            824,
+            924,
+            864
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "开关型稳压电源电路的功耗低、体积小、重量轻，其功率从几十瓦到几千瓦，目前得到广泛应用。",
+        "bbox": [
+            131,
+            866,
+            926,
+            908
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "page_number",
+        "text": "148",
+        "bbox": [
+            84,
+            72,
+            121,
+            89
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            127,
+            36,
+            205,
+            96
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "header",
+        "text": "第5章 直流稳压电源",
+        "bbox": [
+            223,
+            70,
+            421,
+            87
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "【第5章新形态资源二维码及Abook数字资源访问地址】",
+        "text_level": 1,
+        "bbox": [
+            87,
+            124,
+            789,
+            151
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "一、数字资源二维码",
+        "text_level": 2,
+        "bbox": [
+            84,
+            184,
+            268,
+            202
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/3b5f4689b6ab618d5d29c02e34e4e9c01d12168f25c93245af78065c8c02017f.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第5童思维导图"
+        ],
+        "bbox": [
+            87,
+            217,
+            220,
+            322
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/7231facb61180f9c3c9a412c2fa57c5b2551a7bfb5a948a0b0934384613b590f.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第5章教学建议"
+        ],
+        "bbox": [
+            275,
+            217,
+            408,
+            319
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/696ea77917487aa66e6dfad79952d15d1451fe31b60155034682457d44f5e328.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第5章本章总结"
+        ],
+        "bbox": [
+            463,
+            215,
+            594,
+            318
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/00ead0d8f3a98cf2e3cf6b7735ab7d71994bbcee4c52fd04a635fd0ef3f302bc.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第5童典型例题解析"
+        ],
+        "bbox": [
+            650,
+            215,
+            781,
+            317
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/ba68e0fe4a6f99bba543728627ef78b0b6c49279afa4f8476e456a5622e6d277.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第5章重点难点视频"
+        ],
+        "bbox": [
+            90,
+            365,
+            220,
+            467
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/be50d182c4d0ca3d480339dacc6c03f1b39dd533c71a73d95c16b60a619b3ec5.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第5章拓展阅读1"
+        ],
+        "bbox": [
+            275,
+            362,
+            408,
+            466
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/3dbe3b5980a158dbfc6a593ba2bac52ffb8a99ca186e3e45c016612c91f2fa6c.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第5章拓展阅读2"
+        ],
+        "bbox": [
+            465,
+            360,
+            594,
+            462
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/10c148f3447989909e906b103d99fc7f0ecd745ddacff224ca63c5f5397318d0.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第5章拓展阅读3"
+        ],
+        "bbox": [
+            652,
+            359,
+            781,
+            460
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "二、Abook数字资源访问地址及资源列表",
+        "text_level": 2,
+        "bbox": [
+            85,
+            536,
+            448,
+            556
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "地址:https://abooks.hep.com.cn/61931",
+        "bbox": [
+            87,
+            569,
+            421,
+            588
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "1. 第5章 思维导图",
+        "bbox": [
+            87,
+            598,
+            278,
+            617
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "2. 第5章 教学建议",
+        "bbox": [
+            87,
+            619,
+            278,
+            637
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "3. 第5章电子课件(PPT)",
+        "bbox": [
+            87,
+            639,
+            332,
+            658
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "4. 第5章本章总结",
+        "bbox": [
+            87,
+            662,
+            280,
+            680
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "5. 第5 章 典型例题解析",
+        "bbox": [
+            87,
+            682,
+            319,
+            700
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "6. 第5章 重点难点视频",
+        "bbox": [
+            87,
+            703,
+            319,
+            721
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "7. 第5章 仿真电路源文件",
+        "bbox": [
+            87,
+            725,
+            337,
+            743
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "8. 第5章图片与仿真截图",
+        "bbox": [
+            87,
+            746,
+            337,
+            764
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "9. 第5章 拓展阅读1",
+        "bbox": [
+            87,
+            768,
+            295,
+            787
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "10.第5章 拓展阅读2",
+        "bbox": [
+            89,
+            789,
+            304,
+            808
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "11. 第5章 拓展阅读3",
+        "bbox": [
+            89,
+            810,
+            304,
+            829
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "header",
+        "text": "【第5童新形态资源二维码及Abook数字资源访问地址】",
+        "bbox": [
+            247,
+            64,
+            734,
+            83
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            751,
+            28,
+            831,
+            86
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "page_number",
+        "text": "149",
+        "bbox": [
+            838,
+            63,
+            875,
+            78
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "习题",
+        "text_level": 1,
+        "bbox": [
+            465,
+            126,
+            579,
+            147
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "A选择题",
+        "text_level": 2,
+        "bbox": [
+            453,
+            180,
+            594,
+            198
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "5.1.1在图 5.1.1 的单相半波整流电路中 $u = 1 4 1 \\sin { \\omega t } \\mathrm { ~ V ~ }$ ,整流电压平均值 $U _ { \\mathfrak { o } }$ 为()。(1) 63.45 V (2) 45 V (3) 90 V",
+        "bbox": [
+            126,
+            212,
+            794,
+            252
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "5.1.2在图5.1.3的单相桥式整流电路中,u=141sin ωt V,若有一个二极管断开,整流电压平均值U0为()。 $U _ { 0 }$ (1) 63.45 V (2) 45 V (3) 90 V",
+        "bbox": [
+            126,
+            253,
+            914,
+            291
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "5.1.3在图5.01所示的变压器二次绕组有中心抽头的单相全波整流电路中， $u = 2 0 \\sqrt { 2 } \\sin { \\omega } t \\mathrm { ~ V ~ }$ ,整流电压平均值 $U _ { \\mathfrak { o } }$ 为()。(1) 9 V (2) 18 V (3) 20 V",
+        "bbox": [
+            126,
+            294,
+            922,
+            351
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/49dc7e94f519c95d4ae2d24907d0d219ac45992d313a7ad1683b8b5309cfafca.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            228,
+            384,
+            299,
+            482
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/d797dbc03f6e11d80e37376029979d30157e946ce38a45adbcd19932ed813c87.jpg",
+        "image_caption": [
+            "图 5.01 习题5.1.3 和",
+            "习题5.1.4 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            305,
+            366,
+            455,
+            485
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/2628d1a99a84fd21ab9ba493e32177f84114add8466ff0b1711440f779aef1b6.jpg",
+        "image_caption": [
+            "图 5.02 习题 5.2.1 和"
+        ],
+        "image_footnote": [
+            "习题5.2.2 的图"
+        ],
+        "bbox": [
+            536,
+            356,
+            823,
+            486
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "5.1.4 在上题中，截止时二极管承受的最高反向电压 $U _ { \\mathrm { R } \\mathbf { M } }$ 为( )。(1) 40 V (2) $4 0 \\sqrt { 2 } \\mathrm { ~ V ~ }$ (3) $2 0 \\sqrt { 2 }$ V",
+        "bbox": [
+            129,
+            543,
+            668,
+            582
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "5.2.1 在图 5.02 所示电路中 $u = 1 0 { \\sqrt { 2 } } \\sin \\omega t \\ \\mathrm { ~ V ~ }$ ，二极管D承受的最高反向电压 $U _ { \\mathrm { R M } }$ 为( )。(1) $\\scriptstyle 1 0 { \\sqrt { 2 } } \\ V$ (2) $2 0 \\sqrt { 2 }$ V (3)10 V R",
+        "bbox": [
+            129,
+            587,
+            833,
+            627
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "5.2.2 在上题中，当输出端开路时，则电压 $\\scriptstyle { u _ { 0 } }$ 为()。 + u D#(1) $1 0 \\sqrt { 2 } \\mathrm { ~ V ~ }$ (2) $2 0 \\sqrt { 2 } \\mathrm { ~ V ~ }$ (3) u",
+        "bbox": [
+            131,
+            629,
+            899,
+            670
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/809202319568f7113a51b03e68d3460eb8163b0bc63e10339dee5ad25ecd28aa.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            710,
+            606,
+            897,
+            674
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "5.3.1 在图 5.03 所示稳压电路中，已知 $U _ { 1 } = 1 0 \\mathrm { ~ V } , U _ { 0 } = 5 \\mathrm { ~ V } , I _ { z } = 1 0 \\mathrm { ~ m A } , R _ { \\mathrm { { z } } } =$ V图 5.03 习题 5.3.1 的图500Ω,则限流电阻R应为()。(1) 1000 Ω (2) 500 Ω (3) 250 Ω",
+        "bbox": [
+            131,
+            671,
+            900,
+            726
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "5.3.2 在图5.04 所示的稳压电路中，已知 $U _ { z } = 6 \\mathrm { ~ V ~ }$ ,则 $U _ { \\mathfrak { o } }$ 为()。(1) 6 V (2) 15 V (3) 21 V",
+        "bbox": [
+            131,
+            728,
+            650,
+            763
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "5.3.3 在图5.05所示的可调稳压电路中 $\\scriptstyle R = 0 . 2 5 \\mathrm { ~ k } \\Omega$ ,如果要得到10V的输出电压，应将 $R _ { p }$ 调到多大？(）(1) 6.8 kΩ (2) 4.5 kΩ (3) 1.75 kΩ",
+        "bbox": [
+            131,
+            765,
+            915,
+            801
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/3964dc197be8b5d2bbd19e0f453b108765c5d3e47b4e67ec967a3d26990a36f4.jpg",
+        "image_caption": [
+            "图5.04 习题5.3.2的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            226,
+            803,
+            475,
+            902
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/c995592a44a7f6b298c3f6ed23e743c2a23b4d4721d21afd524fd5612228d071.jpg",
+        "image_caption": [
+            "图 5.05习题 5.3.3 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            556,
+            807,
+            831,
+            902
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "page_number",
+        "text": "150",
+        "bbox": [
+            80,
+            68,
+            117,
+            85
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            126,
+            33,
+            201,
+            91
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "header",
+        "text": "第5章 直流稳压电源",
+        "bbox": [
+            221,
+            66,
+            416,
+            83
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "B基本题",
+        "text_level": 2,
+        "bbox": [
+            383,
+            121,
+            524,
+            137
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "5.1.5在图5.06中,已知 $R _ { \\mathrm { 1 } } = 8 0 ~ \\Omega$ .直流电压表 $\\textcircled{\\vee}$ 的读数为110 V，试求：(1) 直流电流表 $\\textcircled{4}$ 的读数；(2) 整流电流的最大值；(3) 交流电压表 $\\textcircled{ V _ { y } }$ 的读数；(4)变压器二次电流的有效值。二极管的正向压降忽略不计。",
+        "bbox": [
+            58,
+            153,
+            847,
+            216
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/7ec3790552cbf2fb0464d76fd4b8ab10a96ec7d4ee3fb3ef5a5e3bdc54ad67a3.jpg",
+        "image_caption": [
+            "图 5.06 习题5.1.5 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            331,
+            228,
+            571,
+            321
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "5.1.6 在图5.1.1所示的单相半波整流电路中，已知变压器二次电压的有效值 $U = 3 0 \\mathrm { ~ V ~ }$ ,负载电阻 $R _ { \\mathrm { L } } =$ 100Ω,试问：(1）输出电压和输出电流的平均值U。和I0各为多少？（2)若电源电压波动±10%，二 $U _ { \\mathfrak { o } }$ $I _ { \\mathrm { o } }$ 极管承受的最高反向电压为多少？",
+        "bbox": [
+            57,
+            359,
+            845,
+            414
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "5.1.7 若采用图5.1.3 的单相桥式整流电路，试计算上题。",
+        "bbox": [
+            57,
+            418,
+            490,
+            434
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "5.1.8 有一电压为110 V，电阻为55Ω的直流负载，采用单相桥式整流电路(不带滤波电路)供电，试求变压器二次电压和二次电流的有效值，并选用二极管。",
+        "bbox": [
+            57,
+            436,
+            843,
+            473
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "5.1.9 在图5.07所示的整流电路中，变压器二次电压有效值 $U _ { 1 } = 2 0 \\mathrm { ~ V } , U _ { 2 } = 5 0 \\mathrm { ~ V } ; R _ { 1 } = 1 0 0 \\Omega , R _ { 2 } = 3 0 \\Omega ; =$ 极管最大整流电流 $I _ { \\mathrm { o w } }$ 和反向工作峰值电压 $U _ { \\mathrm { R E M } }$ 如表中所列。（1)试校核电路中各整流桥所选用的二极管型号是否合适。(2)若将绕组2-2′的极性接反，对整流电路有无影响，为什么？(3)若将a,b间连线去掉，电路是否仍能工作？此时输出电压U。和输出电流I等于多少？所选用的二极管 $U _ { \\mathfrak { o } }$ $I _ { \\mathrm { { o } } }$ 是否合适？",
+        "bbox": [
+            57,
+            475,
+            845,
+            570
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/a34b0bf5d10ead544caee7b902de6837f082f17628a616a6a0b27376b69c4737.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            137,
+            579,
+            410,
+            757
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "table",
+        "img_path": "images/7017a9b48ed7fc7b6093bd8b11c9e93d15bd0537951b216a92252af3c54e17c4.jpg",
+        "table_caption": [
+            "图 5.07 习题 5.1.9 的图"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>型号</td><td rowspan=1 colspan=1> $I _ { \\mathrm { o u } } / \\mathrm { A }$ </td><td rowspan=1 colspan=1> $U _ { \\tt R E M } / \\tt V$ </td></tr><tr><td rowspan=1 colspan=1>2CZ52C2CZ55C</td><td rowspan=1 colspan=1>0.11</td><td rowspan=1 colspan=1>100100</td></tr></table>",
+        "bbox": [
+            502,
+            627,
+            781,
+            703
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "5.1.10 有一整流电路如图5.08 所示，(1) 试求负载电阻 $R _ { \\mathrm { L } 1 }$ 和 $R _ { \\perp }$ 上整流电压的平均值 $U _ { \\mathfrak { o } 1 }$ 和 $U _ { \\infty }$ ,并标出实际极性；(2) 试求二极管 $\\mathbb { D } _ { 1 } , \\mathbb { D } _ { 2 } , \\mathbb { D } _ { 3 }$ 中的平均电流 $I _ { \\mathrm { D } 1 } , I _ { \\mathrm { D } 2 } , I _ { \\mathrm { D } 3 }$ 以及各管所承受的最高反向电压。",
+        "bbox": [
+            55,
+            800,
+            842,
+            838
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "5.1.11 有一电解电源，采用三相桥式整流，如要求负载直流电压 $U _ { \\mathrm { o } } = 2 0 ~ \\mathrm { V }$ ,负载电流 $I _ { 0 } = 2 0 0 \\mathrm { ~ A } , ( 1 )$ 试求变压器容量为多少 $\\mathbf { k } \\mathbf { V } \\cdot \\mathbf { A } ; ( 2 )$ 选用整流元件。考虑到变压器二次绕组及管子上的电压降，变压器的二次电压要加大10%。",
+        "bbox": [
+            55,
+            840,
+            843,
+            897
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "5.2.3 在表5.1.1中，试证明单相半波整流时变压器二次电流的有效值 $I = 1 . 5 7 I _ { 0 }$ 。如果带电容滤波电路后，是否仍有上述关系？",
+        "bbox": [
+            53,
+            900,
+            843,
+            938
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "习题",
+        "bbox": [
+            710,
+            67,
+            752,
+            83
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            769,
+            33,
+            847,
+            91
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "page_number",
+        "text": "151",
+        "bbox": [
+            857,
+            67,
+            890,
+            83
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/bba051c5e2e529736c508dbc9207c9c68734e76a5f326a2601715b4c0244388d.jpg",
+        "image_caption": [
+            "图 5.08习题5.1.10 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            352,
+            110,
+            660,
+            290
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "5.2.4 图5.09所示为变压器二次绕组有中心抽头的单相整流电路，二次绕组两段的电压有效值各为 $\\boldsymbol { v } ;$",
+        "bbox": [
+            107,
+            326,
+            885,
+            346
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(1) 试分析在交流电压的正半周和负半周时电流的通路，并标出负载电阻R1上电压 $R _ { \\mathrm { L } }$ $\\boldsymbol { u } _ { 0 }$ 和滤波极性电容器C的极性；",
+        "bbox": [
+            166,
+            347,
+            905,
+            384
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(2)分别画出无滤波电容器和有滤波电容器两种情况下负载电阻上电压u。的波形，试问是全波还 $\\scriptstyle { \\boldsymbol { u } } _ { 0 }$ 是半波整流？",
+        "bbox": [
+            168,
+            385,
+            907,
+            422
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(3)如无滤波电容器，负载整流电压的平均值U。和变压器二次绕组每段的有效值U之间的数值关 $U _ { \\mathrm { o } }$ 系如何？如有滤波电容器，则又如何？",
+        "bbox": [
+            168,
+            424,
+            907,
+            461
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(4)分别说明有滤波电容器和无滤波电容器两种情况下截止时二极管所承受的最高反向电压 $U _ { \\mathrm { R M } }$ 是否都等于 $2 \\sqrt { 2 } \\sigma 。$ 22U。",
+        "bbox": [
+            168,
+            462,
+            907,
+            502
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(5)如果整流二极管D₂虚焊，U0是否是正常情况下的一半？如果变压器二次绕阻中心抽头虚焊， $\\mathrm { D } _ { 2 }$ $U _ { \\mathrm { o } }$ 这时有输出电压吗？",
+        "bbox": [
+            168,
+            505,
+            907,
+            542
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(6) 如果把 $\\mathbf { D } _ { 2 }$ 的极性接反，是否能正常工作？会出现什么问题？",
+        "bbox": [
+            168,
+            544,
+            653,
+            561
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(7) 如果 $\\mathrm { D } _ { 2 }$ 因过载损坏造成短路，还会出现什么其他问题？",
+        "bbox": [
+            168,
+            563,
+            620,
+            580
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(8) 如果输出端短路,又将出现什么问题？",
+        "bbox": [
+            169,
+            583,
+            490,
+            599
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(9) 如果把图中的 $\\mathbf { D } _ { 1 }$ 和 $\\mathrm { D } _ { 2 }$ 都反接，是否仍有整流作用？所不同者是什么？",
+        "bbox": [
+            169,
+            601,
+            732,
+            618
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/733aefd45754e87572754af60698391d39f620ed48a8d474221c85b606c0dda3.jpg",
+        "image_caption": [
+            "图 5.09 习题5.2.4 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            342,
+            620,
+            680,
+            744
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "5.2.5今要求负载电压 $U _ { \\mathrm { { o } } } = 3 0 ~ \\mathrm { V }$ ,负载电流 $I _ { 0 } = 1 5 0 \\ \\mathrm { m A } _ { \\circ }$ 采用单相桥式整流电路，带电容滤波电路。已知交流频率为50Hz，试选用管子型号和滤波电容器，并与单相半波整流电路比较，带电容滤波电路后，管子承受的最高反向电压是否相同？",
+        "bbox": [
+            114,
+            781,
+            910,
+            835
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "5.2.6 在图5.2.4所示的具有π形RC 滤波电路的整流电路中，已知交流电压 ${ \\boldsymbol { U } } = 6 { \\mathrm { ~ V ~ } }$ ,今要求负载电压$U _ { 0 } = 6 ~ \\mathrm { V }$ ,负载电流 $I _ { 0 } = 1 0 0 \\ \\mathrm { m A }$ ,试计算滤波电阻 $R _ { \\circ }$",
+        "bbox": [
+            115,
+            835,
+            910,
+            872
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "5.2.7 在图5.10所示的整流电路中，已知变压器二次电压的有效值 ${ \\cal { U } } = 2 0 { \\mathrm { ~ v ~ } }$ ,负载电阻 $R _ { \\mathrm { 2 } } = 5 0 ~ \\Omega _ { \\circ }$ 试分别计算开关 $\\mathsf { S } _ { 1 } \\sim \\mathsf { S } _ { 4 }$ 在不同合断情况下，负载两端电压U0、电流I、每个二极管中流过的电流I和承受 $U _ { \\mathrm { o } }$ $\\scriptstyle { I _ { 0 } }$ $I _ { \\mathrm { p } }$ 的最高反向电压 $U _ { \\mathrm { R M } }$ 。设 $R = 2 0 ~ \\Omega ,$",
+        "bbox": [
+            115,
+            873,
+            912,
+            932
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "page_number",
+        "text": "152",
+        "bbox": [
+            63,
+            66,
+            99,
+            82
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            107,
+            29,
+            184,
+            87
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "header",
+        "text": "第5章 直流稳压电源",
+        "bbox": [
+            203,
+            64,
+            401,
+            80
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/2f2b1c919445d4bcf9f275f0ac0237d39743da2fb83ca082d91276c6138d1d67.jpg",
+        "image_caption": [
+            "图 5.10 习题 5.2.7 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            228,
+            115,
+            655,
+            254
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "(1) ${ \\mathsf S } _ { \\imath }$ 和 ${ \\mathsf S } _ { 2 }$ 合上，其他断开；",
+        "bbox": [
+            105,
+            294,
+            327,
+            311
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "(2) ${ \\mathsf S } _ { 1 }$ 合上，其他断开；",
+        "bbox": [
+            105,
+            315,
+            287,
+            330
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "(3) $\\mathsf { S } _ { 1 } \\sim \\mathsf { S } _ { 4 }$ 均合上；",
+        "bbox": [
+            105,
+            334,
+            252,
+            349
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "(4) $\\mathsf { S } _ { 1 } , \\mathsf { S } _ { 3 } , \\mathsf { S } _ { 4 }$ 合上 $\\mathbf { \\boldsymbol { S } } _ { 2 }$ 断开；",
+        "bbox": [
+            105,
+            353,
+            321,
+            369
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "(5) $\\mathsf { S } _ { \\imath } \\sim \\mathsf { S } _ { \\ast }$ 均断开。",
+        "bbox": [
+            107,
+            373,
+            253,
+            388
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "5.3.4 稳压二极管稳压电路如图5.11 所示，已知 $u = 2 8 . 2 \\ \\sin \\ \\omega t \\mathrm { ~ V ~ }$ ,稳压二极管的稳压值 ${ { U } _ { z } } = 6 \\mathrm { ~ V ~ } , { { R } _ { \\mathrm { { L } } } } =$ 2 $\\mathbf { \\Delta } \\mathbf { k } \\Omega , R = 1 . 2 \\mathbf { \\Delta k } \\Omega _ { \\circ }$ 试求：",
+        "bbox": [
+            48,
+            388,
+            836,
+            426
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/45fd64982eece764a41a17089cc081f6f2fc5b978110e97c661981c9f0d9af79.jpg",
+        "image_caption": [
+            "图 5.11 习题5.3.4 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            200,
+            429,
+            685,
+            570
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "(1) ${ \\mathsf S } _ { 1 }$ 断开 $S _ { z }$ 合上时的 $I _ { 0 } , I _ { R }$ 和 $I _ { z } ,$",
+        "bbox": [
+            105,
+            609,
+            383,
+            626
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "(2) $\\mathsf { S } _ { 1 }$ 和 ${ \\mathsf S } _ { 2 }$ 均合上时的 $I _ { 0 } , I _ { R }$ 和 $I _ { z }$ ,并说明R=0和 $\\mathrm { D } _ { z }$ 接反两种情况下电路能否起稳压作用。",
+        "bbox": [
+            105,
+            626,
+            794,
+            644
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "5.3.5试分析如何连接图5.12中的各个元器件以及接“地”符号才能得到对“地”为±15V的直流稳压电源，并写出其导通路径。",
+        "bbox": [
+            48,
+            644,
+            836,
+            684
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/e46b365fe3a6f3976628e6b9eed94d252ba097db1b7181930e85e9c0eef8340d.jpg",
+        "image_caption": [
+            "图 5.12习题5.3.5 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            159,
+            692,
+            734,
+            834
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "5.3.6 某稳压电源如图5.13所示，试问：(1) 输出电压U。的实际极性和大小如何？（2) 电容器C和C2 ${ \\dot { \\pmb v _ { 0 } } } ^ { - }$ $\\epsilon _ { \\scriptscriptstyle 1 }$ $\\mathcal { C } _ { 2 }$ 的极性如何？它们的耐压应选多高？(3)负载电阻R的最小值约为多少？(4)如将稳压二极管 $R _ { \\mathrm { L } }$ $\\boldsymbol { \\mathrm { D } } _ { \\boldsymbol { z } }$ 接反,后果如何？(5)如R=0,又将如何？",
+        "bbox": [
+            50,
+            879,
+            840,
+            939
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "header",
+        "text": "习题",
+        "bbox": [
+            699,
+            67,
+            741,
+            84
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            757,
+            33,
+            836,
+            91
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "page_number",
+        "text": "153",
+        "bbox": [
+            845,
+            66,
+            884,
+            83
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/e258c5d7a13fd30c9be62e5352d5f3781f2028a618f453f044569bd0bc1ea549.jpg",
+        "image_caption": [
+            "图5.13习题5.3.6的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            263,
+            124,
+            768,
+            247
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "5.3.7 电路如图5.3.2所示。已知： $U _ { z } = 6 \\mathrm {  ~ V ~ } , R _ { 1 } = 2 \\mathrm {  ~ k \\Omega ~ } , R _ { 2 } = 1 \\mathrm {  ~ k \\Omega ~ } , R _ { 3 } = 2 \\mathrm {  ~ k \\Omega ~ } , U _ { 1 } = 3 0 \\mathrm {  ~ V ~ }$ ,T的电流放大系数$\\beta = 5 0 _ { \\circ }$ 试求：(1) 电压输出范围；(2) 当 $U _ { 0 } = 1 5 \\mathrm { ~ V ~ } , R _ { \\mathrm { L } } = 1 5 0 \\Omega$ 时，调整管T的管耗和运算放大器的输出电流。",
+        "bbox": [
+            115,
+            291,
+            915,
+            346
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "5.3.8 在图 5.14 中，试求输出电压 $U _ { \\mathfrak { o } }$ 的可调范围。",
+        "bbox": [
+            115,
+            349,
+            504,
+            366
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/fc9a5961779c847530e8656f11c5163061b9049e6143658e4630a6f602107a5a.jpg",
+        "image_caption": [
+            "图 5.14 习题5.3.8 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            275,
+            382,
+            752,
+            526
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "C 拓宽题",
+        "bbox": [
+            442,
+            581,
+            586,
+            599
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "5.1.12图5.15 是二倍压整流电路， $U _ { 0 } = 2 \\sqrt { 2 } U$ ,试分析之，并标出 $U _ { \\mathfrak { o } }$ 的实际极性。",
+        "bbox": [
+            114,
+            615,
+            724,
+            632
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/103605e8f291a47917fd36c7261b5e29bf27752c1f7ef1840d70a56f9086de4a.jpg",
+        "image_caption": [
+            "图 5.15 习题5.1.12 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            342,
+            646,
+            682,
+            780
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "5.3.9 图5.16所示的是另一种串联型稳压电路，其比较放大环节由晶体管 $\\mathrm { T } _ { 1 }$ 和电阻 $R _ { * }$ 组成。已知稳压二极管 $\\mathrm { D } _ { 2 }$ 的稳定电压 $U _ { z } = 5 . 3 ~ \\mathrm { V }$ ,电阻 $R _ { 1 } = R _ { 2 } = 2 0 0 \\Omega$ ,晶体管 $\\mathrm { T } _ { 1 }$ 的 $U _ { \\mathrm { B E } } { = } 0 . 7 ~ \\mathrm { V _ { \\circ } }$ (1) 当电位器 $R _ { p }$ 的滑动触头在最下端时，测得输出电压 $U _ { \\mathfrak { o } }$ 为15 V，试求 $R _ { \\mathfrak { p } }$ 的值；(2) 输出电压 $U _ { \\mathfrak { o } }$ 的可调范围是多少?(3) 试分析其稳压过程。",
+        "bbox": [
+            114,
+            820,
+            910,
+            895
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "5.3.10 试设计一直流稳压电源，其输入为220 V/50 Hz的交流电源，输出电压 $U _ { \\mathbf { o } }$ 为15V,最大输出电流为500mA,采用单相桥式整流电路(带电容滤波)和三端集成稳压器(输入、输出电压差为5V)。",
+        "bbox": [
+            112,
+            898,
+            910,
+            935
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "page_number",
+        "text": "154",
+        "bbox": [
+            77,
+            67,
+            112,
+            83
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            121,
+            32,
+            200,
+            91
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "header",
+        "text": "第5章 直流稳压电源",
+        "bbox": [
+            216,
+            66,
+            413,
+            84
+        ],
+        "page_idx": 31
+    }
+]

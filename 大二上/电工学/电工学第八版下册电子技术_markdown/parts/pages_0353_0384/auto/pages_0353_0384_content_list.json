@@ -1,0 +1,4734 @@
+[
+    {
+        "type": "text",
+        "text": "(5) 访问该 RAM时，每次会选中多少个存储单元？",
+        "bbox": [
+            124,
+            107,
+            504,
+            123
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "10.2.3 什么是RAM的位数扩展和字数扩展？如何实现位数和字数的同时扩展？",
+        "bbox": [
+            60,
+            126,
+            667,
+            143
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "10.2.4 试比较 ROM 和RAM的基本结构和主要功能的异同，为什么 ROM 是非易失性存储器，而RAM是易失性存储器？",
+        "bbox": [
+            60,
+            147,
+            847,
+            185
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "10.3 可编程逻辑器件",
+        "text_level": 2,
+        "bbox": [
+            312,
+            208,
+            591,
+            231
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "可编程逻辑器件 $( \\mathrm { P L D } ^ { \\mathbb { O } } )$ 是20世纪70年代发展起来的半导体通用集成电路，它是泛指可由用户自行定义逻辑功能(通过编程实现)的一类逻辑器件的总称。PLD如同一张白纸，用户可以采用适当的编程方式完成大部分现代数字系统的设计，这不仅可以大大缩短系统的设计时间，而且还能简化系统结构，提高系统的可靠性。PLD技术已成为电子设计领域中最具活力和发展前途的一项技术。",
+        "bbox": [
+            57,
+            253,
+            843,
+            361
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "10.3.1 可编程逻辑器件概述",
+        "text_level": 2,
+        "bbox": [
+            95,
+            373,
+            396,
+            394
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. PLD 的发展进程",
+        "text_level": 2,
+        "bbox": [
+            95,
+            409,
+            270,
+            425
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "从20世纪70年代至今，PLD技术得到飞速发展，其发展进程大致可分为四个阶段，如表10.3.1所示。",
+        "bbox": [
+            57,
+            428,
+            842,
+            470
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/0054570376f96c41a085095a2a6ec5e6a73cf2913ba0967794acfca1a262ad8b.jpg",
+        "table_caption": [
+            "表10.3.1可编程逻辑器件发展进程简表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td></td><td rowspan=1 colspan=1>阶段</td><td rowspan=1 colspan=1>大致时间</td><td rowspan=1 colspan=1>器件主要进展情况</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>第1阶段</td><td rowspan=1 colspan=1>20世纪70年代初期</td><td rowspan=1 colspan=1>出现了熔丝工艺编程、只能写一次、不能擦除和重写的可编程只读存储器 $( \\mathrm { P R O M } ^ { \\circ } )$ ，随后又出现紫外线可擦除只读存储器(EPROM)和电可擦除只读存储器 $( \\mathbb { E } ^ { 2 } \\mathrm { P R O M } ^ { \\mathfrak { Q } } )$ 。这些器件价格便宜、速度低、易于编程，适合于存储函数和数据表格，但由于结构的限制，它们只能完成简单的数字逻辑功能</td></tr><tr><td></td><td rowspan=1 colspan=1>第2阶段</td><td rowspan=1 colspan=1>20世纪70年代中期</td><td rowspan=1 colspan=1>出现了结构上稍微复杂的可编程阵列逻辑 $( \\mathrm { P A L } ^ { \\mathfrak { P } } )$ 和通用阵列逻辑 $( G A L ^ { \\mathfrak { S } } )$ 器件，正式被称为PLD。GAL采用 $\\operatorname { E } ^ { 2 } \\operatorname { P R O M }$ 工艺，彻底解决了熔丝型可编程器件的一次性可编程问题，实现了电可擦除、电可改写，GAL输出结构是可编程的逻辑宏单元 $( \\mathrm { O L M C } ) ^ { \\textcircled { 6 } }$ ;由于GAL的设计具有很强的灵活性，所以至今仍被使用</td></tr><tr><td rowspan=1 colspan=2>第3阶段</td><td rowspan=1 colspan=1>20世纪80年代中期</td><td rowspan=2 colspan=1>出现了集成度更高、设计更灵活、可擦除、可编程的 $\\mathrm { C P L D } ^ { \\oslash }$ 和 $\\mathrm { F P G A } ^ { \\otimes }$ 。CPLD大多基于乘积项技术 $\\scriptstyle \\mathbf { \\cdot } \\mathbf { E ^ { 2 } P R O M }$ 工艺;FPGA一般基于查找表技术、SRAM工艺。一般认为 $\\mathrm { C P L D ^ { \\ast } }$ 逻辑丰富”，更适合完成各种算法和组合逻辑；FPGA“时序丰富”，更适合于完成时序逻辑。但随着技术的发展，新推出的产品逐渐模糊了CPLD 和FPGA的区别</td></tr><tr><td rowspan=1 colspan=2></td><td rowspan=1 colspan=1></td></tr></table>",
+        "bbox": [
+            55,
+            498,
+            842,
+            931
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "提示：  \n①PLD 是  \nprogrammablelogic device的缩写。  \n②PROM是programmableread only  \nmemory 的  \n缩写。  \n③E2PROM  \n是 electricallyerasable  \nprogrammableread only  \nmemory的  \n缩写。  \n④PAL是  \nprogrammablearray logic  \n的缩写。  \n⑤GAL是  \ngeneric  \narray logic  \n的缩写。  \n⑥OLMC是  \noutput logic  \nmacro cell  \n(输出逻辑  \n宏单元)的  \n缩写。  \n⑦CPLD 是  \ncomplex  \nprogrammablelogic device  \n的缩写。  \n⑧FPGA 是  \nfield pro-  \ngrammable  \ngate array  \n的缩写。",
+        "bbox": [
+            843,
+            185,
+            937,
+            872
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "10.3 可编程逻辑器件",
+        "bbox": [
+            557,
+            64,
+            751,
+            80
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            768,
+            28,
+            847,
+            87
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "347",
+        "bbox": [
+            855,
+            64,
+            892,
+            80
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/2ee13d81409535be2bf92077d5f9f0a7696a8187881ea712b34ba17cdb9ace5f.jpg",
+        "table_caption": [
+            "续表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>阶段</td><td rowspan=1 colspan=1>大致时间</td><td rowspan=1 colspan=1>器件主要进展情况</td></tr><tr><td rowspan=1 colspan=1>第4阶段</td><td rowspan=1 colspan=1>20世纪90年代末期</td><td rowspan=1 colspan=1>出现了 $\\mathsf { S O P C } ^ { \\mathbb { O } }$ 和 $\\mathsf { S O C } ^ { \\mathbb { \\sigma } }$ 技术，是PLD 和 $\\operatorname { A S I C } ^ { \\mathfrak { D } }$ 技术融合的结果，涵盖了实时化数字信号处理技术、高速数据收发器、复杂计算和嵌人式系统设计技术的全部内容。这一阶段的逻辑器件实现了软件需求和硬件设计的完美结合，使PLD的应用范围从单片扩展到系统级。目前，基于PLD的概念仍在继续向前发展</td></tr></table>",
+        "bbox": [
+            100,
+            120,
+            892,
+            282
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2. PLD 的分类",
+        "text_level": 2,
+        "bbox": [
+            139,
+            302,
+            278,
+            319
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "表10.3.2是针对常见的PROM、PAL、GAL、CPLD和FPGA器件从不同角度进行的分类，随着技术的发展，很多技术在不断融合，因此PLD的分类也不是绝对的。",
+        "bbox": [
+            100,
+            319,
+            894,
+            363
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/77b5fdb40b6c2220c33a699b3c6647b221ec4230d29562d0dd89a8294f58ce77.jpg",
+        "table_caption": [
+            "表 10.3.2PLD 的分类"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>名称</td><td>按集成度</td><td>按编程次数</td><td>按编程工艺</td><td>按结构特点</td><td>按数据是否易失</td></tr><tr><td>PROM</td><td>简单 PLD</td><td>一次性编程</td><td>熔丝编程工艺</td><td>基于乘积项结构</td><td>非易失类器件</td></tr><tr><td>PAL</td><td>简单 PLD</td><td>一次性编程</td><td>熔丝编程工艺</td><td>基于乘积项结构</td><td>非易失类器件</td></tr><tr><td>GAL</td><td>简单 PLD</td><td>可多次编程</td><td>E²PROM工艺</td><td>基于乘积项结构</td><td>非易失类器件</td></tr><tr><td>CPLD</td><td>复杂PLD</td><td>可多次编程</td><td>E²PROM工艺</td><td>基于乘积项结构</td><td>非易失类器件</td></tr><tr><td>FPGA</td><td>复杂PLD</td><td>可多次编程</td><td>SRAM 工艺</td><td>基于查找表结构</td><td>易失类器件</td></tr></table>",
+        "bbox": [
+            104,
+            388,
+            894,
+            541
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "3. PLD 器件的开发环境与编程方式",
+        "text_level": 2,
+        "bbox": [
+            141,
+            560,
+            462,
+            577
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "在现代数字系统设计中，电子设计自动化 $\\left( \\mathrm { E D A } ^ { \\textcircled { 4 } } \\right)$ 技术已经被广泛使用，所谓EDA技术就是以计算机为工作平台，以EDA软件工具为开发环境，以PLD器件或者ASIC专用集成电路为目标器件设计实现电路系统的一种技术。针对PLD器件，主要是利用EDA软件对FPGA和CPLD器件进行编程以实现所需要的逻辑功能。常见的EDA软件有两大类：一类是专业EDA软件公司开发的工具，也称为第三方 EDA软件工具；另一类是FPGA/CPLD芯片厂家提供的开发工具，也称为集成FPGA/CPLD开发工具。",
+        "bbox": [
+            100,
+            580,
+            900,
+            707
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(1) 常用的 FPGA/CPLD 集成开发工具",
+        "text_level": 2,
+        "bbox": [
+            144,
+            709,
+            495,
+            727
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "FPGA/CPLD集成开发工具可以完成从设计输入(原理图或者硬件描述语言 $\\mathrm { H D L } ^ { \\mathfrak { S } }$ )、逻辑综合、模拟仿真到适配下载等全部工作。常用的FPGA/CPLD集成开发工具如表10.3.3所示。关于每种开发软件的使用方法，本书不做详细介绍，读者可参阅相关资料学习使用。",
+        "bbox": [
+            102,
+            728,
+            900,
+            813
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/a08131eafea036c902d04f686443a8c597668e286f54636688a69ff2c6e896ee.jpg",
+        "table_caption": [
+            "表 10.3.3常用的 FPGA/CPLD 集成开发工具"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td colspan=\"1\" rowspan=\"1\">软件名称</td><td colspan=\"1\" rowspan=\"1\">开发公司</td><td colspan=\"1\" rowspan=\"1\">开发工具说明</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Quartus ⅡI</td><td colspan=\"1\" rowspan=\"1\">Altera</td><td colspan=\"1\" rowspan=\"1\">继MAX+plusⅡ后的新一代开发工具，适合大规模 FPGA 的开发。QuartusⅡ提供了更优化的综合和适配功能，改善了对第三方仿真和时域分析工具的支持</td></tr><tr><td colspan=\"1\" rowspan=\"1\">ISE</td><td colspan=\"1\" rowspan=\"1\">Xilinx</td><td colspan=\"1\" rowspan=\"1\">它提供给用户一个从设计输入到综合、布线、仿真、下载的全套解决方案，并设计有同其他 EDA工具的接口</td></tr><tr><td colspan=\"1\" rowspan=\"1\">ispLEVER</td><td colspan=\"1\" rowspan=\"1\">Lattice</td><td colspan=\"1\" rowspan=\"1\">继ispDesignEXPERT后的新一代集成开发工具，该软件同时集成了许多第三方专业工具</td></tr></table>",
+        "bbox": [
+            107,
+            840,
+            897,
+            925
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "348",
+        "bbox": [
+            55,
+            65,
+            94,
+            80
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            100,
+            28,
+            179,
+            87
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            196,
+            61,
+            510,
+            79
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "",
+        "table_caption": [
+            ""
+        ],
+        "table_footnote": [],
+        "bbox": [
+            45,
+            118,
+            833,
+            246
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(2) FPGA/CPLD 的编程方式",
+        "text_level": 2,
+        "bbox": [
+            84,
+            262,
+            346,
+            280
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "在传统数字电路设计中，一旦把元器件焊接在印制电路板 $( \\mathrm { P C B } ^ { \\mathbb { O } } )$ 上，当需要修改时，需要设计者花费大量时间修改电路甚至重新设计PCB。FPGA和CPLD的出现解决了这一难题，因为FPGA和CPLD作为通用器件具有在线可编程或重新配置功能，设计者可以在没有设计具体电路之前就把 FPGA或CPLD 焊接在 PCB 上，然后根据具体设计和调试需要随意改变整个电路的硬件逻辑关系，而不必改变电路板的结构，这种方式也称为在系统可编程 $( \\mathrm { I S P } ^ { \\mathcal { Q } } )$ )。在系统可编程技术使PLD器件的编程变得容易，允许用户先制板、装配，后编程、调试。常见的FPGA/CPLD编程方式主要有2种，具体如表10.3.4所示。",
+        "bbox": [
+            42,
+            279,
+            833,
+            453
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "提示：  \n①PCB 是  \nprinted  \ncircuit  \nboard 的  \n缩写。  \n②ISP 是  \nin system  \nprogramma-bility的  \n缩写。",
+        "bbox": [
+            835,
+            256,
+            912,
+            450
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "table",
+        "img_path": "images/a76ee05bad5480d2c90f0329c58d2aa282a65881f520c649a5608ec20da56ca3.jpg",
+        "table_caption": [
+            "表 10.3.4 常见的 FPGA/CPLD 编程方式"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>编程方式</td><td rowspan=1 colspan=1>说明</td></tr><tr><td rowspan=1 colspan=1>基于电可擦除存储单元的E2PROM 或 Flash 技术</td><td rowspan=1 colspan=1>CPLD一般使用此技术进行编程。CPLD为非易失器件，被编程后改变了电可擦除存储单元中的信息，掉电后编程数据可保持。某些FPGA也采用Flash 技术</td></tr><tr><td rowspan=1 colspan=1>基于 SRAM 查找表结构</td><td rowspan=1 colspan=1>大部分FPGA采用这种编程工艺。由于SRAM的易失性，掉电后信息立即丢失，每次加电时，数据都必须重新配置。这类器件的编程一般称为配置</td></tr></table>",
+        "bbox": [
+            47,
+            476,
+            833,
+            633
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(3) PLD 设计流程",
+        "text_level": 2,
+        "bbox": [
+            87,
+            651,
+            258,
+            669
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "PLD(主要包括FPGA和CPLD)是一种半定制的器件，器件内已做好各种逻辑资源，用户只需对器件内部资源进行合理编程设计就可实现所需要的功能，而且可以反复修改，反复编程，直到满足设计要求，具有开发效率高、成本低、风险小等设计优点。图10.3.1是用PLD实现基本逻辑电路的设计流程。首先根据所选PLD器件的生产厂商下载该公司提供的设计工具，然后在计算机上通过原理图或HDL方式完成设计输入，最后通过综合、仿真及编程下载，完成整个PLD器件的设计。",
+        "bbox": [
+            43,
+            669,
+            840,
+            800
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "10.3.2 PLD的结构方框图",
+        "text_level": 2,
+        "bbox": [
+            85,
+            810,
+            371,
+            832
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "PLD的结构方框图如图10.3.2所示。其核心部分是两个逻辑门阵列(与阵列和或阵列)。与阵列在前，通过输入电路接收输入逻辑变量;或阵列在后，通过输出电路送出输出逻辑变量。不同类型的PLD，结构差异很大，但它们的共同之处是，都有一个与阵列和一个或阵列。有的PLD内部还有反馈电路。",
+        "bbox": [
+            43,
+            841,
+            840,
+            929
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "10.3可编程逻辑器件",
+        "bbox": [
+            544,
+            59,
+            737,
+            76
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            756,
+            24,
+            831,
+            83
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "349",
+        "bbox": [
+            842,
+            59,
+            880,
+            74
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/fa63545750e055d770b51888a36ebd1f68e900fbc3addd0d7b3ac45c6fb152d8.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "可编程逻辑器件实物图"
+        ],
+        "bbox": [
+            35,
+            227,
+            117,
+            284
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/df4658fe7d7a6e8d10efb1416aac14cb412a13a01aa5ba20c2ae7bac31c9407f.jpg",
+        "image_caption": [
+            "图10.3.1 用PLD 实现基本逻辑电路的设计流程"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            319,
+            109,
+            731,
+            414
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/1d6ab09c9f870ea1f55f3cf14b0ad3c5d16458d73de3878f451903840510e707.jpg",
+        "image_caption": [
+            "图 10.3.2 PLD 的结构方框图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            183,
+            483,
+            868,
+            629
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "作为用户，可根据实际需要，使用编程工具和编程软件，对厂家提供的PLD产品的与阵列和或阵列(或者其中之一)进行编程，从而获得所需要的逻辑关系和逻辑功能。有的PLD输出电路也可编程。",
+        "bbox": [
+            124,
+            669,
+            929,
+            731
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "PLD电路结构复杂，线路纵横交错，编程点和门电路甚多。为了清晰准确地表示PLD的电路连接和逻辑关系，采用了一些不同于常规的表示方法。",
+        "bbox": [
+            126,
+            733,
+            927,
+            774
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "1. 行线和列线的交叉点",
+        "text_level": 2,
+        "bbox": [
+            168,
+            777,
+            379,
+            794
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "在图10.3.3中，两条导线的交叉点处，有三种含义。图(a)所示的圆点表示两条导线是连通的，该点是固定连接点。PLD出厂时，厂家已经将该点“固化”成永久性连接点，用户不能改变。图(b)所示的叉点也表示两线是连通的，但该点是编程点，厂家留给用户编程用。用户编程时，如果需要两线连通，则保留“×”点;如果需要两线断开，则擦除“×”点。图(c)既无圆点又无叉点，表示两线是断开的;或者是编程时“×”点被擦除过(见下面内容PROM)，两线已不再连通。",
+        "bbox": [
+            126,
+            796,
+            931,
+            923
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            121,
+            30,
+            200,
+            90
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "350",
+        "bbox": [
+            75,
+            67,
+            114,
+            83
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            218,
+            64,
+            534,
+            82
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/a44026dc72a6a2d346e3c552c6b891548d67cb9c6f19c89820ebc576765ddf3e.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            265,
+            110,
+            361,
+            179
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/b6f12364661095d65613d8efa86e89a607b834c3a816d4cfb398d7547fdc3ae5.jpg",
+        "image_caption": [
+            "(b)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            389,
+            110,
+            487,
+            179
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/f2e211949655bfd0c858e692c298739d727fc46b521fd5f3bbc243c89d3f0aef.jpg",
+        "image_caption": [
+            "(c)",
+            "图 10.3.3PLD 中三种交叉点"
+        ],
+        "image_footnote": [
+            "(a) 固定连接；（b) 编程连接；(c) 断开连接"
+        ],
+        "bbox": [
+            515,
+            110,
+            610,
+            178
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "2. 与门和或门",
+        "text_level": 2,
+        "bbox": [
+            82,
+            263,
+            211,
+            281
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "图10.3.4所示表明了与门和或门在PLD中的画法。与门输出 $Y _ { 1 } = A B D$ (变量 C 和与门无关)，或门输出 $Y _ { 2 } = A + B + C$ (变量D和或门无关)。与门和或门都有输入线和输出线。与门的输入线只有一条，称为乘积线;输出线的 $Y _ { 1 } = A B D$ 称为与项。或门的输人线也只有一条，称为相加线;输出线的 $Y _ { 2 } = A + B + C$ 称为或项。输入端的A,B,C,D称为输入变量。",
+        "bbox": [
+            40,
+            282,
+            828,
+            372
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/7d560c6afb7bfe654c072c6fe6c892054b23ea505ac9792f28f9bb0d80dc536f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            164,
+            388,
+            280,
+            467
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/4c44dd7c57e81e670daaa4833a97e83d96f8428460f447e7f416541b60226614.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            282,
+            382,
+            425,
+            481
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/24b4c992a2911078059c2a4abb4e76f602027690c2d1c8cf03945fe0760223e6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            443,
+            386,
+            561,
+            479
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/0fea3224c9a1164122907138ba2d5155a1417ba7c73e571053b08714610e0bbd.jpg",
+        "image_caption": [
+            "(b)",
+            "图 10.3.4 PLD 中的与门和或门(a) 与门；(b) 或门"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            564,
+            382,
+            707,
+            462
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "3. 输入互补缓冲器和输出三态缓冲器",
+        "text_level": 2,
+        "bbox": [
+            82,
+            574,
+            410,
+            592
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "输入互补缓冲器如图10.3.5所示。 $Y _ { 1 } = \\overline { { A } }$ 为反相缓冲器的输出， $Y _ { 2 } = A$ 为同相缓冲器的输出。输入互补缓冲器可以提供互补的原变量A和反变量 $\\overline { { A } }$ 还可以增强电路带负载的能力。输入互补缓冲器主要用于PLD的输入电路和反馈输入电路。",
+        "bbox": [
+            40,
+            598,
+            828,
+            670
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "输出三态缓冲器如图10.3.6(a)和(b)所示，主要用于PLD的输出电路。",
+        "bbox": [
+            80,
+            671,
+            694,
+            690
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/5bf7529b92a19b79c42b0561e38289c4e5008cfd51b1a8fefc1a206cfc845622.jpg",
+        "image_caption": [
+            "图10.3.5 输人互补缓冲器"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            129,
+            711,
+            327,
+            776
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/6c26844fa8f765298af84b3a846f17f4a8ef2c6a8d83665151046c4f5a8e7986.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            411,
+            703,
+            563,
+            756
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/c57cad1835fccb1071db2e786112ca4246caacfbb0eb106efa1b06b6c61c902d.jpg",
+        "image_caption": [
+            "(b)",
+            "图10.3.6 输出三态缓冲器"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            591,
+            703,
+            741,
+            749
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "10.3.3 可编程只读存储器",
+        "text_level": 2,
+        "bbox": [
+            82,
+            833,
+            357,
+            853
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "由10.2节可知，只读存储器(ROM)存储的信息是固定的，用户不能改变。而实际应用时，用户往往需要自己编程，根据自己的意愿将某些数据和信息存储到ROM中，长期保存。为适应这种需要，只读存储器的制造技术得到了发展，先后出现了几种类型的可编程只读存储器，一次编程只读存储器(PROM)是其中的一种。",
+        "bbox": [
+            38,
+            864,
+            828,
+            928
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "10.3可编程逻辑器件",
+        "bbox": [
+            542,
+            58,
+            736,
+            76
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            752,
+            23,
+            825,
+            82
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "351",
+        "bbox": [
+            840,
+            59,
+            875,
+            74
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/6d1dfd4279f4a77bb55d5da92a23064c2083bab5e7e5153c441452421b922dd7.jpg",
+        "image_caption": [
+            "图 10.3.8 PROM存储单元全部存1的存储矩阵"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            173,
+            564,
+            863,
+            883
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            110,
+            98,
+            559,
+            118
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "提示：  \n①如果制作的是MOS场效应晶体管，则所存内容全部为0。",
+        "bbox": [
+            23,
+            141,
+            110,
+            265
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "厂家为了用户的需求，在制造这种器件时，让存储矩阵中所有存储单元的内容全部为1。其具体结构是:在存储矩阵的每个交叉点处(存储单元)都制作了二极管或双极型晶体管或MOS场效应晶体管①，而且，每个管子都串联了一个快速熔丝,如图10.3.7(a)，(b)，(c)所示。",
+        "bbox": [
+            110,
+            116,
+            907,
+            204
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/87a78324734b7de785dbdef66de71a272d4fb3adfbc2620b3ffb92c8e292065f.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            208,
+            204,
+            381,
+            322
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/9d033521ba1afe7655d418d5ffba9a5568a9b24778b537dfeb5aa5cb2c17cf93.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            423,
+            203,
+            605,
+            343
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/769c580f435a6a610b32bea5546830b5aa822cf2869e057ec1266d6ef3cc13c9.jpg",
+        "image_caption": [
+            "(c)",
+            "图10.3.7PROM存储单元中的熔丝"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            642,
+            199,
+            815,
+            317
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "图10.3.8(a)所示就是 $N \\times M = 4 \\times 4$ 的存储单元全部存1的存储矩阵。这样的PROM芯片实际上是个“空片”，就像一张白纸，什么信息也没存储。用户编程时，根据逻辑要求，如果某些存储单元应当存1,则保留其熔丝;而另一些存储单元应当存0，就借助编程工具用脉冲电流将其熔丝烧断就行了。显然，熔丝被烧断后，不能恢复。只能编程一次，一次成功。而且一旦编好就不能再行修改，所以称为一次编程只读存储器，用PROM表示。和ROM一样，一次编程写入的信息可以长期保存。",
+        "bbox": [
+            117,
+            385,
+            914,
+            516
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "图10.3.8(a)所示是未编程的存储矩阵，字线和位线的交叉点全部都是编程点，用“×”表示，即成为图10.3.8(b)所示的存储矩阵阵列图，非常清晰和直观。",
+        "bbox": [
+            117,
+            516,
+            915,
+            560
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(a)",
+        "bbox": [
+            411,
+            875,
+            435,
+            890
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(b)",
+        "bbox": [
+            749,
+            872,
+            773,
+            887
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "352",
+        "bbox": [
+            67,
+            61,
+            105,
+            77
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            112,
+            26,
+            191,
+            84
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            208,
+            57,
+            524,
+            76
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【例10.3.1】在图10.3.8(a)所示的PROM存储矩阵中,编程时已将其中的一些熔丝烧断，如图10.3.9(a)所示，根据此图：",
+        "bbox": [
+            43,
+            104,
+            830,
+            145
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(1)画出存储矩阵的编程阵列图；",
+        "bbox": [
+            84,
+            147,
+            378,
+            166
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(2) 说明存储矩阵存储的内容；",
+        "bbox": [
+            84,
+            168,
+            359,
+            187
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(3) 写出存储矩阵输出端 $D _ { 0 } \\sim D _ { 3 }$ 的逻辑式。",
+        "bbox": [
+            84,
+            190,
+            465,
+            209
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/29364a99da6126425c35f49a5840e5b733ff014d34fff795968bdbba398dc2d3.jpg",
+        "image_caption": [
+            "(a)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            70,
+            225,
+            534,
+            538
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "chart",
+        "img_path": "images/007e8886678c5d023dc1efa2c53e7bf83ebadcb84daf09e5a4dcfcf5923fd508.jpg",
+        "content": "",
+        "chart_caption": [
+            "(b)",
+            "图10.3.9PROM 编程后的存储矩阵"
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            569,
+            349,
+            794,
+            537
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "[解】(1)仔细查看图10.3.9(a),并和图10.3.8(a),(b)对照，凡是熔丝被烧断的编程点，将 $\" \\times \"$ 擦除；未被烧断熔丝的编程点，将 $\\therefore x ^ { n }$ 保留。存储矩阵的编程阵列图如图10.3.9(b)所示。",
+        "bbox": [
+            40,
+            605,
+            825,
+            667
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(2) 存储矩阵存储的内容为：由图10.3.9(b)可见,存储的内容是1001,1100,1001和0110四个字单元。",
+        "bbox": [
+            38,
+            669,
+            826,
+            711
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(3)存储矩阵输出端或门输出的逻辑式为",
+        "bbox": [
+            80,
+            713,
+            447,
+            732
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "img_path": "images/8b24929f961167f9072dbadb08beec5a5b4357a9085a179afb8fccb910c54656.jpg",
+        "text": "$$\n\\begin{array} { r l } & { D _ { 0 } = W _ { 0 } + W _ { 2 } } \\\\ & { D _ { 1 } = W _ { 3 } } \\\\ & { D _ { 2 } = W _ { 1 } + W _ { 3 } } \\\\ & { D _ { 3 } = W _ { 0 } + W _ { 1 } + W _ { 2 } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            349,
+            736,
+            489,
+            822
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "除存储矩阵外.PROM还含有地址译码器，完整的PROM的基本结构常用图10.3.10的阵列图表示。它由一个固定的与阵列(地址译码器)和一个可编程的或阵列(存储矩阵)组成，地址译码器中的圆点表示固定连接点，存储矩阵中的叉点表示编程点，这就是一个尚未编程的PROM阵列图。下面通过举例来说明PROM的应用，并从中理解怎样在PROM阵列图上进行编程。",
+        "bbox": [
+            38,
+            824,
+            826,
+            933
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "10.3可编程逻辑器件",
+        "bbox": [
+            541,
+            61,
+            734,
+            80
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            752,
+            28,
+            828,
+            86
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "353",
+        "bbox": [
+            838,
+            63,
+            877,
+            79
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/d427d60af8bca9e230e8233d314dccf8b871807d38ae4cbdfb2b3ce7e6511f7b.jpg",
+        "image_caption": [
+            "图10.3.10PROM 的基本结构图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            221,
+            101,
+            842,
+            443
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【例10.3.2】试用PROM实现一组逻辑函数",
+        "bbox": [
+            173,
+            483,
+            573,
+            502
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/c055cfb29d57a24faeab0dfe759291948e66358ff41a49801b3e92ca4d234d3c.jpg",
+        "text": "$$\n\\begin{array} { l } { Y _ { 0 } = \\overline { { A } } C } \\\\ { Y _ { 1 } = A B \\overline { { C } } } \\\\ { Y _ { 2 } = A \\overline { { B } } C \\overline { { D } } + \\overline { { A } } B C D + B C \\overline { { D } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            344,
+            505,
+            556,
+            579
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【解】（1）由于PROM的地址译码器是最小项译码器，所以需把 $Y _ { 0 } \\sim Y _ { 2 }$ 各式化为最小项形式",
+        "bbox": [
+            132,
+            580,
+            931,
+            620
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ea2562ecf31007e3a30ad75d86aa6af735ac39a2e38fe8b29ae70c28da35d44d.jpg",
+        "text": "$$\n\\begin{array} { r l } & { Y _ { 0 } \\equiv \\bar { A } G \\left( \\bar { B } + \\bar { B } \\right) } \\\\ & { = \\bar { A } \\overline { { B } } \\ : G \\bar { C } \\ : \\bar { A } B G } \\\\ & { \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad } \\\\ & { \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad } \\\\ & { \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad } \\\\ & { \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad } \\\\ & { \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad } \\\\ & { \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad } \\\\ & { \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad } \\\\ & { \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad } \\\\ & { \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad } \\\\ &  \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            388,
+            623,
+            673,
+            906
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "可以清楚地看出， $Y _ { 0 } \\sim Y _ { 2 }$ 各式总共含有8个最小项 $m _ { 2 } , m _ { 3 } , m _ { 6 } , m _ { 7 } , m _ { 1 0 } , m _ { 1 2 } , m _ { 1 3 }$ 和 m140 $m _ { 1 4 }$",
+        "bbox": [
+            137,
+            908,
+            882,
+            926
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "354",
+        "bbox": [
+            84,
+            64,
+            122,
+            79
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            131,
+            34,
+            208,
+            86
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "第10章 存储器和可编程逻辑器件",
+        "bbox": [
+            226,
+            60,
+            541,
+            78
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(2) 按 $Y _ { 0 } \\sim Y _ { 2 }$ 各式总共含有的最小项编程，可画出图10.3.11所示的阵列图。画法是：标出输入变量的原变量A,B,C,D和反变量 $\\overline { { A } } , \\overline { { B } } , \\overline { { C } } , \\overline { { D } } \\circ$ 在与阵列上用圆点标出上述8个最小项(其余不用的最小项不必标出)。在或阵列上根据 $Y _ { 0 } \\sim Y _ { 2 }$ 各式所含有的最小项选留编程点“×”(未标叉点处表示已被擦除)。",
+        "bbox": [
+            47,
+            107,
+            836,
+            195
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/5ae6e16c7a4e3e127c76769bbe410fca828241db56d5b2182157a800ab7106c7.jpg",
+        "image_caption": [
+            "图10.3.11 用PR0M产生一组逻辑函数"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            117,
+            206,
+            759,
+            581
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "PROM只能编程一次，而且不能修改。于是，在它的基础上采取了一些技术措施，又先后出现了紫外线擦除可编程只读存储器(EPROM)、电信号擦除可编程只读存储器$\\left( \\mathrm { E } ^ { 2 } \\mathrm { P R O M } \\right)$ 和快闪存储器，它们既能擦除修改，又能编程，性能更为优越。",
+        "bbox": [
+            42,
+            620,
+            831,
+            682
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "应当说明的是，以上几种可编程只读存储器都属于可编程逻辑器件，但从使用角度看，在大多数情况下，只用其读出状态，注重其存储功能，把它们当作只读存储器使用。",
+        "bbox": [
+            42,
+            683,
+            828,
+            725
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "10.3.4 可编程阵列逻辑",
+        "text_level": 2,
+        "bbox": [
+            82,
+            736,
+            337,
+            757
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "可编程阵列逻辑 $( \\mathrm { P A L } ^ { \\mathbb { O } } )$ 的基本结构如图10.3.12所示，与阵列(可编程)和或阵列(固定，不能编程)是它的基本组成部分。",
+        "bbox": [
+            40,
+            770,
+            826,
+            812
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "PAL的实际产品常画成图10.3.13所示的阵列图，此种画法能更清楚地表达与-或逻辑关系。例如或门输出 $D _ { 2 }$ ，它含有四个与项，来自与阵列最上面四行编程点。每个与门乘积线上的变量关系也一目了然。",
+        "bbox": [
+            40,
+            814,
+            830,
+            876
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "提示：①PAL是programm-able arraylogic 的缩写。",
+        "bbox": [
+            830,
+            725,
+            902,
+            831
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "由图10.3.13可知，编程前，与阵列所有行线和列线交叉点处的熔丝均为接通状态，打“×”处都是编程点。编程时，根据需要将其保留或擦除。",
+        "bbox": [
+            40,
+            878,
+            828,
+            920
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "10.3可编程逻辑器件",
+        "bbox": [
+            547,
+            63,
+            739,
+            80
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            759,
+            32,
+            823,
+            87
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "355",
+        "bbox": [
+            845,
+            64,
+            884,
+            79
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/1f5f4a086eeaf72d2db762fc13462a512643a1256d0ffab347513219011650f5.jpg",
+        "image_caption": [
+            "图 10.3.12PAL基本结构图(之一)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            248,
+            114,
+            821,
+            439
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/c303841438fad21ae687c38dc8f31674471758cba1f5d217df8d43d53640dbb9.jpg",
+        "image_caption": [
+            "图 10.3.13 PAL 基本结构图(之二)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            299,
+            498,
+            778,
+            795
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【例10.3.3】今有4位二进制数 $A B C D _ { \\circ }$ 试自选PAL芯片设计一个数值判别电路:若ABCD数值小于10时，逻辑函数 $Y _ { \\mathrm { i } } = \\mathbf { 1 }$ ;数值等于10时， $\\textstyle \\mathcal Y _ { 2 } = 1$ ;数值大于10时， $Y _ { 3 } = \\mathbf { 1 }$",
+        "bbox": [
+            141,
+            840,
+            937,
+            881
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【解】（1)由题意列出逻辑状态表，见表10.3.5。",
+        "bbox": [
+            181,
+            884,
+            615,
+            902
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "356",
+        "bbox": [
+            89,
+            64,
+            127,
+            79
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            134,
+            29,
+            211,
+            87
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            231,
+            59,
+            547,
+            78
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "table",
+        "img_path": "images/88d0de8cc5fee9d08242ca2445060b71c72529c5347115ccd8b7ce4f1d66dca6.jpg",
+        "table_caption": [
+            "表10.3.5数值判别逻辑状态表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>顺序</td><td>A</td><td></td><td>C</td><td>D</td><td> $Y _ { 1 }$ </td><td> $Y _ { z }$ </td><td> $Y _ { 3 }$ </td></tr><tr><td>0</td><td>0</td><td>U</td><td></td><td>0</td><td>1</td><td>0</td><td></td></tr><tr><td>1</td><td>0</td><td>0</td><td></td><td>1</td><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td>0</td><td>1</td><td></td><td></td><td></td><td>0</td></tr><tr><td>3</td><td></td><td></td><td>1</td><td>1</td><td>1</td><td></td><td>0</td></tr><tr><td>4</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td></td><td>0</td></tr><tr><td>5</td><td>0</td><td>1</td><td>0</td><td></td><td>1</td><td>0</td><td>0</td></tr><tr><td>6</td><td></td><td>1</td><td>1</td><td></td><td>1</td><td>0</td><td>0</td></tr><tr><td>7</td><td>0</td><td>1</td><td>1</td><td></td><td></td><td></td><td>0</td></tr><tr><td>8</td><td>1</td><td>0</td><td>0</td><td></td><td></td><td></td><td>0</td></tr><tr><td>9</td><td>1</td><td>0</td><td>0</td><td></td><td></td><td></td><td></td></tr><tr><td>10</td><td>1</td><td>0</td><td>1</td><td></td><td></td><td></td><td>0</td></tr><tr><td>11</td><td>1</td><td>0</td><td>1</td><td></td><td></td><td></td><td>1</td></tr><tr><td>12</td><td>1</td><td>1</td><td>0</td><td></td><td></td><td></td><td>1</td></tr><tr><td>13</td><td>1</td><td>1</td><td>0</td><td></td><td></td><td></td><td>1</td></tr><tr><td>14</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td></td><td>1</td></tr><tr><td>15</td><td></td><td>1</td><td>1</td><td>1</td><td>0</td><td></td><td>1</td></tr></table>",
+        "bbox": [
+            58,
+            127,
+            842,
+            569
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(2) 由逻辑状态表写出逻辑式",
+        "text_level": 2,
+        "bbox": [
+            90,
+            585,
+            359,
+            602
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "由表10.3.5 可以看出 $, Y _ { 1 }$ 含 $m _ { 0 } \\sim m _ { 9 }$ 十个最小项； $Y _ { 2 }$ 含 $m _ { 1 0 }$ 一个最小项； $Y _ { 3 }$ 含 $m _ { 1 1 } \\sim m _ { 1 5 }$ 五个最小项。 $Y _ { 1 }$ 和 $Y _ { 3 }$ 须用卡诺图化简，如图10.3.14(a),(b)所示。三个逻辑式可以写为",
+        "bbox": [
+            48,
+            607,
+            836,
+            646
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f442558cd3632fdcc8418aaa64befc2319bffd128b3c8590649b70b5fbf127d4.jpg",
+        "text": "$$\n\\begin{array} { l } { { Y _ { 1 } = \\overline { { { A } } } + \\overline { { { B } } } \\overline { { { C } } } } } \\\\ { { \\ } } \\\\ { { Y _ { 2 } = A \\overline { { { B } } } C \\overline { { { D } } } } } \\\\ { { \\ } } \\\\ { { Y _ { 3 } = A B + A C D } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            391,
+            650,
+            512,
+            724
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/d599c500fb5232573dc4488f810d90ca82b246c12af5ae697eb12ce73fcdab0e.jpg",
+        "image_caption": [
+            "(a) Y1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            205,
+            728,
+            425,
+            884
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/5c8a41b1830356e47133dda217ed04584856dad7246b19bf1b6ffb8e402fc7f8.jpg",
+        "image_caption": [
+            "(b) Y3",
+            "图 10.3.14 $Y _ { i }$ 和 $Y _ { 3 }$ 的卡诺图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            455,
+            730,
+            678,
+            888
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "10.3可编程逻辑器件",
+        "bbox": [
+            556,
+            65,
+            747,
+            83
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            766,
+            33,
+            838,
+            90
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "357",
+        "bbox": [
+            853,
+            67,
+            890,
+            83
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(3)查集成电路手册，选用PAL12H6型芯片，其引脚排列如图10.3.15所示。其中1\\~9和11,12,19引脚为输入端 $( I _ { 1 } \\sim I _ { 1 2 }$ 共12个),13\\~18引脚为输出端 $( O _ { 1 } \\sim O _ { 6 }$ 共6个),10和20引脚分别为公共地端和电源端(+5V)。型号中后缀的H表示输出高电平有效。",
+        "bbox": [
+            105,
+            105,
+            667,
+            210
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "图10.3.16所示是PAL12H6的阵列图，输出端有6个或门。其中:或门13和18各有4个与项，或门14、15、16和17各有2个与项。编程时可选用。",
+        "bbox": [
+            105,
+            211,
+            668,
+            274
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(4) 根据逻辑式画编程阵列图",
+        "text_level": 2,
+        "bbox": [
+            149,
+            277,
+            420,
+            294
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "选四个输入端3,4,5和6,标上A,B,C和 $D _ { \\circ }$ 选三个输出端17、16和15,标上 $Y _ { 1 } , Y _ { 2 }$ 和 $Y _ { 3 }$ ,并逐行编程(各与门乘积线上的“×”点处表示保留熔丝；无“×”点处表示熔丝被烧断)。编程后的PAL12H6 如图10.3.16所示。",
+        "bbox": [
+            107,
+            297,
+            668,
+            380
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/84bdb2e4ea45a31dd69eeedff70f482b03dc92336427854bbbc5fd0b3b2dc8cb.jpg",
+        "image_caption": [
+            "图 10.3.15 PAL12H6引脚排列图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            685,
+            110,
+            902,
+            328
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/e4895c801a46bf2385985eb5faf3bc37d32dd8324b17bcf44bc8ebad6bc9e075.jpg",
+        "image_caption": [
+            "图 10.3.16PAL12H6 编程阵列图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            198,
+            391,
+            821,
+            882
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "358",
+        "bbox": [
+            60,
+            66,
+            100,
+            82
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            107,
+            30,
+            184,
+            89
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            201,
+            63,
+            519,
+            80
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "除了选用的输入端和输出端外，还剩余许多输入端和输出端，大量编程点未被利用。可见，如能充分利用，一片PAL12H6即可连接成一个较大的逻辑系统，完成较复杂的逻辑功能。图中输出端一些与门的小方框内打“×”号的，表示两个意思：①这些与门未被使用。②这些与门的乘积线和所有列线的交叉点(编程点)均有熔丝，没有编程，本应画“×”，但为使电路图形清晰而省略不画。",
+        "bbox": [
+            53,
+            103,
+            848,
+            210
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "10.3.5通用阵列逻辑",
+        "text_level": 2,
+        "bbox": [
+            94,
+            221,
+            329,
+            241
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "通用阵列逻辑(GAL)是20世纪80年代中期发展起来的电擦除可编程逻辑器件，其功能比PAL更强。它的突出优点是：在GAL的输出端设置了多个可编程的逻辑宏单元(OLMC),如图10.3.17所示。OLMC是功能模块，它是由或门、D触发器、数据选择器和一些门电路组成的控制电路。用户通过编程可将OLMC设置成多种工作模式，使GAL器件有多种功能的输出。此外，GAL还设置了电子标签(便于用户管理文档)和加密位(防止信息非法复制)。GAL丰富灵活的逻辑功能，为复杂的逻辑设计提供了有利的方便条件。",
+        "bbox": [
+            53,
+            252,
+            847,
+            380
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/f6a11b785b6b39df73396d9bff0ca916a71b8859df44d44164fd785ebf3b18a1.jpg",
+        "image_caption": [
+            "图10.3.17 GAL16V8 芯片的逻辑图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            141,
+            391,
+            759,
+            906
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "10.3 可编程逻辑器件",
+        "bbox": [
+            552,
+            59,
+            747,
+            77
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            764,
+            27,
+            831,
+            84
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "359",
+        "bbox": [
+            852,
+            60,
+            889,
+            76
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "图10.3.17所示是常用的GAL16V8芯片的逻辑图，今做一简单说明。",
+        "bbox": [
+            154,
+            101,
+            752,
+            121
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（1)2\\~9是8条输入引线，它们分别连在8个输入缓冲器上，各提供一对互补变量。此外，在相应的位置，还有相应的8个反馈/输入缓冲器，也各提供一对互补变量。",
+        "bbox": [
+            115,
+            121,
+            915,
+            164
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(2)12\\~19是8条输出引线，从8个三态缓冲器输出。",
+        "bbox": [
+            157,
+            166,
+            631,
+            185
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(3)输出端有8个输出逻辑宏单元(OLMC)，其工作模式由用户编程选择。",
+        "bbox": [
+            157,
+            186,
+            806,
+            205
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(4)可编程与阵列有64行32列,共有2048个编程点(为使电路清晰，编程点上没有画“×”)。",
+        "bbox": [
+            117,
+            206,
+            915,
+            248
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(5)组成或阵列的8个或门分别包含在8个OLMC中，它们和与阵列的连接是固定的。",
+        "bbox": [
+            159,
+            249,
+            914,
+            269
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(6) GAL16V8中的16表示输入变量数(包括8个反馈输入);8表示输出端数;V表示输出模式可以改变。",
+        "bbox": [
+            117,
+            271,
+            917,
+            312
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "与PAL器件相比，使用GAL器件更方便，逻辑功能更丰富：通过GAL器件逻辑宏单元OLMC的编程，设置各种工作模式，能实现PAL器件所有输出电路的逻辑功能。所以GAL器件的通用性更强。",
+        "bbox": [
+            117,
+            313,
+            919,
+            375
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "为了大规模数字系统设计的需要，又将若干个相当于PAL规模的电路集成在同一个芯片上.做成了规模更大、更加复杂的可编程逻辑器件，称之为复杂可编程逻辑器件(CPLD)。",
+        "bbox": [
+            121,
+            376,
+            919,
+            419
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "10.3.6 复杂可编程逻辑器件",
+        "text_level": 2,
+        "bbox": [
+            161,
+            429,
+            463,
+            450
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "复杂可编程逻辑器件(CPLD)是在PAL、GAL基础上发展起来的高密度PLD产品，目前CPLD的产品种类繁多，各具特色，但其结构基本相同。图10.3.18是CPLD基本结构示意图，它由若干个逻辑阵列块 $( \\mathrm { L A B } ^ { \\mathbb { O } }$ )、可编程连接阵列 $\\left( \\mathrm { P I A } ^ { \\textcircled { 2 } } \\right)$ 和可编程V/O单元组成。图10.3.18是CPLD 基本结构示意图。",
+        "bbox": [
+            117,
+            462,
+            921,
+            545
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(1) 逻辑阵列块 LAB",
+        "text_level": 2,
+        "bbox": [
+            161,
+            548,
+            356,
+            565
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "每个CPLD器件通常包括多个逻辑阵列块LAB，每个LAB中包含很多宏单元，宏单元主要由与阵列、或阵列、可编程触发器和多路选择器等电路构成。在宏单元中，如果某一宏单元对应的或门输出端不够用时，可以借助可编程开关共享使用同一单元(或其他单元)中的或门。宏单元内部或宏单元间的资源共享，有利于提高器件资源利用率，实现快速复杂的逻辑函数。",
+        "bbox": [
+            117,
+            568,
+            922,
+            671
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(2)可编程连接阵列 PIA",
+        "text_level": 2,
+        "bbox": [
+            163,
+            675,
+            393,
+            693
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "可编程连接阵列PIA的作用是给各LAB之间以及LAB与I/O单元之间提供互连网络。每个LAB中的宏单元通过可编程内部连线接收来自输入端的信号，并将宏单元的信号传递到其需要到达的位置。这种互连机制在不影响引脚分配的情况下可改变内部设计，因此具有很强的灵活性。",
+        "bbox": [
+            121,
+            695,
+            921,
+            777
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(3) 可编程 I/O 单元",
+        "text_level": 2,
+        "bbox": [
+            163,
+            780,
+            356,
+            797
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "I/0单元是芯片的输入/输出单元，它是芯片内部信号到V/O引脚的接口。通过控制I0单元可以将输入/输出单元配置为输入、输出或双向工作方式。",
+        "bbox": [
+            121,
+            800,
+            919,
+            840
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "CPLD具有编程灵活、集成度高、设计开发周期短、适用范围宽等优点，被广泛应用于产品的原型设计和产品生产中。但CPLD是由与、或阵列构成的，器件规模不容易做大，因此CPLD芯片的集成度大多为几千门或几万门的规模，做到几十万门目前比较困难。常见的CPLD 芯片包括 Altera 公司的 MAX7000S 系列，Xilinx 公司的 XC9500 系列、CoolRunner 系",
+        "bbox": [
+            121,
+            841,
+            922,
+            926
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "360",
+        "bbox": [
+            70,
+            63,
+            109,
+            78
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "aside_text",
+        "text": "提示：①LAB 是logic arrayblock 的缩写。②PIA是programm-able inter-connectarray的缩写。",
+        "bbox": [
+            30,
+            460,
+            105,
+            657
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            115,
+            27,
+            196,
+            85
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "△第10章存储器和可编程逻辑器件",
+        "bbox": [
+            213,
+            59,
+            531,
+            77
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/12fcd780d1c7deae283ea9c63b13c551539a2b45bfc2c28327a0c656a035f697.jpg",
+        "image_caption": [
+            "图 10.3.18CPLD 基本结构示意图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            211,
+            110,
+            704,
+            527
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "列，Lattice公司的ispLSI系列、Mach系列等。",
+        "bbox": [
+            65,
+            571,
+            450,
+            590
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "10.3.7 现场可编程门阵列",
+        "text_level": 2,
+        "bbox": [
+            104,
+            600,
+            381,
+            621
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "1985年Xilinx公司首次推出商用现场可编程门阵列(FPGA)，与CPLD 相比，FPGA集成度更高，最新的FPGA芯片已达千万门规模。大部分FPGA基于SRAM工艺，采用查找表(LUT①)结构，可实现复杂的时序与组合逻辑电路，适合用来设计高速、高密度的数字逻辑电路。",
+        "bbox": [
+            65,
+            632,
+            852,
+            717
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "1. 查找表结构",
+        "text_level": 2,
+        "bbox": [
+            105,
+            719,
+            236,
+            737
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "查找表的原理与ROM类似，其物理结构是静态随机存储器(SRAM)。任意N个输入变量的逻辑函数可以由一个2位(bit)容量的SRAM实现，因此N输入查找表可以实现任意N个输入变量的逻辑函数。理论上，可以通过增加查找表的输入信号线和扩大存储器容量来实现任意输入变量的逻辑函数。实际应用中受技术和成本因素制约，查找表的输入变量一般是4个或5个，对应的存储容量一般是16位或32位。当逻辑函数的输入变量比较多时可以用多个查找表级联的方式来实现。",
+        "bbox": [
+            65,
+            738,
+            855,
+            866
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "提示：①LUT 是look uptable 的缩写。",
+        "bbox": [
+            853,
+            648,
+            921,
+            738
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "表10.3.6是2输人异或门真值表，可以用图10.3.19所示的2输入查找表实现。2输入查找表中有4个存储单元，用来存储真值表中输出变量的4个值，输入变量A和B作为查找表中3个选择器的地址选择端，根据变量A、B值的组合从4个存储单元中选择一个作为查找表的输出，从而实现2输入异或门的逻辑功能。",
+        "bbox": [
+            65,
+            866,
+            855,
+            931
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "10.3可编程逻辑器件",
+        "bbox": [
+            561,
+            57,
+            752,
+            76
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            771,
+            23,
+            835,
+            80
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "361",
+        "bbox": [
+            857,
+            57,
+            892,
+            72
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            110,
+            102,
+            544,
+            121
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "table",
+        "img_path": "images/95bda974f012eaab23454d0ff85fafc118ba8c63ad2c560239b33808be6546f4.jpg",
+        "table_caption": [
+            "表 10.3.6 2 输入异或门真值表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>A</td><td>B</td><td>F</td></tr><tr><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>0</td></tr></table>",
+        "bbox": [
+            139,
+            177,
+            473,
+            303
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/57193c7c43c222670eed673d64e43276f29dc51629d37fdf843cc1d612b251f6.jpg",
+        "image_caption": [
+            "图10.3.19 用2输入查找表实现异或门功能"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            564,
+            130,
+            872,
+            302
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "2. FPGA 的基本结构",
+        "text_level": 2,
+        "bbox": [
+            151,
+            347,
+            344,
+            365
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "FPGA 主要由可编程逻辑块 $( \\mathbf { C L B } ^ { \\mathbb { C } } )$ 、可编程输入/输出单元(I/0单元)和可编程连线资源组成。不同FPGA供应商对各自逻辑块有不同的称呼,Xilinx公司称其为CLB，而Altera公司称其为 LAB或LE②，但它们的基本原理是类似的。图10.3.20是FPGA内部结构示 $\\mathrm { L E } ^ { \\mathfrak { D } }$ 意图。",
+        "bbox": [
+            110,
+            370,
+            912,
+            453
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/854ad3ce5a2f36f1531b1f97af7d6cb9bff8684c3939c91fbc9eb80d665d2e70.jpg",
+        "image_caption": [
+            "图 10.3.20 FPGA 内部结构示意图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            243,
+            466,
+            773,
+            803
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "(1) 可编程逻辑块",
+        "text_level": 2,
+        "bbox": [
+            149,
+            840,
+            321,
+            858
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "可编程逻辑块CLB是实现各种逻辑功能的基本单元，由查找表、寄存器和相关逻辑构成。查找表大多为4输入，一般用来完成组合逻辑电路；寄存器结构比较灵活，可以配置为带同步/异步复位或置位、时钟使能的触发器、锁存器，用来完成时序逻辑设计。不同公司的",
+        "bbox": [
+            105,
+            863,
+            905,
+            926
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "aside_text",
+        "text": "提示：①CLB 是configurablelogic block的缩写。②LE是logicelement的缩写。",
+        "bbox": [
+            21,
+            357,
+            99,
+            517
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "362",
+        "bbox": [
+            68,
+            60,
+            105,
+            76
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            114,
+            26,
+            193,
+            83
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "第10章 存储器和可编程逻辑器件",
+        "bbox": [
+            211,
+            59,
+            529,
+            77
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "查找表、寄存器内部结构以及查找表和寄存器的组合模式会有所差异。",
+        "bbox": [
+            63,
+            103,
+            668,
+            123
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "(2) 可编程输入/输出单元",
+        "text_level": 2,
+        "bbox": [
+            105,
+            126,
+            342,
+            143
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "可编程输入/输出单元简称V/0单元，是芯片外部引脚与内部电路进行数据交换的接口电路，用来完成不同电气特性下对输入/输出信号的驱动与匹配要求。大多数FPGA的I/0单元被设计为可编程模式，通过软件的灵活配置以适应不同接口标准与IO特性，调整匹配阻抗特性以及输出驱动电流的大小等。",
+        "bbox": [
+            62,
+            147,
+            852,
+            231
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "(3) 可编程连线资源",
+        "text_level": 2,
+        "bbox": [
+            104,
+            234,
+            292,
+            252
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "可编程连线资源在逻辑块之间以及逻辑块与I0单元之间纵横分布，连线资源包括连线和可编程互连开关。FPGA内部所有单元通过连线连通，连线的长度和工艺决定着信号在连线上的驱动能力和传输速度。根据用途不同连线分为很多类型，设计者一般不需要直接选择类型.而由布局布线器根据输入的网表和约束条件自动选择。",
+        "bbox": [
+            60,
+            255,
+            850,
+            340
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "3. FPGA 应用举例",
+        "text_level": 2,
+        "bbox": [
+            100,
+            343,
+            272,
+            361
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "FPGA具有可编程灵活性高、开发周期短、并行计算效率高等优点，可以实现复杂的组合逻辑和时序逻辑功能，在移动通信、数字信号处理、图像处理、医疗器械、汽车、卫星、军用/航天等领域应用十分广泛。本书举例说明FPGA在数字电路中的应用。",
+        "bbox": [
+            60,
+            363,
+            850,
+            426
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【例10.3.4】用FPGA实现全加器。",
+        "bbox": [
+            100,
+            429,
+            421,
+            447
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【解】全加器有三个输入变量、两个输出变量，用a和b表示两个加数，用ci表示来自低位的进位，用s表示和，用co表示向高位的进位。在Vivado2019.1集成设计环境下，采用VerilogHDL语言编写程序，全加器的源文件、仿真文件和仿真结果分别如图10.3.21、图10.3.22、图10.3.23所示。",
+        "bbox": [
+            60,
+            449,
+            848,
+            535
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/ee0d75522d5b1333b40ddac014db0a595fec1984fb4e0a465fba89fe24f86463.jpg",
+        "image_caption": [
+            "图10.3.21例10.3.4全加器源文件"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            546,
+            840,
+            892
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "10.3 可编程逻辑器件",
+        "bbox": [
+            563,
+            61,
+            756,
+            79
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            773,
+            28,
+            842,
+            86
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "363",
+        "bbox": [
+            858,
+            63,
+            897,
+            78
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/617a891d881510d21a6322524eb4b31e3b48d7bd4200cc592c0f44275f8b6040.jpg",
+        "image_caption": [
+            "图10.3.22例10.3.4全加器仿真文件"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            121,
+            133,
+            904,
+            466
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/e430f3dfa35ded6af034a6c801fc68869de68d7d6e8dd685d27e3c16be17edaf.jpg",
+        "image_caption": [
+            "图 10.3.23 例 10.3.4 全加器仿真结果"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            121,
+            518,
+            902,
+            627
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【例10.3.5】用FPGA实现基于74LS161和门电路的十进制计数器。",
+        "bbox": [
+            152,
+            664,
+            757,
+            684
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【解】基于74LS161和门电路的十进制计数器电路如图10.3.24所示。",
+        "bbox": [
+            152,
+            686,
+            768,
+            706
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/17bd440a4cdc74e1c065c6a631adf35120475cc5a51521574af57b8fd575b2f5.jpg",
+        "image_caption": [
+            "10.3.24基于74LS161 和门电路的十进制计数器电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            378,
+            718,
+            640,
+            847
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "在Vivado 2019.1集成设计环境下,采用原理图方式编写源文件，首先建立74LS161和两输入与非门的P核，然后画出原理图，进行电路仿真。图10.3.25、图10.3.26分别为所设计",
+        "bbox": [
+            107,
+            888,
+            905,
+            931
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "page_number",
+        "text": "364",
+        "bbox": [
+            72,
+            67,
+            110,
+            82
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            117,
+            33,
+            198,
+            91
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            218,
+            65,
+            531,
+            83
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "十进制计数器的原理图和仿真结果。",
+        "bbox": [
+            52,
+            105,
+            366,
+            124
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/71b851c8307e53b8c3cda9e2927bfb372bd848183cab37ba9189726e4e1c1a1c.jpg",
+        "image_caption": [
+            "图10.3.25例10.3.5十进制计数器原理图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            52,
+            137,
+            828,
+            409
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/ebfdc020fcf073c545f718627bf175ff9fc00cf0668e63e85648251a6a4f8f17.jpg",
+        "image_caption": [
+            "图10.3.26例10.3.5 十进制计数器仿真结果"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            52,
+            460,
+            826,
+            607
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "例10.3.4 和例10.3.5 分别用 Verilog HDL 语言和原理图两种方式完成设计输入,并进行仿真，验证了电路功能的正确性，如果想下载到板卡(如EGO1)中进行实验验证，还需要完成引脚约束、设计综合、设计实现、生成比特流文件四步，最后下载到实验板卡观察实验结果。后面这些步骤和内容不在此赘述，如果需要请参照相关文献资料。",
+        "bbox": [
+            42,
+            649,
+            831,
+            734
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "随着半导体技术的不断进步，FPGA也在进一步发展，未来的发展趋势是高密度、高速度、宽频带、低电压、低功耗、低成本、系统集成、单片集群，芯片结合具体应用需求向多元化方向发展。",
+        "bbox": [
+            42,
+            736,
+            831,
+            799
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "4. FPGA 和 CPLD 的区别",
+        "text_level": 2,
+        "bbox": [
+            80,
+            803,
+            312,
+            821
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "FPGA和CPLD各具特色与优势，二者在可编程逻辑器件技术竞争中并驾齐驱。表10.3.7是FPGA与CPLD的对比分析。作为用户，在具体数字电路设计时要根据不同技术要求和设计环境做出最佳选择。一般组合逻辑多的电路设计采用CPLD，时序控制复杂的电路采用FPGA;逻辑资源需求多，一般用FPGA更经济;逻辑资源需求少(如仅扩展I/O，简单的控制、保护、通信等），选用CPLD;高速数据采集、数字信号处理、图像处理、复杂控制电路多",
+        "bbox": [
+            40,
+            824,
+            831,
+            932
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "header",
+        "text": "10.3可编程逻辑器件",
+        "bbox": [
+            547,
+            64,
+            741,
+            82
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            757,
+            30,
+            835,
+            89
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "page_number",
+        "text": "365",
+        "bbox": [
+            843,
+            65,
+            882,
+            80
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "采用FPGA。",
+        "bbox": [
+            134,
+            108,
+            248,
+            124
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "table",
+        "img_path": "images/0e9b13fed1c845e448b04cdc677a9e0dad61341021f124f7495afb53308b4cab.jpg",
+        "table_caption": [
+            "表 10.3.7 FPGA 与 CPLD 对比分析"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>名称</td><td rowspan=1 colspan=1>工艺难度</td><td rowspan=1 colspan=1>安全性</td><td rowspan=1 colspan=1>擦写次数</td><td rowspan=1 colspan=1>适用场合</td><td rowspan=1 colspan=1>数据是否易失</td><td rowspan=1 colspan=1>功耗</td></tr><tr><td rowspan=1 colspan=1>FPGACPLD</td><td rowspan=1 colspan=1>集成度高集成度低</td><td rowspan=1 colspan=1>低高</td><td rowspan=1 colspan=1>无限制次数有限</td><td rowspan=1 colspan=1>复杂的时序逻辑复杂的组合逻辑</td><td rowspan=1 colspan=1>易失非易失</td><td rowspan=1 colspan=1>功耗低功耗高</td></tr></table>",
+        "bbox": [
+            137,
+            152,
+            929,
+            228
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "【练习与思考】",
+        "text_level": 2,
+        "bbox": [
+            137,
+            268,
+            268,
+            286
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "10.3.1CPLD和FPGA在结构和工艺上的主要区别是什么？",
+        "bbox": [
+            136,
+            288,
+            591,
+            304
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "10.3.2在PLD的基本结构中，其核心部分是什么？",
+        "bbox": [
+            136,
+            307,
+            527,
+            323
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "10.3.3 怎样理解 PLD 中行线和列线交叉点的三种含义？",
+        "bbox": [
+            137,
+            326,
+            571,
+            343
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "10.3.4在PLD中，怎样表示与门和或门？它们与常规表示法有何不同？",
+        "bbox": [
+            137,
+            346,
+            682,
+            362
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "10.3.5PROM是用什么方法编程的？为什么只能一次编程？",
+        "bbox": [
+            137,
+            366,
+            598,
+            381
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "10.3.6 PAL的基本结构如何？该器件的哪一部分可以编程？",
+        "bbox": [
+            137,
+            385,
+            600,
+            400
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "10.3.7GAL的突出优点是什么？.",
+        "bbox": [
+            137,
+            404,
+            411,
+            419
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "10.3.8 CPLD输入/输出单元可被配置为哪几种工作方式？",
+        "bbox": [
+            136,
+            424,
+            584,
+            439
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "10.3.9 在FPGA查找表结构中，5个输入对应内部多少个存储单元？",
+        "bbox": [
+            136,
+            443,
+            653,
+            458
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "page_number",
+        "text": "366",
+        "bbox": [
+            90,
+            67,
+            127,
+            83
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            136,
+            32,
+            215,
+            90
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            235,
+            64,
+            547,
+            82
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "【第10章新形态资源二维码及Abook数字资源访问地址】",
+        "text_level": 1,
+        "bbox": [
+            78,
+            124,
+            798,
+            151
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "一、数字资源二维码",
+        "text_level": 2,
+        "bbox": [
+            82,
+            183,
+            267,
+            200
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/9c09e8b04592a8106dfe538446a4f8c1f4a66451aeaf8e9f0e43e0f9da739fb8.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第10章思维导图"
+        ],
+        "bbox": [
+            85,
+            216,
+            218,
+            318
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/761a11caf4784c4559606d29da55b1c191cf7a94907c89d807fab0864a5b72b9.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第10章教学建议"
+        ],
+        "bbox": [
+            273,
+            215,
+            406,
+            318
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/6ace36aa7e9d734271ab5e29458468534929a94740a2673993dd03578bc71237.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第10章本章总结"
+        ],
+        "bbox": [
+            462,
+            215,
+            594,
+            317
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/1aba865aeefe6e6f32ee44074a7f757a130cfd58381480a6268a2ab4e16d7f47.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第10章典型例题解析"
+        ],
+        "bbox": [
+            652,
+            214,
+            783,
+            316
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/486fbf65fa6769d26d9df7769f59ff87e64577c80486b477f44366d776ce451a.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第10章重点难点视频"
+        ],
+        "bbox": [
+            179,
+            361,
+            314,
+            464
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/bc3c916dc8ae1ac12c4d4444b72a468f2a1a89b7041a85a5ed2073f1b7857000.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第10章拓展阅读1"
+        ],
+        "bbox": [
+            368,
+            360,
+            502,
+            462
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/8cb2e0ff44459d8fe133e6b799d0bd9b42b51a3256ec54430ac1d4f2f7a57285.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "第10章拓展阅读2"
+        ],
+        "bbox": [
+            557,
+            359,
+            690,
+            461
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "二、Abook数字资源访问地址及资源列表",
+        "text_level": 2,
+        "bbox": [
+            84,
+            535,
+            447,
+            552
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "地址:https:/abooks.hep.com.cn/61931",
+        "bbox": [
+            84,
+            565,
+            416,
+            585
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "1. 第10章 思维导图",
+        "bbox": [
+            84,
+            594,
+            284,
+            613
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "2. 第10章 教学建议",
+        "bbox": [
+            82,
+            615,
+            284,
+            633
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "3. 第10章 电子课件(PPT)",
+        "bbox": [
+            82,
+            637,
+            339,
+            655
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "4.第10章 本章总结",
+        "bbox": [
+            82,
+            658,
+            285,
+            675
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "5. 第 10 章 典型例题解析",
+        "bbox": [
+            82,
+            680,
+            324,
+            696
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "6. 第10章 重点难点视频",
+        "bbox": [
+            82,
+            701,
+            324,
+            719
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "7. 第10章 仿真电路源文件",
+        "bbox": [
+            84,
+            722,
+            342,
+            740
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "8. 第10章 图片与仿真截图",
+        "bbox": [
+            84,
+            744,
+            342,
+            762
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "9. 第10章 拓展阅读1",
+        "bbox": [
+            84,
+            765,
+            299,
+            783
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "10.第10章拓展阅读2",
+        "bbox": [
+            84,
+            787,
+            310,
+            804
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "header",
+        "text": "【第10章新形态资源二维码及Abook数字资源访问地址】",
+        "bbox": [
+            236,
+            64,
+            734,
+            82
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "header",
+        "text": "367",
+        "bbox": [
+            751,
+            28,
+            877,
+            87
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "习题",
+        "text_level": 2,
+        "bbox": [
+            467,
+            126,
+            581,
+            147
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "A 选择题",
+        "text_level": 2,
+        "bbox": [
+            452,
+            179,
+            596,
+            198
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "10.1.1若ROM的地址译码器有10位输入地址码，那么，它的最小项的数目为()。(1) 512 (2) 1 024 (3) 2 048",
+        "bbox": [
+            126,
+            211,
+            786,
+            247
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "10.2.12114 RAM 有 10 条地址线 $\\left( A _ { 0 } \\sim A _ { 9 } \\right)$ ,4 条数据线 $( I / O _ { 0 } { \\sim } I / O _ { 3 } )$ ,则它的存储容量为( )。(1)1 024 (2) 2 048 (3) 4 096",
+        "bbox": [
+            126,
+            249,
+            862,
+            285
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "10.2.2512 K字×8位的RAM,它的地址线的数目为()。(1) n=18 (2)n=19 (3)n=20",
+        "bbox": [
+            127,
+            288,
+            593,
+            323
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "10.3.1FPGA 和 CPLD 的编程方式是()。(1)一次性编程(2)在系统可编程(3) 电路焊接前编程",
+        "bbox": [
+            127,
+            326,
+            663,
+            363
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "10.3.2在PROM 中,可编程的是()。(1) 地址译码器 (2) 存储矩阵 (3) 两者均可编程",
+        "bbox": [
+            127,
+            365,
+            650,
+            401
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "10.3.3在PAL的与-或阵列中,可编程的阵列是()。(1) 与阵列 (2) 或阵列 (3) 两者均可编程",
+        "bbox": [
+            127,
+            403,
+            647,
+            439
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "B基本题",
+        "text_level": 2,
+        "bbox": [
+            453,
+            453,
+            598,
+            470
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "10.1.2已知ROM的阵列图如图10.01所示。(1)说明 ROM存储的内容；(2)写出 $D _ { 0 } , D _ { 1 }$ 和 $D _ { 2 }$ 的逻辑式。",
+        "bbox": [
+            126,
+            483,
+            924,
+            523
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/92db77d75b41ac38ad0c8d5f6bc08469a6e3507a36725b60bc6c567ea51d39ae.jpg",
+        "image_caption": [
+            "图10.01 习题10.1.2的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            189,
+            658,
+            462,
+            782
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/337028d70985465ccb82569c9ed7fb2d025c4c818a52aa04dc1da18a8f4cec61.jpg",
+        "image_caption": [
+            "图 10.02 习题 10.1.3 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            559,
+            535,
+            855,
+            783
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "10.1.3ROM的二极管存储矩阵如图10.02所示。(1)画出其简化阵列图；(2)说明其存储的内容；",
+        "bbox": [
+            126,
+            825,
+            922,
+            841
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "(3) 写出其 $D _ { 0 } \\sim D _ { 3 }$ 的逻辑式。",
+        "bbox": [
+            191,
+            845,
+            423,
+            862
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "page_number",
+        "text": "368",
+        "bbox": [
+            78,
+            67,
+            117,
+            83
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            126,
+            32,
+            205,
+            89
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            221,
+            64,
+            537,
+            82
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "10.1.4 在图10.03 中，ROM的存储矩阵是由双极型晶体管构成的。(1)画出简化阵列图；(2)说明存储的内容；(3) 写出 $D _ { 0 } \\sim D _ { 3 }$ 的逻辑式。",
+        "bbox": [
+            38,
+            104,
+            825,
+            142
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/31d418b07a66f8242eccf193872b0ecb38258ba818804f9c6785032350cc7b79.jpg",
+        "image_caption": [
+            "图 10.03 习题 10.1.4 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            178,
+            153,
+            684,
+            401
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "10.1.5图10.04所示是由NMOS管构成的ROM存储矩阵。(1)画出简化阵列图。(2) 说明其存储的内容。(3)写出 $D _ { 0 } \\sim D _ { 3 }$ 的逻辑式。",
+        "bbox": [
+            38,
+            443,
+            825,
+            482
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/5a3ff0ba1da702e134b462b52143da575d076cb88b1f2c7589beefcf0f02219c.jpg",
+        "image_caption": [
+            "图 10.04习题 10.1.5 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            223,
+            500,
+            643,
+            857
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "10.1.6试用ROM产生一组与或逻辑函数，画出ROM阵列图。逻辑函数是",
+        "bbox": [
+            40,
+            900,
+            605,
+            917
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "header",
+        "text": "习题",
+        "bbox": [
+            687,
+            61,
+            731,
+            77
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            747,
+            27,
+            825,
+            84
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "page_number",
+        "text": "369",
+        "bbox": [
+            833,
+            60,
+            872,
+            77
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e2eacda24ed0630328ef3b9236ee931b9ddba0f55772250eaddd32dcd194ddd1.jpg",
+        "text": "$$\nY _ { 0 } = A B + B C\n$$",
+        "text_format": "latex",
+        "bbox": [
+            457,
+            105,
+            549,
+            124
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "equation",
+        "img_path": "images/52743b66e23a681627661645c9d266b74e71121b49824c4184f445dc88519244.jpg",
+        "text": "$$\nY _ { 1 } = A \\overline { { B } } + \\overline { { A } } B\n$$",
+        "text_format": "latex",
+        "bbox": [
+            457,
+            128,
+            551,
+            147
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "equation",
+        "img_path": "images/10cbb7059c1b95d6477c56efff3d40d3bf6fb9ee59580c6a5e47c5b01742b48a.jpg",
+        "text": "$$\nY _ { 2 } = A B + B C + C A\n$$",
+        "text_format": "latex",
+        "bbox": [
+            457,
+            149,
+            579,
+            166
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "10.2.3试用两片256字×4位RAM扩展成256字×8位RAM,画出位扩展接线图。",
+        "bbox": [
+            127,
+            168,
+            752,
+            185
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "10.2.4 试用四片256字×8位RAM扩展成1024字×8位RAM，画出字扩展接线图。",
+        "bbox": [
+            127,
+            187,
+            764,
+            204
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "10.2.5试问图10.05中各片RAM有多少位地址码?有多少字?每字多少位?扩展后的RAM有多少字?每字多少位？画出等效RAM的单元电路。",
+        "bbox": [
+            129,
+            206,
+            929,
+            244
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/159d2bdeb0ef28559cf9eff8a6eb3fde855e5c7577ef3d160ac8cf13589206fb.jpg",
+        "image_caption": [
+            "图 10.05 习题 10.2.5 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            321,
+            256,
+            739,
+            482
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "10.2.6试问图10.06中各片RAM有多少位地址码?多少字？每字多少位？扩展后的RAM有多少位地址码？多少字？每字多少位？",
+        "bbox": [
+            129,
+            525,
+            929,
+            561
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/8e711e643d14c5425e9d836baf07eb6c84a82409ac515dd6d548fc89e36788b9.jpg",
+        "image_caption": [
+            "图10.06 习题10.2.6的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            213,
+            573,
+            842,
+            819
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "10.3.4 在图10.07所示双极型PROM存储矩阵中，编程时某些熔丝已被烧断(图中晶体管发射极无熔丝者)。(1)画出其编程阵列图；(2) 写出 $D _ { 0 } , D _ { 1 }$ 和 $D _ { 2 }$ 的逻辑式。",
+        "bbox": [
+            131,
+            864,
+            927,
+            901
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            127,
+            33,
+            208,
+            91
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "page_number",
+        "text": "370",
+        "bbox": [
+            84,
+            68,
+            122,
+            84
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            228,
+            65,
+            544,
+            83
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/fcc9e50c03e5b8ef3d2df5d9821ed10ccfc50d7dadb31935b0877acaea09447d.jpg",
+        "image_caption": [
+            "图10.07 习题10.3.4的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            215,
+            115,
+            648,
+            375
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "10.3.5试在图10.08所示PR0M上编程，(1)使之产生一组逻辑函数",
+        "bbox": [
+            40,
+            418,
+            564,
+            436
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2c0b157b2cfa74951bdaf81330ca0a45bc0a9f680db82027fb619898036d6758.jpg",
+        "text": "$$\n\\begin{array} { l } { Y _ { \\circ } = A + B C } \\\\ { \\quad Y _ { \\scriptscriptstyle 1 } = A B C + \\overline { { A } } \\overline { { B } } C + \\overline { { A } } B \\overline { { C } } } \\\\ { \\quad Y _ { \\scriptscriptstyle 2 } = A B C + \\overline { { A } } \\overline { { B C } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            381,
+            437,
+            541,
+            502
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "(2) 画出存储矩阵编程阵列图。",
+        "bbox": [
+            105,
+            505,
+            344,
+            521
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/a7080660878e7a45b597f9f0399f435d7898cf5cce76a8ebb49f6bc3b501b5ba.jpg",
+        "image_caption": [
+            "图 10.08习题10.3.5 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            169,
+            539,
+            697,
+            850
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "10.3.6图10.09所示是已编程的PAL(部分电路)，试写出Y0和Y的逻辑式。 $Y _ { \\circ }$ $Y _ { \\imath }$",
+        "bbox": [
+            40,
+            891,
+            620,
+            910
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "header",
+        "text": "习题 371",
+        "bbox": [
+            687,
+            27,
+            872,
+            85
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/1d067da8695960db861d834dec75b33ffbf3fde142fcc7952e209644025214b3.jpg",
+        "image_caption": [
+            "图 10.09 习题 10.3.6 的图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            327,
+            112,
+            741,
+            428
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "10.3.7 试用PAL12H6(见图10.3.16)实现下面一组逻辑函数，画出编程阵列图。",
+        "bbox": [
+            134,
+            473,
+            741,
+            489
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3dd0bf111c652d4b4ca3bfe0defbb6084a7137fd62d8d4ca70e4b71e69b1df5c.jpg",
+        "text": "$$\n\\begin{array} { l } { { Y _ { 0 } = A B \\ \\overline { { C } } } } \\\\ { { \\ } } \\\\ { { Y _ { 1 } = A B + \\overline { { A } } \\ \\overline { { B } } } } \\\\ { { \\ } } \\\\ { { Y _ { 2 } = A \\ \\overline { { B } } + \\overline { { A } } B } } \\\\ { { \\ } } \\\\ { { Y _ { 3 } = A B + B C + C A + \\overline { { A } } \\ \\overline { { B } } \\ \\overline { { C } } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            495,
+            512,
+            590
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "10.3.8 用查找表实现同或门功能。",
+        "bbox": [
+            134,
+            594,
+            410,
+            611
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "10.3.9 用查找表实现三人表决电路功能。",
+        "bbox": [
+            134,
+            615,
+            460,
+            632
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "C拓宽题",
+        "text_level": 2,
+        "bbox": [
+            462,
+            646,
+            606,
+            664
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "10.3.10图 10.10 是用PROM构成的阶梯波发生器。输出电压 $\\scriptstyle { \\boldsymbol { \\mathfrak { u } } } _ { 0 }$ 的波形由PROM存储的内容决定。图中四个电子开关的动作由PROM的位线 $D _ { 0 } \\sim D _ { 3 }$ 的电平控制：当各D=1时，开关接通基准电压$( - U _ { R } )$ ;当各D=0时，开关接“地”。今须产生图10.11所示阶梯波信号电压，试对PROM进行编程，并画出PROM的编程阵列图。",
+        "bbox": [
+            134,
+            677,
+            936,
+            695
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "image",
+        "img_path": "images/83706bb68fe0a89ab6c96ed2301e578bd58a0a994de3f0b0726763cc2fe38126.jpg",
+        "image_caption": [
+            "图 10.10用 PROM 构成阶梯波发生器"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            200,
+            703,
+            870,
+            897
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "page_number",
+        "text": "372",
+        "bbox": [
+            85,
+            65,
+            124,
+            80
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            131,
+            29,
+            210,
+            87
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "header",
+        "text": "第10章存储器和可编程逻辑器件",
+        "bbox": [
+            230,
+            60,
+            546,
+            79
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            122,
+            102,
+            836,
+            161
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "chart",
+        "img_path": "images/2db2a73d72a57610990eda1772d0921205a39fbace4be8e4b77651930b7bfc9f.jpg",
+        "content": "",
+        "chart_caption": [
+            "图10.11阶梯波信号电压"
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            221,
+            172,
+            665,
+            363
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "header",
+        "text": "习题",
+        "bbox": [
+            699,
+            59,
+            741,
+            74
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            757,
+            23,
+            835,
+            83
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "page_number",
+        "text": "373",
+        "bbox": [
+            843,
+            58,
+            882,
+            74
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/6b2610f08462f668b3fb61667994e9dab1301704be97ac94879620a0399aa71a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            15,
+            1,
+            912,
+            173
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "在任何使用数字技术实现模拟控制的应用中，模拟量和数字量的转换都是至关重要的。例如在计算机或数字处理器控制工程应用中，被控制的模拟量首先被转换为数字量，才能被送入数字处理器中进行运算和处理；处理后得到的数字量再被转换为模拟量，才能实现对模拟量的预定控制。而在数字仪表中，同样必须将被测的模拟量转换为数字量，才能实现数字显示。",
+        "bbox": [
+            142,
+            262,
+            905,
+            365
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "能将数字量转换为模拟量的装置称为数模转换器，简称D/A转换器或 $\\tt D A C ^ { \\Phi }$ ;能将模拟量转换为数字量的装置称为模数转换器，简称A/D转换器或 $\\operatorname { A D C } ^ { \\mathcal { Q } }$ 。因此，DAC和ADC是联系数字系统和模拟系统的“桥梁”，也可称为两者之间的接口。图11.1所示是数模和模数转换在自动化生产闭合控制中应用的方框图。",
+        "bbox": [
+            141,
+            367,
+            905,
+            450
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "本章将对数模和模数转换的基本概念和基本原理作一简要介绍，使读者对此有一初步了解，同时训练学生对电子电路的综合分析能力。",
+        "bbox": [
+            141,
+            453,
+            904,
+            492
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/481787d27ca945c03fc709fc49325516814584a32119525634d1666b72f8fd33.jpg",
+        "image_caption": [
+            "图11.1 数模和模数转换在自动化生产闭合控制中应用的方框图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            235,
+            505,
+            810,
+            768
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "11.1 D/A 转换器",
+        "text_level": 2,
+        "bbox": [
+            408,
+            860,
+            631,
+            884
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "D/A转换器把数字量转变成模拟量，主要由数字寄存器、位权网络、求和运算放大器和基准电压源(或理想电流源)等几部分组成。根据位权网络的不同，可以构成不同类型的DAC,如权电阻网络 DAC、R-2R T 形电阻网络 DAC、倒T形电阻网络 DAC 和权电流型DAC等。在集成D/A转换器中，通常采用电阻网络将数字量转换为模拟电流，然后再利用运算放大器完成模拟电流到模拟电压的转换。",
+        "bbox": [
+            164,
+            906,
+            919,
+            923
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "aside_text",
+        "text": "提示：①DAC 是digital-analogconverter 的缩写。②ADC 是analog-digitalconverter 的缩写。",
+        "bbox": [
+            36,
+            342,
+            121,
+            536
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            60,
+            103,
+            847,
+            187
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/d9be0749f284b4da499bd6e09e7af4895a6028bfcc8c7b3bfcb42c8c4c9a24ba.jpg",
+        "image_caption": [],
+        "image_footnote": [
+            "D/A 转换器实物图"
+        ],
+        "bbox": [
+            850,
+            102,
+            929,
+            160
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "11.1.1 D/A 转换器的基本原理",
+        "text_level": 2,
+        "bbox": [
+            99,
+            199,
+            420,
+            219
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "数字量由若干位(bit)二进制数码构成，每一位具有对应的权值。如输人的n位二进制数 $D _ { n } ( d _ { n - 1 } , d _ { n - 2 } , \\cdots , d _ { 1 } , d _ { 0 } )$ ,从最低位(least significant bit, LSB) $d _ { \\circ }$ 到最高位(most significantbit,MSB) $d _ { n - 1 }$ 的权分别为 $2 ^ { \\circ } , 2 ^ { 1 } , \\ldots , 2 ^ { n - 1 }$ ,则 $D _ { s }$ 可表示为",
+        "bbox": [
+            58,
+            230,
+            847,
+            297
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4cd7b81ca337b6bb5410ad437dcfeef4c96ea0c830a7d42d302d9f8c1d8163a2.jpg",
+        "text": "$$\nD _ { n } = d _ { n - 1 } \\cdot 2 ^ { n - 1 } + d _ { n - 2 } \\cdot 2 ^ { n - 2 } + \\cdots + d _ { 1 } \\cdot 2 ^ { 1 } + d _ { 0 } \\cdot 2 ^ { 0 } = \\sum _ { i = 0 } ^ { n - 1 } \\left( d _ { i } \\cdot 2 ^ { i } \\right)\\tag{11.1.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            159,
+            297,
+            736,
+            335
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "把每一位的代码按照权值转换为对应的模拟量，再把各位所对应的模拟量相加，便得到数字量所对应的模拟量。",
+        "bbox": [
+            60,
+            337,
+            845,
+            378
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "转换器的输出应是与输入数字量成正比的模拟电压或模拟电流，即",
+        "bbox": [
+            99,
+            380,
+            673,
+            399
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2b497ad2a30028141bce068da493ab28a4582c86f965dc349d6fef28e4dd764f.jpg",
+        "text": "$$\nU _ { 0 } = K _ { \\mathrm { r } } \\cdot D _ { \\mathrm { n } } = K _ { \\mathrm { v } } \\cdot \\sum _ { i = 0 } ^ { n - 1 } ( d _ { i } \\cdot 2 ^ { i } )\\tag{11.1.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            309,
+            401,
+            588,
+            439
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "或",
+        "bbox": [
+            60,
+            443,
+            90,
+            461
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "equation",
+        "img_path": "images/918ef3b5d42434cf318bd1a9a8bc11ecfe4b9b960150b7cc205c31b6c45dc52a.jpg",
+        "text": "$$\nI _ { 0 } = K _ { i } \\cdot D _ { n } = K _ { i } \\cdot \\sum _ { i = 0 } ^ { n - 1 } ( d _ { i } \\cdot 2 ^ { i } )\\tag{11.1.3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            312,
+            462,
+            583,
+            500
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "上面两式即为D/A转换器的转换特性表达式，式中的 $K _ { \\cdot } , K _ { i }$ 分别为电压转换系数及电流转换系数。",
+        "bbox": [
+            60,
+            501,
+            843,
+            544
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "11.1.2倒T形电阻网络D/A转换器",
+        "text_level": 2,
+        "bbox": [
+            99,
+            555,
+            473,
+            576
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "D/A转换器有多种.首先介绍倒T形电阻网络D/A转换器。目前生产的D/A转换器中大多采用这种结构，其电路如图11.1.1所示。它由R-2R倒T形电阻网络、电子模拟开关$\\mathsf { S } _ { 0 } \\sim \\mathsf { S } _ { 3 }$ 和运算放大器等组成。运算放大器接成反相比例运算电路，其输出为模拟电压 $U _ { \\mathfrak { o } }$ $d _ { 3 } , d _ { 2 } , d _ { 1 } , d _ { 0 }$ 为输入4位二进制数，各位的数码分别控制相应的模拟开关。当二进制数码为1时，开关接到运算放大器的反相输入端 $( u _ { - } \\approx 0 )$ ；二进制数码为0时接“地”。",
+        "bbox": [
+            58,
+            586,
+            847,
+            693
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/78d0bb01edabf994bf2430357e444c5e4bbb48484045b1f7a153cbf9987d0b37.jpg",
+        "image_caption": [
+            "图 11.1.1 倒 T 形电阻网络 D/A 转换器"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            257,
+            705,
+            648,
+            889
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "11.1 D/A 转换器",
+        "bbox": [
+            591,
+            59,
+            749,
+            76
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            766,
+            26,
+            842,
+            83
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "page_number",
+        "text": "375",
+        "bbox": [
+            853,
+            59,
+            890,
+            76
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "可先计算电阻网络的输出电流 $I _ { 0 1 }$ 。计算时要注意两点：(1）在图11.1.2中，00',11'，22',33'左边部分电路的等效电阻均为R;(2) 不论模拟开关接到运算放大器的反相输入端(虚地)或接“地”(也就是不论输入数字信号是1或0)，各支路的电流是不变的。因此，从参考电压端输入的电流为",
+        "bbox": [
+            119,
+            102,
+            526,
+            249
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cb6ff914580efa16a66cdd6e0713d5cf027b7dd14356fb638de18ccd73999b54.jpg",
+        "text": "$$\nI _ { \\mathrm { R } } = \\frac { U _ { \\mathrm { R } } } { R }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            292,
+            252,
+            359,
+            288
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "chart",
+        "img_path": "images/e0399ff75a2b9a2b3441169d38d1badccbe264e4f093697736b2fb32617ed812.jpg",
+        "content": "",
+        "chart_caption": [
+            "图11.1.2 计算倒T形电阻网络的输出电流"
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            544,
+            108,
+            887,
+            268
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "而后根据分流公式得出各支路电流",
+        "bbox": [
+            122,
+            294,
+            431,
+            313
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "equation",
+        "img_path": "images/eb3bd6d6a9b5981f8fac1328eb1cdff1acd463247eea1184cc758a7bb4db36b1.jpg",
+        "text": "$$\nI _ { 3 } = \\frac { 1 } { 2 } I _ { \\mathrm { R } } = \\frac { U _ { \\mathrm { R } } } { R \\cdot 2 ^ { 1 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            445,
+            317,
+            589,
+            357
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "equation",
+        "img_path": "images/732d82efab5bf12353e3104041fcc8a551010bfd6b0a78d69aa60f8286c38028.jpg",
+        "text": "$$\nI _ { 2 } = \\frac { 1 } { 4 } I _ { \\mathrm { R } } = \\frac { U _ { \\mathrm { R } } } { R \\cdot 2 ^ { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            369,
+            589,
+            410
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "equation",
+        "img_path": "images/df21544d36857575b374af9641e5d3a86aa3fc402a4e6b12a74544a89d82d431.jpg",
+        "text": "$$\nI _ { 1 } = \\frac { 1 } { 8 } I _ { \\mathrm { R } } = \\frac { U _ { \\mathrm { R } } } { R \\cdot 2 ^ { 3 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            423,
+            589,
+            461
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4a69f49f3fc7dc3dd0007da2b8a4d846ab2e2fee9a70d269af32c1754dd29a56.jpg",
+        "text": "$$\nI _ { \\mathrm { 0 } } = \\frac { 1 } { 1 6 } I _ { \\mathrm { R } } = \\frac { U _ { \\mathrm { R } } } { R \\cdot 2 ^ { 4 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            474,
+            589,
+            513
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "由此可得出电阻网络的输出电流",
+        "bbox": [
+            161,
+            519,
+            452,
+            536
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "equation",
+        "img_path": "images/1f239ba2f975c1d22511a740dd4407460f4bc23134084d11a72363ae58006ba9.jpg",
+        "text": "$$\nI _ { \\mathrm { o 1 } } = \\frac { U _ { \\mathrm { R } } } { R \\cdot 2 ^ { 4 } } ( d _ { 3 } \\cdot 2 ^ { 3 } + d _ { 2 } \\cdot 2 ^ { 2 } + d _ { 1 } \\cdot 2 ^ { 1 } + d _ { 0 } \\cdot 2 ^ { 0 } )\\tag{11.1.4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            327,
+            548,
+            704,
+            587
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "运算放大器输出的模拟电压 $U _ { \\mathbf { o } }$ 则为",
+        "bbox": [
+            161,
+            599,
+            478,
+            618
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "equation",
+        "img_path": "images/41eee297f3fc26a220e288ccd258dcddaf55abc4af82064ef6290326e7b97935.jpg",
+        "text": "$$\nU _ { 0 } = - R _ { \\mathrm { F } } I _ { 0 1 } = - { \\frac { R _ { \\mathrm { F } } U _ { \\mathrm { R } } } { R \\cdot 2 ^ { 4 } } } ( d _ { 3 } \\cdot 2 ^ { 3 } + d _ { 2 } \\cdot 2 ^ { 2 } + d _ { 1 } \\cdot 2 ^ { 1 } + d _ { 0 } \\cdot 2 ^ { 0 } )\\tag{11.1.5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            287,
+            629,
+            746,
+            668
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "如果输入的是n位二进制数，则",
+        "bbox": [
+            161,
+            680,
+            442,
+            697
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "equation",
+        "img_path": "images/97d5ed3d555d3101d8e11b2c182cdf06ec95d620287e3d2fda3d91d1f05badfa.jpg",
+        "text": "$$\nU _ { 0 } = - { \\frac { R _ { \\mathrm { F } } U _ { \\mathrm { R } } } { R \\cdot 2 ^ { n } } } ( d _ { n - 1 } \\cdot 2 ^ { n - 1 } + d _ { n - 2 } \\cdot 2 ^ { n - 2 } + \\cdots + d _ { 0 } \\cdot 2 ^ { 0 } )\\tag{11.1.6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            312,
+            709,
+            719,
+            749
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "当取 $R _ { \\ F } = R$ 时，则上式为",
+        "bbox": [
+            163,
+            753,
+            379,
+            771
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b61456e9b08e0206fea8b67c582fc9745974088b51a0a6a1a716448241650a12.jpg",
+        "text": "$$\nU _ { 0 } = - { \\frac { U _ { \\mathrm { R } } } { 2 ^ { n } } } ( d _ { n - 1 } \\cdot 2 ^ { n - 1 } + d _ { n - 2 } \\cdot 2 ^ { n - 2 } + \\cdots + d _ { 0 } \\cdot 2 ^ { 0 } )\\tag{11.1.7}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            326,
+            776,
+            705,
+            814
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "由上式可知： $U _ { \\mathfrak { o } }$ 的最小值为 $\\frac { U _ { \\mathrm { R } } } { 2 ^ { n } }$ ,最大值为 $\\frac { \\left( 2 ^ { n } - 1 \\right) U _ { \\mathrm { R } } } { 2 ^ { n } } ,$ 9",
+        "bbox": [
+            161,
+            819,
+            613,
+            858
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "倒T形电阻网络D/A转换器虽然采用的电阻数量多，但电阻种类少，只有R和2R两种，制造精度容易提高。此外，倒T形电阻网络D/A转换器在动态过程中的尖峰脉冲很小，因此倒T形电阻网络D/A转换器为目前D/A转换器中用得最多的一种。采用倒T形电阻",
+        "bbox": [
+            121,
+            863,
+            915,
+            926
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "page_number",
+        "text": "376",
+        "bbox": [
+            75,
+            61,
+            115,
+            78
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            121,
+            27,
+            200,
+            85
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "header",
+        "text": "第11章 模拟量和数字量的转换",
+        "bbox": [
+            216,
+            59,
+            502,
+            77
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "网络的集成D/A转换器有AD7520、DAC1000/1001/1002、DAC0832、DAC1020、DAC1220等。上",
+        "bbox": [
+            55,
+            96,
+            838,
+            124
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "AD7520(CB7520)是采用倒T形电阻网络的10位数模转换器，内部电路原理如图11.1.3所示，模拟开关采用CMOS构成，原理图如图11.1.4所示。集成运算放大器采用外接形式。",
+        "bbox": [
+            53,
+            117,
+            842,
+            189
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/3fdaf338b5024c0fb043d5a88c9e43326893062ee1e3a6b41058a1feb1c52cfe.jpg",
+        "image_caption": [
+            "图 11.1.3 AD7520(CB7520) 电路原理图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            57,
+            193,
+            847,
+            424
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/583062d4d0878534454e84f3c8ce37d192db60df1a2fa54d24130aacdfcbd0ee.jpg",
+        "image_caption": [
+            "图 11.1.4AD7520 中的 CMOS 模拟开关电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            252,
+            466,
+            660,
+            609
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "AD7520的引脚排列及连接电路如图11.1.5所示。",
+        "bbox": [
+            105,
+            650,
+            534,
+            673
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/258deaedad0e97b4cec5a4b69aaa6075ac624153f388f016e317e3a4b410a005.jpg",
+        "image_caption": [
+            "图 11.1.5AD7520 的引脚排列及连接电路"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            250,
+            681,
+            678,
+            896
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "header",
+        "text": "11.1 D/A 转换器",
+        "bbox": [
+            584,
+            54,
+            742,
+            71
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            759,
+            17,
+            836,
+            77
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "page_number",
+        "text": "377",
+        "bbox": [
+            847,
+            52,
+            884,
+            68
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "AD7520共有16个引脚，各引脚的功能如下：",
+        "bbox": [
+            151,
+            102,
+            539,
+            120
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "4\\~13为10位数字量的输入端。",
+        "bbox": [
+            117,
+            123,
+            431,
+            140
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "1 为模拟电流 $I _ { \\mathrm { o l } }$ 输出端，接到运算放大器的反相输入端。",
+        "bbox": [
+            151,
+            145,
+            643,
+            162
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "2 为模拟电流 $I _ { \\infty }$ 输出端，一般接“地”。",
+        "bbox": [
+            151,
+            166,
+            487,
+            184
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "3为接“地”端。",
+        "bbox": [
+            151,
+            187,
+            292,
+            204
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "14 为 CMOS 模拟开关的 $+ U _ { \\mathrm { p p } }$ 电源接线端。",
+        "bbox": [
+            151,
+            208,
+            521,
+            225
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "15为参考电压接线端， $U _ { \\mathtt { R } }$ 可为正值或负值。",
+        "bbox": [
+            151,
+            229,
+            531,
+            247
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "16为芯片内部一个电阻R的引出端，该电阻作为运算放大器的反馈电阻 $R _ { \\mathtt { F } }$ ，它的另一端在芯片内部接 $I _ { \\mathrm { o i } }$ 端。",
+        "bbox": [
+            110,
+            250,
+            904,
+            290
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "表11.1.1所列的是由式(11.1.7)得出的AD7520输入数字量与输出模拟量的关系,其中$2 ^ { \\circ } = 2 ^ { 1 0 } = 1 ~ 0 2 4$ o",
+        "bbox": [
+            109,
+            293,
+            904,
+            331
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "table",
+        "img_path": "images/771d513e9505cb8b65a59562c3b7121f3cfc0c25133fd748983215a57bed1ad5.jpg",
+        "table_caption": [
+            "表11.1.1 AD7520 输入数字量与输出模拟量的关系"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td colspan=\"11\">输入数字量</td></tr><tr><td> $d _ { \\varphi }$ </td><td> $d _ { 8 }$ </td><td> $d _ { 7 }$ </td><td> $d _ { 6 }$ </td><td> $d _ { s }$ </td><td> $d _ { \\ 4 }$ </td><td> $d _ { 3 }$ </td><td> $d _ { z }$ </td><td> $d _ { \\imath }$ </td><td> $d _ { \\mathfrak { o } }$ </td><td> $U _ { \\circ }$ </td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td> $- \\frac { 1 } { 1 0 2 4 } U _ { \\mathrm { s } }$  :</td></tr><tr><td colspan=\"12\">.</td></tr><tr><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td> $- \\frac { 5 1 1 } { 1 0 2 4 } U _ { \\tt R }$ </td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td> $- \\frac { 5 1 2 } { 1 0 2 4 } U _ { \\scriptscriptstyle { R } }$ </td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td> $- \\frac { 5 1 3 } { 1 0 2 4 } U _ { \\tt R }$ </td></tr><tr><td rowspan=\"3\"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td></td><td></td><td></td><td>…</td><td></td><td></td><td></td><td></td><td>…</td></tr><tr><td></td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td> $- \\frac { 1 0 2 2 } { 1 0 2 4 } U _ { \\tt R }$   $- \\frac { 1 0 2 3 } { 1 0 2 4 } U _ { \\tt R }$ </td></tr></table>",
+        "bbox": [
+            112,
+            360,
+            900,
+            720
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "11.1.3 权电流型 D/A 转换器",
+        "text_level": 2,
+        "bbox": [
+            149,
+            745,
+            455,
+            766
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "前面分析的倒T形电阻网络D/A转换器中,CMOS模拟开关速度较低，建立时间较长，例如AD7520的建立时间为500 ns左右。在一些对转换速度要求较高的应用场合可以采用双极型模拟开关的高速电流输出型DAC。图11.1.6所示为权电流型D/A转换器的基本电路，每个理想电流源的大小依次为前一个的1/2，与输入二进制数对应位的权成正比。",
+        "bbox": [
+            107,
+            778,
+            902,
+            859
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "理想电流源通常采用晶体管构成的电流源电路，如图11.1.7所示，只要在工作中保证$V _ { \\texttt { B } }$ 和 $U _ { \\tt E E }$ 稳定不变，则晶体管的集电极电流即可保持恒定，不受开关内阻的影响。电流的大小近似等于",
+        "bbox": [
+            107,
+            863,
+            902,
+            923
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "page_number",
+        "text": "378",
+        "bbox": [
+            67,
+            60,
+            105,
+            77
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            110,
+            26,
+            189,
+            83
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "header",
+        "text": "第11章 模拟量和数字量的转换",
+        "bbox": [
+            206,
+            59,
+            492,
+            77
+        ],
+        "page_idx": 31
+    }
+]
