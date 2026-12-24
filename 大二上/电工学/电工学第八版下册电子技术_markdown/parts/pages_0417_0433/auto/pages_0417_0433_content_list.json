@@ -1,0 +1,4598 @@
+[
+    {
+        "type": "table",
+        "img_path": "images/18f006983bb2700592535477532ebcc72867edb7f650df74c3b3629d697b6cae.jpg",
+        "table_caption": [
+            "续表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>序号</td><td rowspan=1 colspan=1>分析方法英文名称</td><td rowspan=1 colspan=1>分析方法中文名称</td></tr><tr><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>Monte Carlo Analysis</td><td rowspan=1 colspan=1>蒙特卡洛分析</td></tr><tr><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>Fourier Analysis</td><td rowspan=1 colspan=1>傅里叶分析</td></tr><tr><td rowspan=1 colspan=1>11</td><td rowspan=1 colspan=1>Temperature Sweep Analysis</td><td rowspan=1 colspan=1>温度扫描分析</td></tr><tr><td rowspan=1 colspan=1>12</td><td rowspan=1 colspan=1>Distortion Analysis</td><td rowspan=1 colspan=1>失真度分析</td></tr><tr><td rowspan=1 colspan=1>13</td><td rowspan=1 colspan=1>Sensitivity Analysis</td><td rowspan=1 colspan=1>灵敏度分析</td></tr><tr><td rowspan=1 colspan=1>14</td><td rowspan=1 colspan=1>Worst Case Analysis</td><td rowspan=1 colspan=1>最坏情况分析</td></tr><tr><td rowspan=1 colspan=1>15</td><td rowspan=1 colspan=1>Noise Figure Analysis</td><td rowspan=1 colspan=1>噪声系数分析</td></tr><tr><td rowspan=1 colspan=1>16</td><td rowspan=1 colspan=1>Pole Zero Analysis</td><td rowspan=1 colspan=1>零极点分析</td></tr><tr><td rowspan=1 colspan=1>17</td><td rowspan=1 colspan=1>Transfer Function Analysis</td><td rowspan=1 colspan=1>传输函数分析</td></tr><tr><td rowspan=1 colspan=1>18</td><td rowspan=1 colspan=1>Trace Width Analysis</td><td rowspan=1 colspan=1>线宽分析</td></tr><tr><td rowspan=1 colspan=1>19</td><td rowspan=1 colspan=1>Batched Analysis</td><td rowspan=1 colspan=1>批处理分析</td></tr><tr><td rowspan=1 colspan=1>20</td><td rowspan=1 colspan=1>User Defined Analysis</td><td rowspan=1 colspan=1>用户自定义分析</td></tr></table>",
+        "bbox": [
+            58,
+            120,
+            838,
+            441
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "由于篇幅所限，Multisim14的详细功能和具体使用方法请读者另见其他有关书籍或技术手册。",
+        "bbox": [
+            55,
+            456,
+            840,
+            500
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "附录",
+        "bbox": [
+            702,
+            59,
+            744,
+            76
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            761,
+            23,
+            838,
+            83
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "411",
+        "bbox": [
+            847,
+            59,
+            882,
+            74
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "部分习题答案",
+        "text_level": 2,
+        "bbox": [
+            121,
+            128,
+            332,
+            152
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "1.3.8 (1) $V _ { \\mathrm { { Y } } } = 0 , I _ { R } = 3 . 0 8 ~ \\mathrm { { m A } } , I _ { \\mathrm { { D } _ { R } } } = I _ { \\mathrm { { D } _ { B } } } = 1 . 5 4 ~ \\mathrm { { m A } }$",
+        "bbox": [
+            117,
+            229,
+            499,
+            248
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(2) $V _ { \\mathrm { { r } } } = 0 , I _ { R } = I _ { \\mathrm { { D } _ { B } } } = 3 . 0 8 ~ \\mathrm { { m A } } , I _ { \\mathrm { { D } _ { A } } } = 0$",
+        "bbox": [
+            176,
+            254,
+            448,
+            274
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(3) $V _ { \\mathrm { r } } = 3 \\mathrm { ~ V ~ } , I _ { R } { \\approx } 2 . 3 \\mathrm { ~ m A } , I _ { \\mathrm { { D } _ { A } } } { = } I _ { \\mathrm { { D } _ { R } } } { \\approx } 1 . 1 5 \\mathrm { ~ m A }$",
+        "bbox": [
+            176,
+            275,
+            510,
+            294
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "1.3.9 (1) $V _ { \\mathrm { { \\scriptscriptstyle Y } } } = 9 \\mathrm { ~ V ~ } , I _ { R } = I _ { \\mathrm { { \\scriptscriptstyle D } } _ { R } } = 1 \\mathrm { ~ m A ~ } , I _ { \\mathrm { { \\scriptscriptstyle D } _ { B } } } = 0$",
+        "bbox": [
+            119,
+            297,
+            443,
+            317
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(2) $V _ { \\mathrm { Y } } = 5 . 5 9 ~ \\mathrm { V } \\ , I _ { R } = 0 . 6 2 ~ \\mathrm { m A } \\ , I _ { \\mathrm { D } _ { \\mathrm { A } } } = 0 . 4 1 ~ \\mathrm { m A } \\ , I _ { \\mathrm { D } _ { \\mathrm { B } } } = 0 . 2 1 ~ \\mathrm { m A }$",
+        "bbox": [
+            176,
+            318,
+            605,
+            338
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(3) $V _ { \\mathrm { r } } = 4 . 7 4 ~ { \\mathrm { V } } \\ , I _ { R } = 0 . 5 3 ~ { \\mathrm { m A } } \\ , I _ { \\mathrm { D _ { A } } } = I _ { \\mathrm { D _ { B } } } = 0 . 2 6 ~ { \\mathrm { m A } }$",
+        "bbox": [
+            183,
+            340,
+            537,
+            360
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "1.4.3 $I _ { z } = 2 . 0 2 \\ \\mathrm { m A }$",
+        "bbox": [
+            121,
+            362,
+            275,
+            378
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "1.5.10(2) $I _ { \\mathrm { B } } { \\approx } 1 . 2 ~ \\mathrm { m A } , I _ { \\mathrm { c } } { \\approx } 6 0 ~ \\mathrm { m A }$",
+        "bbox": [
+            121,
+            381,
+            398,
+            398
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(3) $I _ { \\mathrm { B } } ^ { \\prime } = 3 0 0 ~ \\mu \\mathrm { A } , u _ { c } = 2 . 1 ~ \\mathrm { V }$",
+        "bbox": [
+            186,
+            401,
+            394,
+            418
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "1.5.11 (2) $u _ { c } \\approx 2 \\mathrm { ~ V ~ } ; ( 3 ) \\mathrm { ~ } t \\approx 4 . 6 \\mathrm { ~ s ~ }$",
+        "bbox": [
+            119,
+            420,
+            393,
+            437
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.2.5(1) $I _ { \\mathrm { B } } = 5 0 \\ \\mu \\mathrm { A } , I _ { \\mathrm { c } } = 2 \\ \\mathrm { m A } , U _ { \\mathrm { c } \\mathrm { E } } = 6 \\ \\mathrm { V }$",
+        "bbox": [
+            119,
+            460,
+            443,
+            476
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.2.6 $R _ { \\mathrm { c } } = 2 . 5 ~ \\mathrm { k } \\Omega , R _ { \\mathrm { s } } = 2 0 0 ~ \\mathrm { k } \\Omega$",
+        "bbox": [
+            121,
+            479,
+            366,
+            495
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.2.7(2) $R _ { \\mathrm { B } } { \\approx } 6 0 0 ~ \\mathrm { k } \\Omega$",
+        "bbox": [
+            121,
+            499,
+            312,
+            516
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.3.4 (1) $A _ { u } = - 1 5 0 ; ( 2 ) A _ { u } = - 1 0 0$",
+        "bbox": [
+            121,
+            518,
+            398,
+            535
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.3.5(1) $6 0 0 ~ \\mathrm { k } \\Omega ; ( 2 ) ~ 2 . 6 ~ \\mathrm { k } \\Omega$",
+        "bbox": [
+            121,
+            537,
+            368,
+            554
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.3.6 $U _ { \\mathrm { o L } } = 1 . 2 ~ \\mathrm { V }$",
+        "bbox": [
+            121,
+            557,
+            267,
+            574
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.3.7 (1) $I _ { \\mathrm { B } } { = } 0 . 1 1 4 \\ \\mathrm { m A } , I _ { \\mathrm { c } } { \\approx } 6 \\ \\mathrm { m A } , U _ { \\mathrm { c } \\mathrm { E } } { \\approx } 0$",
+        "bbox": [
+            121,
+            576,
+            457,
+            594
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(2) $I _ { \\mathrm { B } } = 1 0 ~ \\mu \\mathrm { A } , I _ { \\mathrm { C } } \\approx 0 . 5 ~ \\mathrm { m A } , U _ { \\mathrm { C E } } \\approx 1 2 ~ \\mathrm { V }$",
+        "bbox": [
+            178,
+            595,
+            472,
+            613
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(3) $9 0 \\ \\mathbf { k } \\Omega$",
+        "bbox": [
+            178,
+            617,
+            268,
+            632
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.4.4 $R _ { \\mathrm { B i } }$ 取 $7 5 \\mathrm { k } \\Omega , R _ { \\mathrm { B } 2 }$ 取 24 kΩ",
+        "bbox": [
+            121,
+            636,
+            376,
+            652
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.4.5(1) $I _ { \\mathrm { R } } = 0 . 0 5 \\ \\mathrm { m A } , I _ { \\mathrm { c } } = 3 . 3 2 \\ \\mathrm { m A } , U _ { \\mathrm { c } } = 8 . 0 6 \\ \\mathrm { V }$",
+        "bbox": [
+            121,
+            655,
+            504,
+            673
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(3) $r _ { \\mathrm { b e } } = 0 . 7 2 ~ \\mathrm { k } \\Omega$",
+        "bbox": [
+            179,
+            675,
+            314,
+            692
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(4) $A _ { \\mathrm { s } } = - 1 8 3 . 7$",
+        "bbox": [
+            179,
+            694,
+            305,
+            711
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(5) $A _ { \\scriptscriptstyle u } = - 3 0 2 . 5$",
+        "bbox": [
+            179,
+            713,
+            305,
+            731
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(6) $r _ { \\mathrm { i } } = 0 . 7 2 \\mathrm { ~ k } \\Omega , r _ { \\mathrm { o } } \\approx 3 . 3 \\mathrm { ~ k } \\Omega$",
+        "bbox": [
+            179,
+            733,
+            394,
+            750
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.4.6 $A _ { _ u } = - 1 8 3 . 7 , A _ { _ u s } = - 7 6 . 9$",
+        "bbox": [
+            122,
+            752,
+            354,
+            769
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.4.7 $( 3 ) \\ A _ { u } = - 1 . 3 ; ( 4 ) \\ r _ { 1 } = 7 . 1 2 \\ \\mathrm { k } \\Omega , r _ { \\circ } \\approx 3 . 3 \\ \\mathrm { k } \\Omega$",
+        "bbox": [
+            121,
+            771,
+            500,
+            788
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.5.2 $A _ { \\mathrm { { s } } } \\approx 1 , r _ { \\mathrm { { i } } } = 1 6 \\mathrm { ~ k } \\Omega , r _ { \\mathrm { { o } } } = 2 1 \\ \\Omega$",
+        "bbox": [
+            122,
+            791,
+            381,
+            807
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.5.3 (1) $I _ { \\mathrm { C l } } \\approx 1 \\ { \\mathrm { m A } } , I _ { \\mathrm { B l } } \\approx 2 5 \\ { \\mathrm { \\textmu { A } } } , U _ { \\mathrm { G r } } \\approx 6 . 6 \\ { \\mathrm { V } } , I _ { \\mathrm { G } } \\approx 1 . 8 \\ { \\mathrm { m A } } , I _ { \\mathrm { B z } } \\approx 4 5 \\ { \\mathrm { \\mu { A } } } , U _ { \\mathrm { G E } ^ { 2 } } \\approx 1 0 . 8 \\ { \\mathrm { V } } , I _ { \\mathrm { G E } } \\approx 1 . 8 \\ { \\mathrm { m A } } , I _ { \\mathrm { G E } ^ { 2 } } \\approx 1 . 8 \\ { \\mathrm { m A } } .$",
+        "bbox": [
+            122,
+            809,
+            732,
+            826
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(2) $A _ { u 1 } = - 2 1 , A _ { u 2 } = 0 . 9 9 , A _ { u } = - 2 0 . 8$",
+        "bbox": [
+            179,
+            829,
+            442,
+            846
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(3) $r _ { \\mathrm { i } } = 4 . 7 7 ~ \\mathrm { k } \\Omega , r _ { \\mathrm { o } } \\approx 2 7 2 ~ \\Omega$",
+        "bbox": [
+            181,
+            848,
+            389,
+            865
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.5.4(1) $A _ { u 1 } \\simeq - 1 , A _ { u 2 } \\simeq 1 ; ( 2 ) r _ { \\circ 1 } \\approx 2 \\mathrm { k } \\Omega , r _ { \\circ 2 } \\approx 2 1 . 4 \\Omega$",
+        "bbox": [
+            122,
+            868,
+            542,
+            884
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.6.1(1) $I _ { \\mathrm { D } } = 0 . 3 1 \\ \\mathrm { m A } , U _ { \\mathrm { D S } } = 8 . 0 8 \\ \\mathrm { V }$",
+        "bbox": [
+            122,
+            888,
+            410,
+            904
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(2) $r _ { \\mathrm { i } } = 1 0 ~ \\mathrm { M } \\Omega , r _ { \\mathrm { o } } = 3 0 ~ \\mathrm { k } \\Omega , A _ { \\mathrm { u } } = - 1 8$",
+        "bbox": [
+            179,
+            907,
+            445,
+            923
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(3) $A _ { u 1 } = - 5 . 3$",
+        "bbox": [
+            100,
+            102,
+            208,
+            118
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "2.6.2-11.25",
+        "bbox": [
+            45,
+            121,
+            157,
+            136
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "2.6.3 $I _ { D } = 0 . 3 3 ~ \\mathrm { m A } , U _ { \\mathrm { p s } } = 8 ~ \\mathrm { V } , A _ { \\mathrm { u } } \\approx 1 , r _ { i } = 1 . 3 3 ~ \\mathrm { M } \\Omega , r _ { \\circ } \\approx 1 . 1 ~ \\mathrm { k } \\Omega$",
+        "bbox": [
+            43,
+            140,
+            500,
+            158
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "2.7.3 (1) $I _ { \\mathrm { c } } \\approx 1 . 2 ~ m \\mathrm { A } ~ , I _ { \\mathrm { B } } \\approx 2 4 ~ \\mu \\mathrm { A } , U _ { \\mathrm { C E } } \\approx 0$",
+        "bbox": [
+            42,
+            161,
+            368,
+            178
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(2) $I _ { c } \\approx 0 . 3 \\ \\mathrm { m A } , I _ { \\mathrm { B } } \\approx 6 \\ \\mu \\mathrm { A } , U _ { \\mathrm { c t } } \\approx 9 \\ \\mathrm { V }$",
+        "bbox": [
+            99,
+            180,
+            376,
+            197
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(3) $I _ { c } \\approx 0 . 4 5 \\mathrm { \\ m A } , I _ { \\mathrm { B } } \\approx 9 \\mu \\mathrm { A } , U _ { \\mathrm { C E } } \\approx 4 . 5 \\mathrm { \\ V }$",
+        "bbox": [
+            99,
+            199,
+            396,
+            216
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "2.7.5-175.4",
+        "bbox": [
+            42,
+            219,
+            156,
+            235
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "2.7.6(1) $I _ { 8 } = 0 . 0 1 \\mathrm { ~ m A } , I _ { \\mathrm { c } } = 0 . 5 \\mathrm { ~ m A } , V _ { \\mathrm { c } } = 3 . 4 5 \\mathrm { ~ V ~ } , V _ { \\mathrm { E } } = - 0 . 7 9 8 \\mathrm { ~ V } , V _ { \\mathrm { B } } = - 0 . 1 \\mathrm { ~ V } , V _ { \\mathrm { E } } = 0 . 1 \\mathrm { ~ V } , V _ { \\mathrm { E } } = 0 . 1 \\mathrm { ~ V } , V _ { \\mathrm { E } } = 0 . 1 \\mathrm { ~ V } , V _ { \\mathrm { E } } = 0 . 1 \\mathrm { ~ V } , V _ { \\mathrm { E } } = 0 . 1 \\mathrm { ~ V } .$",
+        "bbox": [
+            40,
+            237,
+            594,
+            255
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(2) $u _ { \\mathrm { l e l } } = u _ { \\mathrm { l e 2 } } = 5 ~ \\mathrm { m V } , u _ { \\mathrm { l e 1 } } = - u _ { \\mathrm { l e 2 } } = 2 ~ \\mathrm { m V }$",
+        "bbox": [
+            95,
+            258,
+            383,
+            275
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(3) $u _ { 0 \\mathrm { c 1 } } = u _ { 0 \\mathrm { c 2 } } = - 2 . 3 9 \\ \\mathrm { m V }$",
+        "bbox": [
+            97,
+            278,
+            290,
+            294
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(4) $u _ { 0 d 1 } = - 3 9 . 8 ~ \\mathrm { m V } , u _ { 0 d 2 } = + 3 9 . 8 ~ \\mathrm { m V }$",
+        "bbox": [
+            97,
+            297,
+            369,
+            315
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(5) $u _ { _ { 0 1 } } = - 4 2 . 2 ~ \\mathrm { m V } , u _ { _ { 0 2 } } = + 3 7 . 4 ~ \\mathrm { m V }$",
+        "bbox": [
+            97,
+            316,
+            361,
+            334
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(6) $u _ { _ { 0 c } } = 0 , u _ { _ { 0 d } } = - 7 9 . 6 ~ \\mathrm { m V } , u _ { 0 } = - 7 9 . 6 ~ \\mathrm { m V }$",
+        "bbox": [
+            97,
+            335,
+            408,
+            354
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.1.1(1) $\\pm 0 . 1 3 ~ \\mathrm { m V } ; ( 2 ) ~ \\pm 0 . 0 6 5 ~ \\mathrm { n A }$",
+        "bbox": [
+            42,
+            375,
+            327,
+            391
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.6 $A _ { u 1 } = - 5 0 , R _ { 2 } = 9 . 8 ~ \\mathrm { k } \\Omega , u _ { 0 } = - 5 0 0 ~ \\mathrm { m V }$",
+        "bbox": [
+            43,
+            394,
+            359,
+            411
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.7 $u _ { 0 } = 5 . 4 ~ \\mathrm { V }$",
+        "bbox": [
+            45,
+            414,
+            178,
+            430
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.9 $( 1 ) \\ A _ { u t } = - 5 ; ( 2 ) \\ R _ { F } = 2 5 0 \\ \\mathrm { k } \\Omega$",
+        "bbox": [
+            43,
+            434,
+            321,
+            450
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.10 $u _ { 0 } = 5 . 5 ~ \\mathrm { V }$",
+        "bbox": [
+            43,
+            453,
+            186,
+            469
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.11 $u _ { 0 } = { \\frac { 2 R _ { \\mathrm { F } } } { R _ { \\mathrm { t } } } } u _ { \\mathrm { l } }$",
+        "bbox": [
+            43,
+            474,
+            188,
+            506
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.13 $u _ { 0 } = 1 0 u _ { \\mathrm { m } } - 2 u _ { \\mathrm { m } } - 5 u _ { \\mathrm { B } }$",
+        "bbox": [
+            45,
+            511,
+            258,
+            527
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "img_path": "images/8a661c8292fea5b4fd0cf375df2fe3492d0dbf3c13380a96d70db6502dcd8814.jpg",
+        "text": "$$\nu _ { 0 } = \\left( 1 + K \\right) \\left( u _ { \\mathrm { { L } } } - u _ { \\mathrm { { I I } } } \\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            107,
+            531,
+            258,
+            546
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.15 $u _ { 0 } = - 2 . 5 \\mathrm { ~ V ~ }$",
+        "bbox": [
+            45,
+            550,
+            196,
+            564
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.16 $u _ { 0 } = 5 . 5 \\mathrm { ~ V ~ }$",
+        "bbox": [
+            43,
+            569,
+            186,
+            585
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.18 $t = 0 . 1 \\mathrm { ~ s } , R _ { 1 } = 1 0 0 \\mathrm { ~ k } \\Omega$ 或 $C _ { \\mathtt { F } } = 1 0 ~ \\mu \\mathrm { F }$",
+        "bbox": [
+            42,
+            587,
+            363,
+            604
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.19 $\\scriptstyle \\ t = 1 \\ s$",
+        "bbox": [
+            42,
+            607,
+            156,
+            623
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.21 $u _ { 0 } = \\frac { 1 } { R C } \\int { \\left( u _ { 1 2 } - u _ { 1 1 } \\right) } \\mathrm { d } t$",
+        "bbox": [
+            42,
+            629,
+            267,
+            658
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.23 $u _ { 0 } = 6 ( { \\mathrm e } ^ { - 2 \\nu R C } - 1 ) \\ \\mathrm { m V }$",
+        "bbox": [
+            42,
+            661,
+            265,
+            680
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.24 $0 . 9 7 \\sim 5 . 0 2 \\mathrm { ~ V ~ }$",
+        "bbox": [
+            42,
+            683,
+            208,
+            697
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.25 $R _ { 1 1 } = 1 0 \\mathrm { M } \\Omega , R _ { 1 2 } = 2 \\mathrm { M } \\Omega , R _ { 1 3 } = 1 \\mathrm { M } \\Omega , R _ { 1 4 } = 2 0 0 \\mathrm { k } \\Omega , R _ { 1 5 } = 1 0 0 \\mathrm { k } \\Omega$",
+        "bbox": [
+            42,
+            701,
+            563,
+            719
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.26 $R _ { \\mathrm { F } 1 } = 1 \\ \\mathrm { k } \\Omega , R _ { \\mathrm { F } 2 } = 9 \\ \\mathrm { k } \\Omega , R _ { \\mathrm { F } 3 } = 4 0 \\ \\mathrm { k } \\Omega , R _ { \\mathrm { F } 4 } = 5 0 \\ \\mathrm { k } \\Omega , R _ { \\mathrm { F } 5 } = 4 0 0 \\ \\mathrm { k } \\Omega$",
+        "bbox": [
+            42,
+            721,
+            546,
+            739
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.27 $R _ { \\mathtt { F } } = 5 0 0 ~ \\mathrm { k } \\Omega$",
+        "bbox": [
+            43,
+            741,
+            201,
+            757
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.2.28 $u _ { 0 } = { \\frac { R _ { 3 } } { R _ { 2 } } } \\left( 1 + { \\frac { 2 R _ { 1 } } { R _ { P } } } \\right) \\left( u _ { 1 2 } - u _ { 1 1 } \\right)$",
+        "bbox": [
+            42,
+            762,
+            305,
+            797
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.3.7 在 $2 5 \\thinspace \\thinspace \\mathbb { C }$ 时 $u _ { 0 } = 2 . 3 8 \\mathrm { ~ V ~ } ;$ 在-5℃时 $, u _ { 0 } = - 0 . 5 1 \\mathrm { ~ V ~ }$",
+        "bbox": [
+            42,
+            801,
+            453,
+            818
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4.2.7(1) 75;(2) +4.34%,-5.88%",
+        "bbox": [
+            42,
+            838,
+            321,
+            853
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4.2.8 $A _ { u d } = 2 0 , u _ { 1 } = 0 . 1 \\mathrm { ~ V ~ } , u _ { \\mathrm { F } } = 0 . 0 9 8 \\mathrm { ~ V ~ } , u _ { \\mathrm { D } } = 0 . 0 0 2 \\mathrm { ~ V ~ }$",
+        "bbox": [
+            42,
+            856,
+            421,
+            872
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4.2.9 $( 1 ) A _ { u t } = 1 1 , F = 0 . 0 9 1 ; ( 2 ) u _ { 0 } = 1 1 \\downarrow$",
+        "bbox": [
+            42,
+            873,
+            371,
+            890
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4.2.10 $F = 0 . 4 9 5 , A _ { u o } = 1 \\ 8 2 0$",
+        "bbox": [
+            42,
+            892,
+            263,
+            908
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "5.1.5(1) 1.38 A;(2) 4.33 A;(3) 244.4 V;(4) 2.16 A",
+        "bbox": [
+            43,
+            909,
+            465,
+            926
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "部分习题答案",
+        "bbox": [
+            613,
+            57,
+            731,
+            74
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            747,
+            22,
+            825,
+            80
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "413",
+        "bbox": [
+            835,
+            57,
+            872,
+            73
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "5.1.6(1)13.5 V,0.135 A;(2) 46.7 V",
+        "bbox": [
+            115,
+            102,
+            416,
+            118
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.1.7(1) 27 V,0.27 A;(2) 46.7 V",
+        "bbox": [
+            115,
+            120,
+            396,
+            136
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.1.8 122 V,2.22 A",
+        "bbox": [
+            115,
+            139,
+            282,
+            153
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.1.9(3) 电路仍能工作 $U _ { \\mathrm { o } } = 6 3 \\mathrm { ~ V } , I _ { \\mathrm { o } } = 0 . 4 8 \\mathrm { ~ A ~ }$ ,二极管2CZ52C过载，应更换型号  \n5.1.10 (1) $U _ { 0 1 } = 4 5 \\mathrm { ~ V ~ } , U _ { 0 2 } = 9 \\mathrm { ~ V ~ }$",
+        "bbox": [
+            115,
+            153,
+            732,
+            189
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "img_path": "images/289df53822a1febf10b90c96faa1f9e3234c38ddb3c5559921385223176069ce.jpg",
+        "text": "$$\nI _ { \\mathrm { D 1 } } = 4 . 5 ~ \\mathrm { m A } , I _ { \\mathrm { D 2 } } = I _ { \\mathrm { D 3 } } = 4 5 ~ \\mathrm { m A } , U _ { \\mathrm { R M 1 } } = 1 4 1 ~ \\mathrm { V } , U _ { \\mathrm { R M 2 } } = U _ { \\mathrm { R M 3 } } = 2 8 . 2 ~ \\mathrm { V }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            216,
+            190,
+            677,
+            206
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.1.11 (1) $5 \\mathrm { ~ k V ~ } \\cdot \\mathrm { ~ A } ; ( 2 )$ 选100A,50V的整流管",
+        "bbox": [
+            115,
+            208,
+            510,
+            224
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.2.52CZ52C,250 μF",
+        "bbox": [
+            117,
+            225,
+            299,
+            241
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.2.612Ω",
+        "bbox": [
+            117,
+            243,
+            220,
+            259
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/1acfce165e57139744fd62b58a5b861a006666f7794d0870e89dd313c3bb856d.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>2.7</td><td> $U _ { 0 } / \\mathbf { V }$ </td><td> $I _ { 0 } / \\mathrm { m A }$ </td><td> $I _ { \\mathrm { p } } / \\mathrm { m A }$ </td><td> $U _ { \\mathrm { R M } } / \\mathrm { V }$ </td></tr><tr><td>(1)</td><td>18</td><td>360</td><td>180</td><td>28.3</td></tr><tr><td>(2)</td><td>12.86</td><td>260</td><td>130</td><td>28.3</td></tr><tr><td>(3)</td><td>24</td><td>480</td><td>240</td><td>28.3</td></tr><tr><td>(4)</td><td>17.1</td><td>340</td><td>170</td><td>28.3</td></tr><tr><td>(5)</td><td>6.43</td><td>129</td><td>129</td><td>28.3</td></tr></table>",
+        "bbox": [
+            141,
+            260,
+            628,
+            410
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.3.4(1) $U _ { 1 } = 1 8 \\mathrm { ~ V ~ } , I _ { R } = 1 0 \\mathrm { ~ m A } , I _ { 0 } = 3 \\mathrm { ~ m A } , I _ { z } = 7 \\mathrm { ~ m A }$",
+        "bbox": [
+            119,
+            424,
+            517,
+            441
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(2) $U _ { 1 } = 2 4 \\mathrm { ~ V ~ } , I _ { R } = 1 5 \\mathrm { ~ m A } , I _ { 0 } = 3 \\mathrm { ~ m A } , I _ { z } = 1 2 \\mathrm { ~ m A }$",
+        "bbox": [
+            176,
+            444,
+            524,
+            461
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.3.6 (3) 1.7 kΩ",
+        "bbox": [
+            119,
+            463,
+            268,
+            479
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.3.7(1) $6 \\small { \\sim } 1 8 \\mathrm { ~ V } ; ( 2 ) 1 . 5 \\mathrm { ~ W } , 2 \\mathrm { ~ m A }$",
+        "bbox": [
+            117,
+            482,
+            405,
+            499
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.3.8 6.96\\~17.73 V",
+        "bbox": [
+            119,
+            502,
+            285,
+            517
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.3.9 (1) 100 Ω;(2)10\\~15 V",
+        "bbox": [
+            119,
+            521,
+            371,
+            538
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "6.3.1102.2°,62 A",
+        "bbox": [
+            119,
+            561,
+            273,
+            576
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "6.3.274.25 V,7.425 A,13.95 A",
+        "bbox": [
+            119,
+            580,
+            368,
+            596
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "6.3.366.7 V",
+        "bbox": [
+            119,
+            600,
+            231,
+            614
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "6.3.5 $D = 0 . 1 8 5 , 0 . 2 6 \\mathrm { ~ V ~ }$",
+        "bbox": [
+            119,
+            619,
+            305,
+            634
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "6.3.6 $1 . 2 7 U _ { \\mathrm { i n } } , 0 . 9 U _ { \\mathrm { i n } }$",
+        "bbox": [
+            119,
+            638,
+            287,
+            656
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7.2.5 $C = 1 , Y = A : C = 0 , Y = B$",
+        "bbox": [
+            119,
+            677,
+            344,
+            693
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7.4.1 (a) $\\stackrel { \\_ } { E } = \\mathbf { 1 }$ 时，高阻： $\\stackrel { \\_ } { E } = \\pmb { 0 }$ 时，Y=A。(b) $\\stackrel { - } { \\cal E } = { \\bf 1 }$ 时，高阻 $: \\overline { { E } } = 0$ 时， $Y = \\overline { { A } }$",
+        "bbox": [
+            119,
+            699,
+            673,
+            718
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7.5.11 (a) $Y = \\overline { { A } } B + A \\overline { { B } } ; \\left( \\mathrm { b } \\right) Y = \\left( A + B \\right) C$",
+        "bbox": [
+            119,
+            724,
+            433,
+            741
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7.5.12(1) $Y = A + \\overline { { { B } } } ; \\left( 3 \\right) Y = A \\circledast B ; \\left( 5 \\right) Y = 1 + D$",
+        "bbox": [
+            119,
+            749,
+            487,
+            765
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7.5.14 (1) $Y = B ; ( 4 ) Y = A \\overline { { { B } } } + B \\overline { { { C } } } + A D$",
+        "bbox": [
+            119,
+            771,
+            418,
+            788
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7.6.8(1) 同或门电路；(2) 异或门电路",
+        "bbox": [
+            119,
+            793,
+            431,
+            808
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7.6.10是一判奇电路。当输入有奇数个1时，输出为1,否则为0",
+        "bbox": [
+            119,
+            812,
+            611,
+            827
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7.6.11 $Y = A D + \\overline { { C } } = \\overline { { A D } } \\cdot C$",
+        "bbox": [
+            119,
+            834,
+            321,
+            851
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7.6.12是一判奇电路。当十进制的奇数接高电平时，Y=1,发光二极管亮；否则 $Y = \\mathbf { 0 }$",
+        "bbox": [
+            117,
+            856,
+            751,
+            872
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7.6.16 $Y = A B + \\overline { { A } } \\overline { { B } }$",
+        "bbox": [
+            119,
+            878,
+            272,
+            895
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7.6.17 $Y _ { _ { A } } = A , Y _ { _ { B } } = \\overline { { A } } B , Y _ { _ { C } } = \\overline { { A } } \\overline { { B } } C$",
+        "bbox": [
+            119,
+            901,
+            369,
+            921
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "414",
+        "bbox": [
+            72,
+            64,
+            109,
+            78
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            117,
+            27,
+            194,
+            85
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "部分习题答案",
+        "bbox": [
+            213,
+            60,
+            334,
+            77
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7.6.18 $A B C D = 1 0 0 1$",
+        "bbox": [
+            55,
+            104,
+            213,
+            118
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "7.6.19A=1 甲校学生， A=0 乙校学生B=1 有红票， C=1 有黄票",
+        "bbox": [
+            53,
+            122,
+            436,
+            159
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "由 $Y = \\overline { A } C + A B$ 画逻辑电路",
+        "bbox": [
+            117,
+            164,
+            310,
+            181
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "7.6.20由 $Y = { \\overline { { A B D } } } \\cdot { \\overline { { C D } } }$ 画逻辑电路",
+        "bbox": [
+            52,
+            190,
+            326,
+            206
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "7.7.1 $D = B \\oplus ( A \\oplus C ) , C _ { 1 } = \\overline { { A C \\cdot B \\cdot A \\oplus C } }$",
+        "bbox": [
+            52,
+            212,
+            366,
+            234
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "7.9.1 $Y _ { 1 } = \\overline { { \\overline { { I } } _ { 3 } \\cdot \\overline { { I } } _ { 2 } } } , Y _ { 0 } = \\overline { { \\overline { { I } } _ { 3 } \\cdot \\overline { { I } } _ { 1 } } }$",
+        "bbox": [
+            53,
+            240,
+            277,
+            261
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "7.10.1 2,5",
+        "bbox": [
+            53,
+            265,
+            149,
+            279
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "7.10.3 $Y { = } \\overline { { Y _ { 0 } \\cdot Y _ { 3 } \\cdot Y _ { 6 } \\cdot Y _ { 7 } } }$",
+        "bbox": [
+            52,
+            285,
+            265,
+            305
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/2dce091d92af4f31084a0678701b33ca3b48920ca7a297e8c2a17707ac97ece4.jpg",
+        "image_caption": [
+            "习题7.10.3的答案"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            290,
+            316,
+            600,
+            518
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "7.10.4 $Y { = } \\overline { { Y _ { 0 } \\cdot Y _ { 2 } \\cdot Y _ { 5 } \\cdot Y _ { 7 } } }$ 参照习题7.10.3的答案画出电路",
+        "bbox": [
+            53,
+            567,
+            515,
+            586
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "7.10.5 $a = \\overline { { { A B \\cdot A B } } } , \\quad \\overline { { { b = \\overline { { { A C \\cdot \\overline { { { B C } } } } } } , \\quad c = \\overline { { { A B C \\cdot B C } } } } } } , \\quad d = \\overline { { { \\overline { { { A B } } } \\cdot A \\overline { { { C } } } \\cdot B \\overline { { { C } } } } } } , \\quad d = \\overline { { { \\overline { { { A B } } } \\cdot A \\overline { { { C } } } \\cdot B \\overline { { { C } } } } } }$ $e = f = \\overline { { A B C } } , \\quad g = \\overline { { A C } } \\cdot \\overline { { A B } }$",
+        "bbox": [
+            53,
+            589,
+            571,
+            640
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "7.11.1",
+        "bbox": [
+            55,
+            644,
+            109,
+            658
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/7b7569c6eda931d7efedd4b31fad9d00e3e6ea9589629e7e5c5e8b0b7316559d.jpg",
+        "image_caption": [
+            "(a)",
+            "习题7.11.1的答案",
+            "(b)"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            206,
+            649,
+            689,
+            801
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "部分习题答案",
+        "bbox": [
+            625,
+            59,
+            742,
+            77
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            761,
+            24,
+            840,
+            83
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "415",
+        "bbox": [
+            848,
+            59,
+            885,
+            74
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/6630d1c132006c5ca3d8d7763f919929c8cafe968b4b1563f1e6524d46e847dd.jpg",
+        "image_caption": [
+            "习题7.11.2的答案"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            408,
+            98,
+            633,
+            357
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/5a7e0f0d684842eb1e0d2e5c8aa38563949f6e8dd3c194986960d9faa35bf06e.jpg",
+        "image_caption": [
+            "7.11.3",
+            "习题7.11.3的答案"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            376,
+            397,
+            662,
+            575
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "8.1.15是一正交波形发生电路。",
+        "text_level": 2,
+        "bbox": [
+            121,
+            637,
+            376,
+            655
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/cfc4b6642d00def4be7936a4aed93b88c001224158bebeb534e8d36bec5ddf7a.jpg",
+        "image_caption": [
+            "习题8.1.15的答案"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            351,
+            665,
+            684,
+            782
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "416",
+        "bbox": [
+            75,
+            61,
+            114,
+            78
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            121,
+            27,
+            200,
+            85
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "部分习题答案",
+        "bbox": [
+            218,
+            60,
+            337,
+            77
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "aside_text",
+        "text": "7.11.2",
+        "bbox": [
+            122,
+            102,
+            178,
+            117
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "8.1.16",
+        "bbox": [
+            53,
+            103,
+            105,
+            118
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/49f5bab984cc8349c087af7107a5011928c1a8062f8ea0afe4c59d79ab76c840.jpg",
+        "image_caption": [
+            "习题8.1.16的答案"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            277,
+            96,
+            610,
+            234
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "8.1.17 是双向时钟脉冲发生电路。",
+        "bbox": [
+            52,
+            279,
+            321,
+            297
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/cb49a33a0238a2e0a6ab895c4789f2bbbbdc454da05c04c021a31c3b1811814b.jpg",
+        "image_caption": [
+            "习题8.1.17的答案"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            231,
+            304,
+            660,
+            405
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "8.1.18",
+        "bbox": [
+            55,
+            450,
+            109,
+            467
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/bef746c23d7d5f18041ca08dddb4fae9c996be15f34fe0be3d8f3bd8c75a2511.jpg",
+        "image_caption": [
+            "习题8.1.18的答案",
+            "10.1.6"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            255,
+            442,
+            640,
+            615
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/84674ccd8a82fdabbc411e52bebed5d1877f60b081bb95b21ec12b2beee92b47.jpg",
+        "image_caption": [
+            "习题10.1.6的答案"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            310,
+            673,
+            593,
+            827
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "部分习题答案",
+        "bbox": [
+            620,
+            54,
+            737,
+            72
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            756,
+            19,
+            833,
+            78
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "417",
+        "bbox": [
+            843,
+            53,
+            880,
+            70
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/979c3af56dac9ab0693e59c46c3608799ebf59761ef878f971ffc0696433a3c3.jpg",
+        "image_caption": [
+            "习题10.2.3的答案"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            290,
+            97,
+            749,
+            323
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/8aabe6c99d096d502bcf157ea5f82ea536d5f8e77f2a071bc9b9fec8f2064902.jpg",
+        "image_caption": [
+            "10.2.4",
+            "习题10.2.4的答案"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            191,
+            363,
+            838,
+            604
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "10.2.5 扩展前每片 RAM有 13 位地址码 $\\left( A _ { 0 } \\sim A _ { 1 2 } \\right) , 8 \\mathrm { ~ K ~ }$ 字,每字8位;扩展后RAM仍有13位地址码,8K字，而位数增至16位。",
+        "bbox": [
+            117,
+            649,
+            910,
+            684
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "10.2.6 扩展前每片 RAM 有 13 位地址码 $( A _ { 0 } \\sim A _ { 1 2 } )$ ,8K字，每字 8位;扩展后 RAM有15位地址码$\\left( { \\cal A } _ { 0 } \\sim { \\cal A } _ { 1 4 } \\right)$ ,32K字,每字8位。",
+        "bbox": [
+            117,
+            687,
+            909,
+            724
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "aside_text",
+        "text": "10.2.3",
+        "bbox": [
+            124,
+            99,
+            181,
+            114
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "418",
+        "bbox": [
+            77,
+            59,
+            115,
+            74
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            124,
+            24,
+            201,
+            82
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "部分习题答案",
+        "bbox": [
+            221,
+            58,
+            341,
+            74
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/c8af8f722bfead673f9138a0cd607b643f6d6147d829d2a6423c0a96e764a742.jpg",
+        "image_caption": [
+            "10.3.7",
+            "习题10.3.7的答案"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            243,
+            105,
+            628,
+            494
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/6a5c372199651518c36a9465011029668af5b80e944676dcc8b8902720cca421.jpg",
+        "image_caption": [
+            "10.3.10",
+            "习题10.3.10的答案"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            257,
+            535,
+            613,
+            794
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "11.1.5 -6.25 V",
+        "bbox": [
+            42,
+            859,
+            174,
+            876
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/9be246390b9fbb4b1a2614f4f3a88a456de680dcf642591325cbde7afff1772c.jpg",
+        "text": "$$\n\\mathcal { H } \\div \\mathrm { t } + \\mathrm { t } \\cdot \\mathrm { t } \\cdot \\mathcal { 6 } - I _ { \\mathrm { R } } = \\mathrm { t } \\cdot I _ { \\mathrm { o n } } \\mathrm { A } , I _ { \\mathrm { o n } } = 0 . 6 8 7 \\cdot 5 \\mathrm { ~ m A } \\cdot I _ { \\mathrm { o } } = - 6 . 8 7 5 \\cdot \\mathrm { V } \\cdot I _ { \\mathrm { s } } = 0 . 5 \\mathrm { ~ m A } \\cdot I _ { \\mathrm { 2 } } = 6 . 2 5 \\mathrm { ~ m A } \\cdot I _ { \\mathrm { 1 } } = 0 . 1 2 5 \\mathrm { ~ m A } \\cdot I _ { \\mathrm { 0 } } = 0 . 0 6 2 \\cdot 5 \\mathrm { ~ m A } ^ { \\mathrm { 3 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            40,
+            876,
+            813,
+            896
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "footer",
+        "text": "11.1.7 -5.12 V,-4.16 V",
+        "bbox": [
+            42,
+            898,
+            242,
+            915
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "部分习题答案",
+        "bbox": [
+            615,
+            65,
+            732,
+            82
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            751,
+            32,
+            828,
+            89
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "419",
+        "bbox": [
+            836,
+            65,
+            875,
+            80
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "footer",
+        "text": "11.1.8 0.003 92,8位",
+        "bbox": [
+            43,
+            917,
+            216,
+            934
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "11.1.9 6.27 V",
+        "bbox": [
+            114,
+            108,
+            235,
+            123
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "11.2.5 10100101",
+        "bbox": [
+            114,
+            128,
+            253,
+            142
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "11.2.6 $u _ { \\Lambda } = - \\frac { 1 } { R C } \\int _ { 0 } ^ { T _ { 1 } } u _ { \\uparrow } \\mathrm { d } t = - \\frac { T _ { 1 } } { R C } u _ { \\uparrow }$",
+        "bbox": [
+            114,
+            146,
+            378,
+            180
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b391246ac8539d316e34da8ab38f723181c8a439129dd72d3a7bba0aa299365d.jpg",
+        "text": "$$\nu _ { \\mathrm { \\tiny ~ A } } = \\frac { 1 } { R C } \\int _ { 0 } ^ { T _ { 2 } } U _ { \\mathrm { \\tiny ~ R } } \\mathrm { d } t - \\frac { T _ { 1 } } { R C } u _ { 1 } = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            181,
+            184,
+            381,
+            217
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "420",
+        "bbox": [
+            70,
+            68,
+            107,
+            84
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            114,
+            33,
+            193,
+            90
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "部分习题答案",
+        "bbox": [
+            211,
+            66,
+            331,
+            83
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "二 画",
+        "text_level": 2,
+        "bbox": [
+            100,
+            233,
+            193,
+            253
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "中英文名词对照",
+        "text_level": 2,
+        "bbox": [
+            605,
+            127,
+            843,
+            153
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "PN 结 PN junction  \nP 型半导体 P-type semiconductor  \nJK 触发器JK flip-flop  \nD 触发器D flip-flop  \n二极管diode  \n二进制 binary system  \n二进制计数器 binary counter  \n二-十进制 binary coded decimal system(BCD)  \n十进制decimal system  \n十进制计数器 decimal counter",
+        "bbox": [
+            57,
+            263,
+            420,
+            456
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "三 画",
+        "text_level": 2,
+        "bbox": [
+            99,
+            463,
+            189,
+            483
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "RC 选频网络 RC selection frequency network   \nRS 触发器RS flip-flop   \nN 型半导体N-type semiconductor   \nN 沟道N channel   \n门电路 gate circuit   \n三态逻辑门 tri-state logic gate   \n三相整流器three-phase rectifier   \n三相桥式逆变电路three-phase bridge inverter   \ncircuit   \n工作点operating point   \n干扰 interference   \n千/百万次kilo/million samples per second( ksps/   \nMsps)   \n上升沿rise edge   \n下降沿 fall edge   \n与门 AND gate   \n与非门 NAND gate   \n与或非门and-or-invert(AOI) gate",
+        "bbox": [
+            60,
+            491,
+            438,
+            837
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "四 画",
+        "text_level": 2,
+        "bbox": [
+            100,
+            845,
+            193,
+            865
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "方框图 block diagram",
+        "bbox": [
+            65,
+            875,
+            243,
+            895
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "双稳态触发器 bistable flip-flop",
+        "bbox": [
+            65,
+            895,
+            310,
+            914
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "无稳态触发器astable flip-flop",
+        "bbox": [
+            65,
+            914,
+            305,
+            933
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "无输出变压器功率放大器output transformerless   \n(OTL) power amplifier   \n无输出电容器功率放大器output capacitorless   \n(OCL) power amplifier   \n不可控型器件 uncontrollable components   \n不可控整流电路uncontrollable rectifier circuit   \n反向电阻backward resistance   \n反向偏置 backward bias   \n反向击穿 reverse breakdown   \n反相器inverter   \n反馈feedback   \n反馈系数 feedback coefficient   \n少数载流子minority carrier   \n分立电路 discrete circuit   \n分贝decibel(dB)   \n分频 frequency division   \n分辨率 resolution ratio   \n开启电压threshold voltage   \n开关型直流电源 switching mode direct power supply   \n计数器 counter   \n互补金属氧化物半导体complementary   \nmetal-oxide-semiconductor(CMOS)   \n互补对称功率放大器complementary symmetry   \npower amplifier   \n升压斩波电路Boost chopper   \n升降压斩波电路Buck-Boost chopper   \n片上系统 system on chip(SoC)   \n专用集成电路application specific integrated   \ncircuits(ASIC)   \n比例-微分调节器proportional-differential regalator   \n比例-积分调节器proportional-integral regalator   \n五 画 画",
+        "bbox": [
+            465,
+            217,
+            855,
+            833
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "五",
+        "text_level": 2,
+        "bbox": [
+            507,
+            821,
+            600,
+            841
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "卡诺图 Karnaugh map",
+        "bbox": [
+            473,
+            851,
+            652,
+            870
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "电力电子技术 power electronic technology",
+        "bbox": [
+            472,
+            870,
+            791,
+            889
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "电力电子器件 power electronic components",
+        "bbox": [
+            473,
+            890,
+            796,
+            908
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "电子设计自动化electronic design automation",
+        "bbox": [
+            473,
+            909,
+            810,
+            928
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(EDA)",
+        "bbox": [
+            134,
+            104,
+            191,
+            121
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "电力电子变换电路 power electronic conversioncircuit",
+        "bbox": [
+            115,
+            123,
+            467,
+            159
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "电可擦除只读存储器electrically erasable programmable read only memory(E2PROM)",
+        "bbox": [
+            115,
+            161,
+            447,
+            198
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "电源抑制比 power supply rejection ratio(PSRR)",
+        "bbox": [
+            115,
+            199,
+            473,
+            217
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "电感滤波器inductance filter",
+        "bbox": [
+            115,
+            218,
+            341,
+            236
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "电容滤波器 capacitor filter",
+        "bbox": [
+            115,
+            237,
+            329,
+            255
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "电流放大系数 current amplification coefficient",
+        "bbox": [
+            115,
+            258,
+            460,
+            274
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "电压放大器voltage amplifier",
+        "bbox": [
+            115,
+            275,
+            342,
+            294
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "电压放大倍数 voltage gain",
+        "bbox": [
+            115,
+            296,
+            329,
+            313
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "电压比较器voltage comparator",
+        "bbox": [
+            115,
+            315,
+            356,
+            332
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "主从型触发器master-slave flip-flop",
+        "bbox": [
+            115,
+            334,
+            388,
+            351
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "失真 distortion",
+        "bbox": [
+            115,
+            353,
+            242,
+            369
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "只读存储器 read only memory(ROM)",
+        "bbox": [
+            115,
+            372,
+            403,
+            390
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "可编程逻辑器件programmable logic device(PLD)",
+        "bbox": [
+            115,
+            391,
+            442,
+            425
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "可控整流电路 controlled rectifier circuit",
+        "bbox": [
+            114,
+            429,
+            420,
+            447
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "可编程只读存储器programmable read only memory(PROM)",
+        "bbox": [
+            115,
+            448,
+            494,
+            483
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "可擦除只读存储器erasable programmable readonly memory(EPROM)",
+        "bbox": [
+            114,
+            486,
+            468,
+            523
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "可编程阵列逻辑programmable array logic(PAL)",
+        "bbox": [
+            112,
+            524,
+            478,
+            543
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "可编程连接阵列programmable interconnect array",
+        "bbox": [
+            112,
+            544,
+            480,
+            562
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "可编程逻辑块 configurable logic block",
+        "bbox": [
+            112,
+            563,
+            406,
+            581
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "可编程互联开关programmable interconnect switch",
+        "bbox": [
+            112,
+            582,
+            487,
+            600
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "可编程片上系统 system on programmable chip(SoPC)",
+        "bbox": [
+            112,
+            601,
+            462,
+            637
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "可关断晶闸管 gate turn-off thyristor(GTO)",
+        "bbox": [
+            112,
+            639,
+            435,
+            657
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "功率放大器power amplifier",
+        "bbox": [
+            110,
+            658,
+            331,
+            676
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "功率晶体管 giant transistor(GTR)",
+        "bbox": [
+            110,
+            677,
+            373,
+            695
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "功率场效应晶体管power field effect transistor",
+        "bbox": [
+            110,
+            696,
+            458,
+            714
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "正向电阻 forward resistance",
+        "bbox": [
+            110,
+            717,
+            329,
+            733
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "正向偏置forward bias",
+        "bbox": [
+            110,
+            736,
+            290,
+            752
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "正反馈positive feedback",
+        "bbox": [
+            110,
+            755,
+            305,
+            771
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "正弦波振荡器sinusoidal oscillator",
+        "bbox": [
+            110,
+            772,
+            373,
+            790
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "正逻辑positive logic",
+        "bbox": [
+            110,
+            793,
+            277,
+            809
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "击穿breakdown",
+        "bbox": [
+            109,
+            810,
+            243,
+            827
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "占空比duty ratio",
+        "bbox": [
+            110,
+            829,
+            252,
+            847
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "加法器adder",
+        "bbox": [
+            109,
+            848,
+            228,
+            866
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "发射极emitter",
+        "bbox": [
+            109,
+            868,
+            235,
+            884
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "发光二极管light-emitting diode(LED)",
+        "bbox": [
+            109,
+            888,
+            401,
+            906
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "布尔代数 Boolean algebra",
+        "bbox": [
+            107,
+            907,
+            312,
+            925
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "半控型器件semi-controlled components",
+        "bbox": [
+            526,
+            103,
+            825,
+            121
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "半波可控整流half-wave controlled rectifier",
+        "bbox": [
+            526,
+            123,
+            845,
+            141
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "半波整流器half-wave rectifier",
+        "bbox": [
+            526,
+            142,
+            763,
+            160
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "半加器 half-adder",
+        "bbox": [
+            526,
+            161,
+            675,
+            179
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "半导体 semiconductor",
+        "bbox": [
+            526,
+            180,
+            700,
+            198
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "本征半导体intrinsic semiconductor",
+        "bbox": [
+            526,
+            199,
+            796,
+            217
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "失调电压 offset voltage",
+        "bbox": [
+            527,
+            219,
+            710,
+            237
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "失调电流 offset current",
+        "bbox": [
+            527,
+            239,
+            712,
+            256
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "失调误差 offset error",
+        "bbox": [
+            526,
+            258,
+            697,
+            275
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "闪存flash",
+        "bbox": [
+            527,
+            278,
+            621,
+            294
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "闪速 A/D 转换器flash A/D converter",
+        "bbox": [
+            527,
+            297,
+            813,
+            315
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "平均延迟时间average delay time",
+        "bbox": [
+            526,
+            316,
+            783,
+            334
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "印制电路板printed circuit board(PCB)",
+        "bbox": [
+            526,
+            335,
+            825,
+            354
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "六 画",
+        "text_level": 2,
+        "bbox": [
+            559,
+            363,
+            647,
+            381
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "并行parallel",
+        "bbox": [
+            526,
+            392,
+            638,
+            410
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "共模信号 common-mode signal",
+        "bbox": [
+            526,
+            412,
+            761,
+            430
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "共模输入common-mode input",
+        "bbox": [
+            524,
+            431,
+            757,
+            449
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "共模抑制比 common-mode rejection ratio (CMRR)",
+        "bbox": [
+            524,
+            450,
+            831,
+            486
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "共发射极接法common-emitter configuration",
+        "bbox": [
+            524,
+            488,
+            850,
+            507
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "共价键covalent bond",
+        "bbox": [
+            524,
+            508,
+            697,
+            525
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "动态dynamics",
+        "bbox": [
+            524,
+            527,
+            648,
+            545
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "杂质impurity",
+        "bbox": [
+            524,
+            546,
+            643,
+            564
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "伏安特性 volt-ampere characteristics",
+        "bbox": [
+            524,
+            565,
+            798,
+            583
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "扩散diffusion",
+        "bbox": [
+            524,
+            585,
+            642,
+            601
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "全波整流器biphase(full-wave)rectifier",
+        "bbox": [
+            522,
+            604,
+            820,
+            621
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "全波可控整流 biphase controlled rectifier",
+        "bbox": [
+            522,
+            624,
+            831,
+            640
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "全控型器件 fully controlled components",
+        "bbox": [
+            522,
+            643,
+            820,
+            659
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "全加器full adder",
+        "bbox": [
+            522,
+            661,
+            668,
+            678
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "全局布线区global routing pool(GRP)",
+        "bbox": [
+            522,
+            680,
+            810,
+            699
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "权电流 weighted current",
+        "bbox": [
+            522,
+            700,
+            712,
+            718
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "负反馈negative feedback",
+        "bbox": [
+            522,
+            719,
+            717,
+            736
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "负载电阻 load resistance",
+        "bbox": [
+            522,
+            738,
+            715,
+            755
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "负载线 load line",
+        "bbox": [
+            522,
+            757,
+            658,
+            774
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "负电阻negative resistance",
+        "bbox": [
+            521,
+            776,
+            724,
+            793
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "负逻辑negative logic",
+        "bbox": [
+            521,
+            794,
+            690,
+            812
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "夹断电压pinch-off voltage",
+        "bbox": [
+            519,
+            814,
+            727,
+            831
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "交流变换电路AC conversion circuit",
+        "bbox": [
+            519,
+            832,
+            794,
+            850
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "多级放大器multistage amplifier",
+        "bbox": [
+            519,
+            851,
+            766,
+            869
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "多数载流子 majority carrier",
+        "bbox": [
+            519,
+            870,
+            736,
+            889
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "多谐振荡器 astable multivibrator",
+        "bbox": [
+            519,
+            890,
+            768,
+            908
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "自由电子 free electron",
+        "bbox": [
+            521,
+            909,
+            699,
+            927
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "422",
+        "bbox": [
+            70,
+            63,
+            107,
+            78
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            115,
+            27,
+            193,
+            86
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "中英文名词对照",
+        "bbox": [
+            213,
+            61,
+            351,
+            79
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "自激振荡器 self-excited oscillator",
+        "bbox": [
+            65,
+            108,
+            317,
+            126
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "自偏压 self-bias",
+        "bbox": [
+            65,
+            128,
+            198,
+            145
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "导通 on",
+        "bbox": [
+            63,
+            147,
+            141,
+            164
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "导电沟道conductive channel",
+        "bbox": [
+            62,
+            166,
+            287,
+            183
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "在系统可编程in system programmability(ISP)",
+        "bbox": [
+            62,
+            184,
+            408,
+            202
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "异或门exclusive-OR gate",
+        "bbox": [
+            62,
+            204,
+            265,
+            221
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "异步二进制计数器asynchronous binary counter",
+        "bbox": [
+            62,
+            223,
+            416,
+            240
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "同步二进制计数器synchronous binary counter",
+        "bbox": [
+            62,
+            242,
+            410,
+            260
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "同或门exclusive-NOR gate",
+        "bbox": [
+            62,
+            261,
+            275,
+            279
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "场效应晶体管 field-effect transistor(FET)",
+        "bbox": [
+            62,
+            280,
+            378,
+            298
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "光敏电阻photo-sensitive resistor",
+        "bbox": [
+            62,
+            300,
+            314,
+            317
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "光电二极管photodiode",
+        "bbox": [
+            62,
+            319,
+            250,
+            337
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "光电晶体管phototransistor",
+        "bbox": [
+            62,
+            338,
+            273,
+            356
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "光电耦合器photocoupler",
+        "bbox": [
+            62,
+            357,
+            263,
+            375
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "传输门 transmission gate(TG)",
+        "bbox": [
+            63,
+            376,
+            294,
+            394
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "传输特性transfer characteristics",
+        "bbox": [
+            62,
+            395,
+            309,
+            413
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "七 画",
+        "text_level": 2,
+        "bbox": [
+            95,
+            423,
+            184,
+            442
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "运算放大器operational amplifier",
+        "bbox": [
+            62,
+            453,
+            317,
+            470
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "(MOS)",
+        "bbox": [
+            489,
+            105,
+            547,
+            122
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "低频放大器low-frequency amplifier",
+        "bbox": [
+            63,
+            472,
+            334,
+            489
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "时钟脉冲 clock pulse",
+        "bbox": [
+            63,
+            492,
+            236,
+            508
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "时序逻辑电路 sequential logic circuit",
+        "bbox": [
+            63,
+            510,
+            347,
+            527
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "谷点valley point",
+        "bbox": [
+            63,
+            530,
+            208,
+            548
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "译码器 decipherer",
+        "bbox": [
+            63,
+            548,
+            215,
+            567
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "阻容耦合放大器resistance-capacitancecoupled amplifier",
+        "bbox": [
+            63,
+            568,
+            357,
+            605
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "阻断 interception",
+        "bbox": [
+            63,
+            606,
+            205,
+            624
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "阻挡层barrier",
+        "bbox": [
+            63,
+            624,
+            191,
+            642
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "串联型稳压电源series voltage regulator",
+        "bbox": [
+            63,
+            643,
+            364,
+            661
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "宏单元 macrocell",
+        "bbox": [
+            63,
+            663,
+            206,
+            681
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "八 画",
+        "text_level": 2,
+        "bbox": [
+            97,
+            692,
+            184,
+            709
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "空穴hole空间电荷区 space-charge layer",
+        "bbox": [
+            63,
+            722,
+            302,
+            758
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "固定偏置fixed-bias",
+        "bbox": [
+            63,
+            760,
+            226,
+            777
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "直接耦合放大器dire-coupled amplifier",
+        "bbox": [
+            63,
+            778,
+            359,
+            797
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "直流变换电路 DC conversion circuit",
+        "bbox": [
+            63,
+            799,
+            341,
+            816
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "降压斩波电路 Buck chopper",
+        "bbox": [
+            63,
+            819,
+            289,
+            837
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "单稳态触发器 monostable flip-flop",
+        "bbox": [
+            63,
+            838,
+            327,
+            856
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "单结晶体管unijuction transistor(UJT)",
+        "bbox": [
+            63,
+            857,
+            354,
+            875
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "非门 NOT gate",
+        "bbox": [
+            470,
+            124,
+            598,
+            142
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "单相桥式逆变电路 single-phase bridge inverter",
+        "bbox": [
+            63,
+            876,
+            415,
+            895
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "金属-氧化物-半导体metal-oxide-semiconductor",
+        "bbox": [
+            63,
+            915,
+            426,
+            934
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "非线性失真nonlinear distortion",
+        "bbox": [
+            470,
+            143,
+            714,
+            161
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "线性度linearity",
+        "bbox": [
+            470,
+            162,
+            606,
+            180
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "线性度误差 linearity error",
+        "bbox": [
+            470,
+            183,
+            677,
+            199
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "现场可编程门阵列 field programmable gate array(FPGA)",
+        "bbox": [
+            470,
+            200,
+            835,
+            237
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "或门 OR gate",
+        "bbox": [
+            470,
+            239,
+            589,
+            258
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "或非门 NOR gate",
+        "bbox": [
+            470,
+            259,
+            616,
+            277
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "饱和 saturation",
+        "bbox": [
+            470,
+            278,
+            600,
+            296
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "转移特性transfer characteristic",
+        "bbox": [
+            470,
+            297,
+            710,
+            313
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "定时器 timer",
+        "bbox": [
+            470,
+            316,
+            589,
+            334
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "参数parameter",
+        "bbox": [
+            470,
+            335,
+            600,
+            353
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "参考电压reference voltage",
+        "bbox": [
+            470,
+            354,
+            680,
+            372
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "组合逻辑电路 combinational logic circuit",
+        "bbox": [
+            470,
+            373,
+            779,
+            391
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "采样保持sample and hold",
+        "bbox": [
+            470,
+            392,
+            678,
+            410
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "采样定理(奈奎斯特-香农定理) sampling theorem",
+        "bbox": [
+            470,
+            411,
+            850,
+            429
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "(Nyquist-Shannon sampling theorem)",
+        "bbox": [
+            489,
+            430,
+            752,
+            448
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "建立时间settling time",
+        "bbox": [
+            470,
+            450,
+            652,
+            468
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "九 画",
+        "text_level": 2,
+        "bbox": [
+            504,
+            478,
+            591,
+            497
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "穿透电流 penetration current",
+        "bbox": [
+            470,
+            507,
+            692,
+            525
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "栅极gate,grid",
+        "bbox": [
+            472,
+            526,
+            598,
+            545
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "复合 recombination",
+        "bbox": [
+            472,
+            546,
+            628,
+            563
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "复合晶体管 Darlington",
+        "bbox": [
+            472,
+            564,
+            653,
+            582
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "复位reset",
+        "bbox": [
+            472,
+            585,
+            568,
+            601
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "复杂可编程逻辑器件 complex programmable logicdevice(CPLD)",
+        "bbox": [
+            472,
+            601,
+            843,
+            638
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "差分放大器differential amplifier",
+        "bbox": [
+            472,
+            640,
+            722,
+            658
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "差模信号differential-mode signal",
+        "bbox": [
+            472,
+            659,
+            726,
+            677
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "差模输入 differential-mode input",
+        "bbox": [
+            472,
+            680,
+            722,
+            696
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "绝缘栅双极晶体管insulated gate bipolar transistor (IGBT)",
+        "bbox": [
+            472,
+            697,
+            847,
+            734
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "绝缘栅场效应晶体管isolated-gate field-effect transistor(IGFET)",
+        "bbox": [
+            472,
+            737,
+            813,
+            774
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "脉冲pulse",
+        "bbox": [
+            472,
+            815,
+            571,
+            834
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "脉冲宽度 pulse width",
+        "bbox": [
+            472,
+            835,
+            645,
+            852
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "脉冲幅度 pulse amplitude",
+        "bbox": [
+            472,
+            854,
+            673,
+            872
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "脉冲周期 pulse period",
+        "bbox": [
+            472,
+            873,
+            652,
+            891
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "脉冲前沿 pulse leading edge",
+        "bbox": [
+            472,
+            892,
+            692,
+            912
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "脉冲后沿pulse trailing edge",
+        "bbox": [
+            472,
+            913,
+            692,
+            931
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "中英文名词对照",
+        "bbox": [
+            616,
+            63,
+            752,
+            80
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            769,
+            29,
+            840,
+            87
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "423",
+        "bbox": [
+            857,
+            63,
+            895,
+            78
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "脉宽调制 pulse width modulation(PWM)脉宽调制整流电路 PWM rectifier circuit逆变电路inverter circuit  \n查找表 look up table",
+        "bbox": [
+            114,
+            104,
+            448,
+            183
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "十 画",
+        "text_level": 2,
+        "bbox": [
+            152,
+            192,
+            245,
+            211
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "桥式整流器bridge rectifier   \n旁路电容 bypass capacitor   \n射极输出器emitter follower   \n振荡器 oscillator   \n振荡频率 oscillation frequency   \n耗尽层 depletion layer   \n耗尽型 MOS 场效应晶体管depletion mode MOSFET   \n载流子carrier   \n峰点 peak point   \n热敏电阻 thermistor   \n通用逻辑块generic logic block(GLB)   \n通用阵列逻辑 generic array logic(GAL)   \n兼容性compatibility",
+        "bbox": [
+            114,
+            221,
+            430,
+            498
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "十一画",
+        "text_level": 2,
+        "bbox": [
+            152,
+            505,
+            265,
+            525
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "逻辑门 logic gates  \n逻辑电路 logic circuit  \n逻辑器件 logic device  \n逻辑阵列块logic array block(LAB)  \n逻辑元件 logic element  \n基极 base  \n基本 RS 触发器 basic RS flip-flop  \n控制极 control grid  \n理想电流源constant current sourse  \n偏流 current bias  \n偏置电路 biasing circuit  \n接地 ground, grounding;earth,earthing  \n虚地imaginary ground  \n维持电流 holding current  \n随机存取存储器random access memory(RAM)  \n寄存器register  \n移位寄存器shift register  \n清零clear  \n掺杂半导体doped semiconductor  \n硅silicon",
+        "bbox": [
+            114,
+            535,
+            487,
+            931
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "十二画",
+        "text_level": 2,
+        "bbox": [
+            564,
+            111,
+            677,
+            131
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "晶体 crystal   \n晶体管 transistor   \n晶体管-晶体管逻辑电路transistor-transistor logic (TTL) circuit   \n晶闸管thyristor   \n晶闸管触发电路thyristor trigger circuit   \n集成电路 integrated circuit(IC)   \n集电极collector   \n幅频特性 amplitude frequency-response characteristic   \n编码 coding   \n编码器 encoder   \n最小项miniterm   \n最低有效位 least significant bit(LSB)   \n最高有效位most significant bit(MSB)   \n量化编码quantization coding   \n量化误差quantization error   \n硬件描述语言hardware description language (HDL)",
+        "bbox": [
+            527,
+            141,
+            915,
+            497
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "十三画",
+        "text_level": 2,
+        "bbox": [
+            568,
+            505,
+            677,
+            525
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "源极source  \n滤波器filter  \n数字电路 digital circuit  \n数字集成电路digital integrated circuit  \n数码显示digital display  \n数模转换器digital-analog converter(DAC)  \n数据选择器 multiplexer  \n数据分配器 demultiplexer  \n锗germanium  \n输入输出单元input output cell(IOC)  \n输入电阻 input resistance  \n输出电阻output resistance  \n输出布线区output routing pool(ORP)  \n输出逻辑宏单元 output logic macro cell(OLMC)  \n零点漂移 zero drift  \n跨导 transconductance  \n触发器 flip-flop  \n满刻度误差 full scale error",
+        "bbox": [
+            529,
+            536,
+            902,
+            875
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "十 四 画",
+        "text_level": 2,
+        "bbox": [
+            566,
+            879,
+            680,
+            901
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "截止 cut-off",
+        "bbox": [
+            531,
+            909,
+            640,
+            931
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "424",
+        "bbox": [
+            72,
+            65,
+            109,
+            80
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            115,
+            29,
+            196,
+            87
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "中英文名词对照",
+        "bbox": [
+            216,
+            64,
+            356,
+            80
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "漂移drift",
+        "bbox": [
+            67,
+            109,
+            157,
+            127
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "静态statics",
+        "bbox": [
+            67,
+            128,
+            171,
+            146
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "十五画",
+        "bbox": [
+            505,
+            114,
+            618,
+            134
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "静态工作点quiescent point",
+        "bbox": [
+            65,
+            147,
+            282,
+            166
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "漏极drain",
+        "bbox": [
+            65,
+            167,
+            164,
+            184
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "增强型 MOS 场效应晶体管 enhancement modeMOSFET",
+        "bbox": [
+            472,
+            142,
+            823,
+            180
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "模数转换器 analog-digital converter(ADC)",
+        "bbox": [
+            65,
+            184,
+            384,
+            204
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "模拟电路analog circuit",
+        "bbox": [
+            63,
+            205,
+            257,
+            223
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "稳压二极管Zener diode",
+        "bbox": [
+            65,
+            224,
+            260,
+            242
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "十六画",
+        "bbox": [
+            507,
+            190,
+            620,
+            211
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "整流电路 rectifier circuit",
+        "bbox": [
+            473,
+            219,
+            670,
+            239
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "中英文名词对照",
+        "bbox": [
+            620,
+            63,
+            756,
+            80
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            773,
+            27,
+            852,
+            86
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "425",
+        "bbox": [
+            860,
+            61,
+            899,
+            78
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "list",
+        "sub_type": "ref_text",
+        "list_items": [
+            "[1]刘全忠，刘艳莉.电子技术(电工学Ⅱ)[M].5版.北京：高等教育出版社,2023",
+            "[2]叶挺秀，潘丽萍，张伯尧.电工电子学[M].5版.北京：高等教育出版社,2021.",
+            "[3]侯世英，周静.电工学I——电路与电子技术[M].2版.北京：高等教育出版社,2017.",
+            "[4]段玉生，王艳丹，王鸿明.电工与电子技术(下册)[M].3版.北京：高等教育出版社,2017.",
+            "[5]段玉生，王艳丹，王鸿明.电工与电子技术(下册)[M].3版.北京：高等教育出版社,2017.",
+            "[6]朱承高，郑益慧，贾学堂.电工学概论[M].3版.北京：高等教育出版社,2014.",
+            "[7]阮新波.电力电子技术[M]. 北京：机械工业出版社，2021.",
+            "[8]王兆安，刘进军.电力电子技术[M].5版.北京：机械工业出版社,2009.",
+            "[9]贺益康，潘再平.电力电子技术[M].3版.北京：科学出版社，2019.",
+            "[10]童诗白，华成英.模拟电子技术基础[M].6版.北京：高等教育出版社，2023",
+            "[11]阎石，王红.数字电子技术基础[M].6版.北京：高等教育出版社,2016.",
+            "[12]康华光，张林.电子技术基础(模拟部分)[M].7版.北京：高等教育出版社,2021.",
+            "[13]康华光，张林.电子技术基础(数字部分)[M].7版.北京：高等教育出版社,2021.",
+            "[14]杨素行，杜湘瑜.模拟电子技术基础简明教程[M].4版.北京：高等教育出版社，2022.",
+            "[15]余孟尝，丁文霞，齐明.数字电子技术基础简明教程[M].4版.北京：高等教育出版社,2019.",
+            "[16]杨春玲，王淑娟.数字电子技术基础[M].2版.北京：高等教育出版社，2017.",
+            "[17]王金明.数字系统设计与 Verilog HDL[M].5版. 北京：电子工业出版社,2014.",
+            "[18]邬春明，雷宇凌，李蕾.数字电路与逻辑设计[M].北京：清华大学出版社,2015.",
+            "[19]王毓银.数字电路逻辑设计[M].3版.北京：高等教育出版社,2011.",
+            "[20]孙文卿，朱承高.电工学试题汇编[M].北京：高等教育出版社，1993.",
+            "[21]刘蕴陶，刘学宏.电子技术—电工学与电子学(Ⅱ)[M].北京：高等教育出版社,1986.",
+            "[22] Paul Horowitz, Winfield Hill. The Art of Electronics[M]. 3th ed. Cambridge: Cambridge University Press ,2015 .",
+            "[23]曼西尼.运算放大器权威指南[M].3版.姚剑清，译.北京：人民邮电出版社,2010.",
+            "[24]RobertL. Boylestad,LouisNashelsky.模拟电子技术[M].李立华，李永华，许晓东，等译.北京：电子工业出版社，2008.",
+            "[25]ThomasL.Floyd.数字电子技术[M].10版. 余璆译.北京：电子工业出版社,2014.",
+            "[26] Paul Horowitz, Winfield Hill. 电子学[M].2 版.吴利民，余国文，欧阳华，等译. 北京：电子工业出版社，2009."
+        ],
+        "bbox": [
+            62,
+            231,
+            763,
+            252
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "参考文献",
+        "bbox": [
+            700,
+            129,
+            842,
+            153
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "面向21世纪课程教材iCourse教材",
+        "bbox": [
+            203,
+            45,
+            712,
+            71
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "普通高等教育“九五”国家级重点教材",
+        "bbox": [
+            263,
+            87,
+            628,
+            109
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "普通高等教育“十五”国家级规划教材",
+        "bbox": [
+            263,
+            128,
+            628,
+            149
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "普通高等教育“十一五”国家级规划教材",
+        "bbox": [
+            216,
+            167,
+            648,
+            190
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "“十二五”普通高等教育本科国家级规划教材",
+        "bbox": [
+            272,
+            209,
+            687,
+            231
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Em 高等学校电气名师大讲堂推荐教材",
+        "bbox": [
+            211,
+            249,
+            584,
+            272
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "电工学（第8版）（上、下册）",
+        "bbox": [
+            245,
+            310,
+            769,
+            346
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "配套立体化、新形态教材",
+        "bbox": [
+            357,
+            354,
+            680,
+            381
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "电工学（第8版）（上、下册）学习辅导与习题解答",
+        "bbox": [
+            287,
+            399,
+            747,
+            420
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "电工学（第8版）（上、下册）数字课程资源网站电工学简明教程（第4版）",
+        "bbox": [
+            295,
+            420,
+            739,
+            461
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "电工学简明教程（第4版）学习辅导与习题解答",
+        "bbox": [
+            305,
+            462,
+            729,
+            483
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "第3版1987年获全国普通高等学校优秀教材奖",
+        "bbox": [
+            307,
+            504,
+            726,
+            524
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "第4版1997年获国家级教学成果二等奖、国家级科技进步三等奖",
+        "bbox": [
+            228,
+            525,
+            805,
+            544
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "第5版被评为面向21世纪课程教材、普通高等教育“九五”国家级重点教材",
+        "bbox": [
+            183,
+            546,
+            848,
+            567
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "第5版2002年获全国普通高等学校优秀教材二等奖",
+        "bbox": [
+            284,
+            567,
+            746,
+            586
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "第6版被评为普通高等教育“十五”国家级规划教材",
+        "bbox": [
+            282,
+            588,
+            747,
+            607
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "第6版被评为“高等教育百门精品课程教材建设计划”精品项目",
+        "bbox": [
+            233,
+            608,
+            796,
+            629
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "第6版2005年获国家级教学成果二等奖",
+        "bbox": [
+            334,
+            630,
+            695,
+            649
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "第6版2006年获第七届全国高校出版社优秀畅销书一等奖",
+        "bbox": [
+            257,
+            650,
+            773,
+            670
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "第7版为普通高等教育“十一五”国家级规划教材",
+        "bbox": [
+            290,
+            671,
+            737,
+            690
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "第7版2011年被评为高等教育精品教材",
+        "bbox": [
+            336,
+            693,
+            692,
+            711
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "第8版为“十二五”普通高等教育本科国家级规划教材",
+        "bbox": [
+            270,
+            713,
+            757,
+            732
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "《电工学简明教程》（第2版）为普通高等教育“十一五”国家级规划教材",
+        "bbox": [
+            191,
+            733,
+            847,
+            753
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "《电工学简明教程（第2版）》2008年获第八届全国高校出版社优秀畅销书一等奖",
+        "bbox": [
+            154,
+            755,
+            884,
+            775
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "《电工学简明教程（第2版）》2008年被评为高等教育精品教材",
+        "bbox": [
+            230,
+            775,
+            805,
+            795
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "《电工学简明教程（第3版）》获首届全国教材建设奖全国优秀教材二等奖",
+        "bbox": [
+            189,
+            795,
+            845,
+            815
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "新形态教材网",
+        "bbox": [
+            236,
+            892,
+            418,
+            917
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "网址: https://abooks,hep.com.cn/61931",
+        "bbox": [
+            236,
+            920,
+            480,
+            933
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "footer",
+        "text": "使用设期详见书内系用态教督网说理页",
+        "bbox": [
+            236,
+            932,
+            425,
+            944
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "footer",
+        "text": "ISBN 978-7-04-061931-7 1787040619317>",
+        "bbox": [
+            764,
+            834,
+            944,
+            931
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "footer",
+        "text": "定价 62.00 元",
+        "bbox": [
+            791,
+            938,
+            919,
+            956
+        ],
+        "page_idx": 16
+    }
+]
