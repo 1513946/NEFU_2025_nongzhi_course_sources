@@ -1,0 +1,4 @@
+interface:
+  display_name: "农智电子书整理"
+  short_description: "阅读课件前先找已有 Markdown，分开存放中间文件与课程成品"
+  default_prompt: "使用 $organize-ebooks 查找这门课的资料，优先复用 Markdown，把复习成品放到对应课程目录。"
